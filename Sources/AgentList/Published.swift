@@ -18,7 +18,7 @@ public enum Published {
     /// anything withdrawn is gone, theirs included. An entry of theirs goes through as it is, with
     /// `sesh` beside it when we know more: `community`, and `source` on ours.
     public static func merge(
-        registry: Data, ours: [Folder.Agent], community: [String: String], withdrawn: [String: String], icons: String, now: Date
+        registry: Data, ours: [Folder.Agent], community: [String: String], withdrawn: [String: String], adapters: [String: Adapter] = [:], icons: String, now: Date
     ) throws -> (list: Data, warnings: [String]) {
         guard var index = try JSONSerialization.jsonObject(with: registry) as? [String: Any], let theirs = index["agents"] as? [[String: Any]], !theirs.isEmpty else {
             throw Web.Failure(description: "The registry's index has no agents")
@@ -48,6 +48,10 @@ public enum Published {
             agents.append(entry)
         }
         index["agents"] = agents
+        // Newer Claude and Codex adapters than seshd came with. It knows the packages; this names versions only.
+        index["adapters"] = adapters.mapValues { adapter in
+            ["version": adapter.version, "seshd": adapter.seshd].merging(adapter.bundles.map { ["bundles": $0] } ?? [:]) { $1 }
+        }
         // seshd never goes back to an older list than it has.
         index["published"] = now.formatted(.iso8601)
         return (try JSONSerialization.data(withJSONObject: index, options: [.sortedKeys, .withoutEscapingSlashes]), warnings)

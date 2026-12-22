@@ -1,0 +1,61 @@
+# Every day: the newest Claude and Codex adapters, played against the ones Sesh understands. One that
+# behaves the same goes out with the next list; one that doesn't opens an issue.
+#
+# As in publish.yml, the first job runs other people's programs and has no secrets.
+name: Adapters
+on:
+  schedule: [{cron: "13 9 * * *"}]
+  workflow_dispatch:
+permissions: {}
+concurrency: {group: adapters}
+jobs:
+  rehearse:
+    strategy: {fail-fast: false, matrix: {adapter: [claude, codex]}}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions: {contents: read}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - run: swift build --product agent-list && cp "$(swift build --show-bin-path)/agent-list" "$RUNNER_TEMP/"
+      - env: {ADAPTER: "${{ matrix.adapter }}"}
+        run: |
+          mkdir "$RUNNER_TEMP/out"
+          docker pull --quiet node:24-trixie
+          "$RUNNER_TEMP/agent-list" adapters "$ADAPTER" --report "$RUNNER_TEMP/out/$ADAPTER.md"
+          jq -r --arg adapter "$ADAPTER" '.[$adapter].version' adapters/adapters.json > "$RUNNER_TEMP/out/$ADAPTER.version"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: {name: "${{ matrix.adapter }}", path: "${{ runner.temp }}/out", retention-days: 7}
+
+  decide:
+    needs: rehearse
+    if: always() && !cancelled()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions: {contents: write, issues: write}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {ref: main}
+      - run: swift build --product agent-list && cp "$(swift build --show-bin-path)/agent-list" "$RUNNER_TEMP/"
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: {path: "${{ runner.temp }}/out", merge-multiple: true}
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          # Only a version number is taken from the first job; npm says whose it is, and what's in it.
+          for adapter in claude codex; do
+            file="$RUNNER_TEMP/out/$adapter.version"
+            test -f "$file" || continue
+            "$RUNNER_TEMP/agent-list" approve "$adapter" "$(head -c 40 "$file")"
+          done
+          if ! git diff --quiet -- adapters/adapters.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit --quiet -m "Update adapters" -- adapters/adapters.json
+            git push --quiet
+          fi
+          title="An adapter needs a look"
+          cat "$RUNNER_TEMP"/out/*.md > "$RUNNER_TEMP/report" 2>/dev/null || exit 0
+          # shellcheck disable=SC2016 # The backticks are Markdown's.
+          printf '\nMake Sesh handle it, then raise `baseline` and `version` in adapters/adapters.json (and `seshd`, if only a newer one does).\n' >> "$RUNNER_TEMP/report"
+          number=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then gh issue edit "$number" --body-file "$RUNNER_TEMP/report"; else gh issue create --title "$title" --body-file "$RUNNER_TEMP/report"; fi

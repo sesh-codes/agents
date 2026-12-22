@@ -11,11 +11,14 @@ let usage = """
       agent-list intake <pr>…        take agents from pull requests on the ACP registry
       agent-list build <folder>      write the signed list and icons (key in AGENT_LIST_KEY)
       agent-list verify <file> <key> check a built list against a public key
+      agent-list adapters            try newer Claude and Codex adapters against the ones Sesh pins
+      agent-list approve <claude|codex> <version>   take that one, once npm says it's theirs
       agent-list keygen              a new signing key: the private half on stdout, public on stderr
 
     --root <folder>  the repo (default: here)      --jobs <n>  at once (default 4)
     --drop           check and try: remove the agents that fail; update: put them back as they were
     --new            intake: every open pull request whose agent isn't here, refused or in the registry
+    --report <file>  adapters: write what's different here, for a person
     --changed        check, try and update: only agents that differ from the last commit
     """
 
@@ -41,6 +44,7 @@ var arguments = Array(CommandLine.arguments.dropFirst())
 let folder = Folder(root: URL(fileURLWithPath: option("--root") ?? FileManager.default.currentDirectoryPath))
 let jobs = option("--jobs").flatMap(Int.init) ?? 4
 let (drop, changedOnly, new) = (flag("--drop"), flag("--changed"), flag("--new"))
+let reportFile = option("--report")
 guard let command = arguments.first else { fail("\n" + usage) }
 let operands = Array(arguments.dropFirst())
 let web = Web()
@@ -212,7 +216,7 @@ do {
         let ours = try folder.ids().map(folder.read)
         for agent in ours { if let icon = agent.icon { try icon.write(to: icons.appendingPathComponent("\(agent.entry.id).svg")) } }
         let (list, warnings) = try Published.merge(
-            registry: try await registry().data, ours: ours, community: folder.community(), withdrawn: folder.withdrawn(),
+            registry: try await registry().data, ours: ours, community: folder.community(), withdrawn: folder.withdrawn(), adapters: folder.adapters(),
             icons: "https://sesh-codes.github.io/agents/icons", now: .now
         )
         let signed = try Published.sign(list, key: key)
@@ -225,6 +229,51 @@ do {
         guard operands.count == 2, let raw = Data(base64Encoded: operands[1]) else { fail("verify <file> <public key>") }
         let list = try Published.open(Data(contentsOf: URL(fileURLWithPath: operands[0])), key: .init(rawRepresentation: raw))
         say("Signed by this key, \(list.count / 1024) KB")
+
+    case "adapters":
+        let updates = AdapterUpdates(web: web)
+        var adapters = try folder.adapters()
+        var report: [String] = []
+        for (kind, adapter) in adapters.sorted(by: { $0.key < $1.key }) where operands.isEmpty || operands.contains(kind) {
+            do {
+                guard let next = try await updates.candidate(adapter) else { say("– \(kind) \(adapter.version) is the newest that's been out 2 days"); continue }
+                let result = try await updates.compare(kind, adapter, with: next.version, needs: try folder.needs(kind))
+                if result.problems.isEmpty {
+                    adapters[kind] = next
+                    say("✓ \(kind) \(adapter.version) → \(next.version)")
+                } else {
+                    say("✗ \(kind) \(next.version) differs from \(adapter.baseline)")
+                    report += ["## \(kind) \(next.version) differs from \(adapter.baseline)", ""] + result.problems.map { "- `\($0)`" } + [""]
+                }
+                for line in result.problems { say("    \(line)") }
+                for line in result.news { say("    new: \(line)") }
+            } catch {
+                say("✗ \(kind): \(error)")
+                report += ["## \(kind) couldn't be tried", "", "```", "\(error)", "```", ""]
+            }
+        }
+        try folder.write(adapters)
+        if let reportFile, !report.isEmpty { try report.joined(separator: "\n").write(toFile: reportFile, atomically: true, encoding: .utf8) }
+
+    case "approve":
+        // approve <claude|codex> <version>: never an older one, and only what npm says is theirs.
+        var adapters = try folder.adapters()
+        guard operands.count == 2, var adapter = adapters[operands[0]] else { fail("approve <claude|codex> <version>") }
+        let version = operands[1].trimmingCharacters(in: .whitespacesAndNewlines)
+        guard version != adapter.version else { say("– \(operands[0]) stays on \(version)"); break }
+        guard Names.isNewer(version, than: adapter.version) else { fail("\(operands[0]) has \(adapter.version), which is newer") }
+        adapter.version = version
+        try await AdapterUpdates(web: web).verify(&adapter)
+        adapters[operands[0]] = adapter
+        try folder.write(adapters)
+        say("✓ \(operands[0]) \(version)")
+
+    case "rehearse":
+        // One adapter by hand, keeping what was said: rehearse <claude|codex> <version> <log>
+        guard operands.count == 3, let adapter = try folder.adapters()[operands[0]] else { fail("rehearse <claude|codex> <version> <log file>") }
+        let shape = try Rehearsal(kind: operands[0], package: adapter.package, version: operands[1], needs: try folder.needs(operands[0]))
+            .perform(log: URL(fileURLWithPath: operands[2]))
+        say("\(shape.fields.count) fields; asks for \(shape.requests.sorted())")
 
     case "keygen":
         let key = Curve25519.Signing.PrivateKey()

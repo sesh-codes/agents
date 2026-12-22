@@ -43,6 +43,19 @@ public struct Folder: Sendable {
     /// Words that name someone's agent, with the GitHub owners who may use them unlabeled (`makers.json`).
     public func makers() throws -> [String: [String]] { try table("makers.json") ?? [:] }
 
+    /// Sesh's built-in adapters (`adapters/adapters.json`), by agent.
+    public func adapters() throws -> [String: Adapter] { try table("adapters/adapters.json") ?? [:] }
+    public func write(_ adapters: [String: Adapter]) throws {
+        let encoder = JSONEncoder()
+        encoder.outputFormatting = [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes]
+        try (encoder.encode(adapters) + Data("\n".utf8)).write(to: root.appendingPathComponent("adapters/adapters.json"))
+    }
+    /// The code Sesh changes in its own copy of an adapter (`adapters/<agent>.js`), if any.
+    public func needs(_ agent: String) throws -> String? {
+        guard Names.isPlain(agent), let code = try? String(contentsOf: root.appendingPathComponent("adapters/\(agent).js"), encoding: .utf8) else { return nil }
+        return String(code.dropLast(code.hasSuffix("\n") ? 1 : 0))
+    }
+
     private func table<T: Decodable>(_ name: String) throws -> T? {
         let file = root.appendingPathComponent(name)
         guard FileManager.default.fileExists(atPath: file.path) else { return nil }

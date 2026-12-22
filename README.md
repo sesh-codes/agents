@@ -36,6 +36,19 @@ swift run agent-list check <id>
 swift run agent-list try <id>
 ```
 
+## The adapters for Claude and Codex
+
+Claude Code and Codex are built in to Sesh, which runs them through [claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp) and [codex-acp](https://github.com/agentclientprotocol/codex-acp). The list names a version of each (`adapters/adapters.json`), so Sesh can move to a newer one without a release of its own.
+
+Every day the newest release that has been out for 2 days, and that npm verified was built in its own repo, plays a session against `baseline`, the one Sesh is known to understand. A stand-in answers for the model, so there's no account and no key. If a field, a tool or a mode is gone, or something has another type, the version waits and an issue says what changed. Otherwise it goes out with the next list.
+
+```sh
+swift run agent-list adapters                       # compare the newest with the baseline
+swift run agent-list rehearse codex 2.16.1 log.txt  # one of them, keeping what was said
+```
+
+`adapters/codex.js` is code Sesh changes in its own copy of codex-acp. A version without it waits too.
+
 ## Report one
 
 To report an agent that's malicious, broken or not what it says, [open an issue](https://github.com/sesh-codes/agents/issues). For something that shouldn't be public yet, use [a private report](https://github.com/sesh-codes/agents/security/advisories/new). An id in `withdrawn.json` leaves the list at the next publish, the registry's included.

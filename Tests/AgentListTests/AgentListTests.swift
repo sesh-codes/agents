@@ -94,6 +94,52 @@ import Testing
         #expect(throws: (any Error).self) { try Published.merge(registry: Data(#"{"agents":[]}"#.utf8), ours: ours, community: [:], withdrawn: [:], icons: "", now: .now) }
     }
 
+    @Test func tellsWhatAClientWouldTripOn() throws {
+        func shape(_ messages: String..., asks: Set<String> = []) throws -> Shape {
+            var shape = Shape()
+            for message in messages { shape.add(try #require(JSON(Data(message.utf8))), at: "session/new") }
+            shape.requests = asks
+            return shape
+        }
+        let old = try shape(#"{"configOptions":[{"id":"fast-mode","type":"boolean","currentValue":false}],"title":"Hi","kind":"edit"}"#)
+        #expect(Shape.problems(old: old, also: old, new: old).isEmpty)
+        // Added fields, a word changed that nobody reads, a null: fine.
+        let more = try shape(#"{"configOptions":[{"id":"fast-mode","type":"boolean","currentValue":true,"x":1}],"title":"Bye","kind":"edit","extra":{"a":1}}"#, #"{"title":null}"#)
+        #expect(Shape.problems(old: old, also: old, new: more).isEmpty)
+        #expect(Shape.news(old: old, also: old, new: more).filter { $0.contains("extra") } == ["session/new.extra"], "one line for the whole of it")
+        // Codex's Fast mode, a switch that became a list.
+        let list = try shape(#"{"configOptions":[{"id":"fast-mode","type":"select","currentValue":"off"}],"title":"Hi","kind":"edit"}"#)
+        #expect(Shape.problems(old: old, also: old, new: list) == ["gone: session/new.configOptions[]<boolean>"])
+        // Another type, a tool kind that's gone, and a new question for the client.
+        #expect(Shape.problems(old: old, also: old, new: try shape(#"{"configOptions":[{"id":"fast-mode","type":"boolean","currentValue":false}],"title":7,"kind":"other"}"#, asks: ["fs/read"]))
+            == ["gone: session/new.kind = edit", "changed: session/new.title was string, is number too", "asks its client for fs/read"])
+        // What only one of two runs of the old one had is chance.
+        #expect(Shape.problems(old: old, also: list, new: list).isEmpty)
+        // Ids as keys don't count.
+        #expect(!Shape.isName("toolu_01AbC345") && !Shape.isName("/tmp/w/note.txt") && Shape.isName("claudeCode"))
+    }
+
+    @Test func theListNamesAdapterVersionsOnly() throws {
+        let adapter = Adapter(package: "@a/b", baseline: "1.0.0", version: "1.2.0", bundles: "2.0.0", seshd: "0.74.0")
+        let (list, _) = try Published.merge(registry: Data(#"{"agents":[{"id":"a"}]}"#.utf8), ours: [], community: [:], withdrawn: [:], adapters: ["claude": adapter], icons: "", now: .now)
+        #expect(JSON(list)?["adapters"] == ["claude": ["version": "1.2.0", "bundles": "2.0.0", "seshd": "0.74.0"]])
+    }
+
+    /// The stand-in for the model, over HTTP as an adapter calls it.
+    @Test func theStandInAnswersLikeTheModels() async throws {
+        let server = try ModelServer(StandInModel.anthropic)
+        defer { server.stop() }
+        var request = URLRequest(url: URL(string: "http://127.0.0.1:\(server.port)/v1/messages?beta=true")!)
+        request.httpMethod = "POST"
+        request.httpBody = Data(#"{"model":"m","stream":true,"tools":[{"name":"Bash"}],"messages":[{"role":"user","content":[{"type":"text","text":"REHEARSE-shell"}]}]}"#.utf8)
+        let reply = String(decoding: try await URLSession.shared.data(for: request).0, as: UTF8.self)
+        #expect(reply.contains("event: message_start") && reply.contains(#""name":"Bash""#) && reply.contains(#""stop_reason":"tool_use""#))
+        let done = StandInModel.anthropic("POST", "/v1/messages", Data(#"{"tools":[{"name":"Bash"}],"messages":[{"role":"user","content":[{"type":"tool_result"}]}]}"#.utf8))
+        #expect(done.parts.joined().contains("It is done"))
+        let codex = StandInModel.openAI("POST", "/v1/responses", Data(#"{"input":[{"type":"additional_tools","tools":[{"type":"namespace","name":"functions","tools":[{"type":"custom","name":"exec"}]}]},{"role":"user","content":[{"text":"REHEARSE-shell"}]}]}"#.utf8))
+        #expect(codex.parts.joined().contains("tools.exec_command(") && codex.parts.joined().contains(#""namespace":"functions""#))
+    }
+
     @Test func onlyTheRightKeyOpensTheList() throws {
         let key = Curve25519.Signing.PrivateKey()
         let list = Data(#"{"agents":["é"]}"#.utf8)
