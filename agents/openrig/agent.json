@@ -1,0 +1,17 @@
+{
+  "authors" : [
+    "mvschwarz"
+  ],
+  "description" : "Send work to your OpenRig team of agents and follow it through to the result",
+  "distribution" : {
+    "npx" : {
+      "package" : "@openrig/acp@0.7.32"
+    }
+  },
+  "id" : "openrig",
+  "license" : "Apache-2.0",
+  "name" : "OpenRig",
+  "repository" : "https://github.com/mvschwarz/openrig",
+  "version" : "0.7.32",
+  "website" : "https://openrig.dev"
+}

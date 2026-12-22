@@ -1,0 +1,45 @@
+{
+  "authors" : [
+    "haegyung <g@theprometheus.xyz>"
+  ],
+  "description" : "Binary-distributed ACP bridge for Codex CLI, with Claude Code and Gemini as lightweight backends that require preinstalled/authenticated upstream CLIs.",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/theprometheusxyz/xsfire-camp/releases/download/v0.9.28/xsfire-camp-0.9.28-aarch64-apple-darwin.tar.gz",
+        "cmd" : "./xsfire-camp",
+        "sha256" : "8b241157018e0e40f1b92962704f012b3bd24305b23c7cd0bd4a73a724eded9d"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/theprometheusxyz/xsfire-camp/releases/download/v0.9.28/xsfire-camp-0.9.28-x86_64-apple-darwin.tar.gz",
+        "cmd" : "./xsfire-camp",
+        "sha256" : "76fad2870d2b54fe45ebbc7de0db4988af43a3e600dfe7fba0cc712519d0a8d4"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/theprometheusxyz/xsfire-camp/releases/download/v0.9.28/xsfire-camp-0.9.28-aarch64-unknown-linux-gnu.tar.gz",
+        "cmd" : "./xsfire-camp",
+        "sha256" : "e1b9335df2036f1cd74270e09c4a42c4912f40b23bc999c02973a89331649010"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/theprometheusxyz/xsfire-camp/releases/download/v0.9.28/xsfire-camp-0.9.28-x86_64-unknown-linux-gnu.tar.gz",
+        "cmd" : "./xsfire-camp",
+        "sha256" : "b53bae64c7852c7aad6d94405089e30f3f9fd2a3e3c83a4828ae17849275f99a"
+      },
+      "windows-aarch64" : {
+        "archive" : "https://github.com/theprometheusxyz/xsfire-camp/releases/download/v0.9.28/xsfire-camp-0.9.28-aarch64-pc-windows-msvc.zip",
+        "cmd" : "./xsfire-camp.exe",
+        "sha256" : "c9f181c6754969e27957431b509ad8350475805b9297f6a4807b41ee784e16f1"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/theprometheusxyz/xsfire-camp/releases/download/v0.9.28/xsfire-camp-0.9.28-x86_64-pc-windows-msvc.zip",
+        "cmd" : "./xsfire-camp.exe",
+        "sha256" : "e095e2c48a70285bc53a3791b892ee4a98d605a30e04ebf81baabbf0b22eca78"
+      }
+    }
+  },
+  "id" : "xsfire-camp",
+  "license" : "CC-BY-NC-SA-4.0",
+  "name" : "xsfire-camp",
+  "repository" : "https://github.com/theprometheusxyz/xsfire-camp",
+  "version" : "0.9.28"
+}

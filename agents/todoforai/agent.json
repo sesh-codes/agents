@@ -1,0 +1,20 @@
+{
+  "authors" : [
+    "TODOforAI"
+  ],
+  "description" : "Cloud agents with your own devices attached: shell, files and tools run on your machines through the bridge, permissions and diffs review in the editor",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "acp"
+      ],
+      "package" : "@todoforai/cli@0.1.111"
+    }
+  },
+  "id" : "todoforai",
+  "license" : "proprietary",
+  "name" : "TODOforAI",
+  "repository" : "https://github.com/todoforai/cli",
+  "version" : "0.1.111",
+  "website" : "https://todofor.ai"
+}

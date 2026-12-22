@@ -1,0 +1,55 @@
+{
+  "authors" : [
+    "Ge Wangyang"
+  ],
+  "description" : "Local-first coding agent that runs on your machine and speaks ACP to your editor.",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/lg841226/Gradum/releases/download/v1.0.2/gradum-darwin-arm64.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "GradumServer.app/Contents/MacOS/GradumServerBin",
+        "sha256" : "6e13c39ca330d304d1cf7ae78199db5de51a83587bea6cad1084802344639b41"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/lg841226/Gradum/releases/download/v1.0.2/gradum-darwin-x64.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "GradumServer.app/Contents/MacOS/GradumServerBin",
+        "sha256" : "fa7f12a16c045944bfe0b69127a5e116feaecafca6b9b79c70c677467cea9153"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/lg841226/Gradum/releases/download/v1.0.2/gradum-linux-arm64.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "GradumServer/bin/GradumServer",
+        "sha256" : "33771a00f69659337e394123f8bb1deae0367f57490144196eefc97cf04396e5"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/lg841226/Gradum/releases/download/v1.0.2/gradum-linux-x64.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "GradumServer/bin/GradumServer",
+        "sha256" : "9527dd8df0cad311efb690d938a1e248e9623f2ebb7ffe8e5c33851e24923c23"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/lg841226/Gradum/releases/download/v1.0.2/gradum-windows-x64.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "GradumServer/GradumServer.exe",
+        "sha256" : "3031a871135fd3013b62907db4b32f8faf7c6c778ec21a790c6faacc7eec2eee"
+      }
+    }
+  },
+  "id" : "gradum",
+  "license" : "MIT",
+  "name" : "Gradum",
+  "repository" : "https://github.com/lg841226/Gradum",
+  "version" : "1.0.2"
+}

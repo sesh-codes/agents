@@ -1,0 +1,16 @@
+{
+  "authors" : [
+    "Francisco Pizarro"
+  ],
+  "description" : "ACP wrapper for Codebuff's agent engine",
+  "distribution" : {
+    "npx" : {
+      "package" : "codebuff-agent-acp@0.1.1"
+    }
+  },
+  "id" : "codebuff-acp",
+  "license" : "Apache-2.0",
+  "name" : "Codebuff Agent",
+  "repository" : "https://github.com/dvaJi/codebuff-agent-acp",
+  "version" : "0.1.1"
+}

@@ -1,0 +1,64 @@
+{
+  "authors" : [
+    "ECOSTACK TECHNOLOGY OÜ"
+  ],
+  "description" : "Terminal-first AI coding agent: multi-provider models, subagent fleets, MCP tools and per-call approvals.",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/WrongStack/WrongStack/releases/download/v1.8.17/wstack-darwin-arm64",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./wstack-darwin-arm64",
+        "sha256" : "4e09490b76daff50a23e6d9147252cb2270a1099eada0e5262803cd2c019bc43"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/WrongStack/WrongStack/releases/download/v1.8.17/wstack-darwin-x64",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./wstack-darwin-x64",
+        "sha256" : "955e103aa5645cc09efd9db47b418ef4afe4ee9a6f3269d9d5398b7437ab869c"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/WrongStack/WrongStack/releases/download/v1.8.17/wstack-linux-arm64",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./wstack-linux-arm64",
+        "sha256" : "a30cbb64bb97e6aedf3c67d14c80f9b97ac565f2ef5e85683295697de99fbc83"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/WrongStack/WrongStack/releases/download/v1.8.17/wstack-linux-x64",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./wstack-linux-x64",
+        "sha256" : "e7f92b7ba147b40b7a8895913149c3f16a569028b64a183463741b8c4de2116b"
+      },
+      "windows-aarch64" : {
+        "archive" : "https://github.com/WrongStack/WrongStack/releases/download/v1.8.17/wstack-windows-arm64.exe",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./wstack-windows-arm64.exe",
+        "sha256" : "8c7a57c28eeeb8b20e1a3256f983572de0e51b59410af5d9f4347b515fba1677"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/WrongStack/WrongStack/releases/download/v1.8.17/wstack-windows-x64.exe",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./wstack-windows-x64.exe",
+        "sha256" : "c0b31c93f4db3a510a7b35f758e29c58f4bdb9bcf525043c75105d8b6b3f400f"
+      }
+    }
+  },
+  "id" : "wrongstack",
+  "license" : "MIT",
+  "name" : "WrongStack",
+  "repository" : "https://github.com/WrongStack/WrongStack",
+  "version" : "1.8.17",
+  "website" : "https://wrongstack.com"
+}

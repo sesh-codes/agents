@@ -1,0 +1,56 @@
+{
+  "authors" : [
+    "digio"
+  ],
+  "description" : "Advanced multimodal AI assistant",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/digiogithub/pando/releases/download/v1.14.0/pando-darwin-arm64.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./pando-darwin-arm64",
+        "sha256" : "03c5539e9d9dc2a358f5cabfbc185405f4fc25340df86b91f8d626c246f36685"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/digiogithub/pando/releases/download/v1.14.0/pando-darwin-x64.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./pando-darwin-x64",
+        "sha256" : "d1833d4191b14b257b4c670b4cf7cff0d4477fbe7f0840a71a8817b728c75893"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/digiogithub/pando/releases/download/v1.14.0/pando-linux-arm64.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./pando-linux-arm64",
+        "sha256" : "b6fbbff2e72073e9c1bbdd5c9392579eeca2ad93d38efd2fcf2fc25c81768b73"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/digiogithub/pando/releases/download/v1.14.0/pando-linux-x64.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./pando-linux-x64",
+        "sha256" : "221a685757cdcc66a1baa913ef03d2ec7b1bc22de2982818ab3f154d9db5e108"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/digiogithub/pando/releases/download/v1.14.0/pando-windows-x64.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./pando-windows-x64.exe",
+        "sha256" : "cde247003354684f8ce88f082a02d6a91fbaecd6ac74b28cecc4bdb59d790c8c"
+      }
+    }
+  },
+  "id" : "pando",
+  "license" : "MIT",
+  "name" : "Pando",
+  "repository" : "https://github.com/digiogithub/pando",
+  "version" : "1.14.0",
+  "website" : "https://madeindigio.github.io/pando-docs/en/"
+}

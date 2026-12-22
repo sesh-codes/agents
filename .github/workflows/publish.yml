@@ -1,0 +1,72 @@
+# Every hour: agents move to their newest releases, and the signed list goes out.
+#
+# The first job runs other people's programs, so it has no secrets and can't write here: all it
+# hands on is a patch. The second has the signing key and runs none of them.
+name: Publish
+on:
+  schedule: [{cron: "17 * * * *"}]
+  push: {branches: [main]}
+  workflow_dispatch:
+permissions: {}
+concurrency: {group: publish}
+jobs:
+  update:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    permissions: {contents: read}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - run: swift build --product agent-list && cp "$(swift build --show-bin-path)/agent-list" "$RUNNER_TEMP/"
+      - name: Move each agent to its newest release, and check it
+        env: {GITHUB_TOKEN: "${{ github.token }}"}
+        run: |
+          "$RUNNER_TEMP/agent-list" update --jobs 8
+          "$RUNNER_TEMP/agent-list" check --changed --drop --jobs 8
+      - name: Start what changed, each in a throwaway container
+        run: |
+          "$RUNNER_TEMP/agent-list" try --changed --drop --jobs 2
+          git diff --output="$RUNNER_TEMP/update.patch" -- agents
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: {name: update, path: "${{ runner.temp }}/update.patch", retention-days: 7}
+
+  publish:
+    needs: update
+    if: always() && !cancelled()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    environment: {name: publish, url: "${{ steps.pages.outputs.page_url }}"}
+    permissions: {contents: write, pages: write, id-token: write}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {ref: main}
+      - run: swift build --product agent-list && cp "$(swift build --show-bin-path)/agent-list" "$RUNNER_TEMP/"
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        if: needs.update.result == 'success'
+        with: {name: update, path: "${{ runner.temp }}/update"}
+      - name: Take the updates
+        if: needs.update.result == 'success'
+        env: {GITHUB_TOKEN: "${{ github.token }}"}
+        run: |
+          patch="$RUNNER_TEMP/update/update.patch"
+          test -s "$patch" || exit 0
+          # Only versions of agents already here: nothing new, nothing gone, no other file.
+          if git apply --summary "$patch" | grep . ; then echo "The patch adds, removes or renames files"; exit 1; fi
+          if git apply --numstat "$patch" | cut -f3 | grep -vE '^agents/[a-z0-9][a-z0-9._+-]*/agent\.json$'; then echo "The patch changes something else"; exit 1; fi
+          git apply "$patch"
+          "$RUNNER_TEMP/agent-list" check --changed --drop --jobs 8
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --quiet -m "Update agents" -- agents
+          git push --quiet
+      - name: Build and sign the list
+        env: {AGENT_LIST_KEY: "${{ secrets.AGENT_LIST_KEY }}"}
+        run: |
+          "$RUNNER_TEMP/agent-list" build "$RUNNER_TEMP/site"
+          "$RUNNER_TEMP/agent-list" verify "$RUNNER_TEMP/site/list.json" "$(cat public-key)"
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with: {path: "${{ runner.temp }}/site"}
+      - id: pages
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

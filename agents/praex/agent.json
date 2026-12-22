@@ -1,0 +1,48 @@
+{
+  "authors" : [
+    "Praex"
+  ],
+  "description" : "Open source coding agent that runs on its own post-trained open models or your own keys",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/ailucius/praex-cli/releases/download/v0.1.108/praex-darwin-arm64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./praex",
+        "sha256" : "62a7f2fc669ff0e500f8b9aa795b063fecc1c242b5454b20fc69d991e791ff37"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/ailucius/praex-cli/releases/download/v0.1.108/praex-darwin-x64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./praex",
+        "sha256" : "23a446fe860a448a63905423a93c02224af97408d7b62393235e4bf6dda39e9d"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/ailucius/praex-cli/releases/download/v0.1.108/praex-linux-x64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./praex",
+        "sha256" : "3fe3656edbea2b4bcd85f5c6f99810c6a502041ac614b936579fa763a6835549"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/ailucius/praex-cli/releases/download/v0.1.108/praex-windows-x64.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./praex.exe",
+        "sha256" : "8b74cffba032f804a4e5f58ddd539a6fd8a5b6c9eca007ec50fca0d2edf55367"
+      }
+    }
+  },
+  "id" : "praex",
+  "license" : "MIT",
+  "name" : "Praex",
+  "repository" : "https://github.com/ailucius/praex-cli",
+  "version" : "0.1.108",
+  "website" : "https://praex.ai"
+}

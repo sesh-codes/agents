@@ -1,0 +1,64 @@
+{
+  "authors" : [
+    "Waibee"
+  ],
+  "description" : "The agent that works where you do - terminal or IDE. Write code, run commands, automate chores, dig through a repo. Parallel sessions, asks before touching your shell, and plugs into MCP, skills, hooks, and plugins.",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/waibee-main/waibee-code/releases/download/v0.6.0/waibee-0.6.0-aarch64-apple-darwin.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./waibee",
+        "sha256" : "ed769d9733292bde2f211756d4a1c46ee332b8264a5cef28dce2b58bf296d7d2"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/waibee-main/waibee-code/releases/download/v0.6.0/waibee-0.6.0-x86_64-apple-darwin.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./waibee",
+        "sha256" : "146d3a0da984b4e8dd755452a46ad158b7bb966ef1814ea25ac6bc98ca255419"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/waibee-main/waibee-code/releases/download/v0.6.0/waibee-0.6.0-aarch64-unknown-linux-gnu.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./waibee",
+        "sha256" : "e5f35e50faaafa276770c6deb78a9db15b1b6fb5e07b1e2b229d3f78afcc7500"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/waibee-main/waibee-code/releases/download/v0.6.0/waibee-0.6.0-x86_64-unknown-linux-gnu.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./waibee",
+        "sha256" : "eccfe0ba92bf79e73b2b2164c788f9c5e421dd17d8577d602098f74fa38b491a"
+      },
+      "windows-aarch64" : {
+        "archive" : "https://github.com/waibee-main/waibee-code/releases/download/v0.6.0/waibee-0.6.0-aarch64-pc-windows-msvc.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./waibee.exe",
+        "sha256" : "5441dd9cb5d352a736db400972a2cb3ea24e3247a1f8ce121ee75ac90b6e9631"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/waibee-main/waibee-code/releases/download/v0.6.0/waibee-0.6.0-x86_64-pc-windows-msvc.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./waibee.exe",
+        "sha256" : "43897992a800351c7a3314828c9531734315f29228f41c661416da738054a478"
+      }
+    }
+  },
+  "id" : "waibee",
+  "license" : "proprietary",
+  "name" : "Waibee Code",
+  "repository" : "https://github.com/waibee-main/waibee-code",
+  "version" : "0.6.0",
+  "website" : "https://github.com/waibee-main/waibee-code"
+}

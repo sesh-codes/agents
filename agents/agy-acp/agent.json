@@ -1,0 +1,16 @@
+{
+  "authors" : [
+    "maojindao55 <hobby0524@gmail.com>"
+  ],
+  "description" : "Community ACP adapter bridge for the Google Antigravity CLI (agy) built on native JSON-stream output, with session persistence and MCP support.",
+  "distribution" : {
+    "npx" : {
+      "package" : "agy-acp-bridge@0.3.11"
+    }
+  },
+  "id" : "agy-acp",
+  "license" : "Apache-2.0",
+  "name" : "Antigravity ACP Bridge",
+  "repository" : "https://github.com/maojindao55/agy-acp",
+  "version" : "0.3.11"
+}

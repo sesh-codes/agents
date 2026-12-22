@@ -1,0 +1,20 @@
+{
+  "authors" : [
+    "Madhusudhan Vasanth Kumar"
+  ],
+  "description" : "A coding agent with an OS sandbox, approvals and an audit log. Use Claude, OpenRouter or a local model. macOS and Linux (on Windows, use WSL).",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "acp"
+      ],
+      "package" : "@garuda-agent/garuda@0.23.0"
+    }
+  },
+  "id" : "garuda",
+  "license" : "Apache-2.0",
+  "name" : "Garuda",
+  "repository" : "https://github.com/madhu-sv/garuda",
+  "version" : "0.23.0",
+  "website" : "https://madhu-sv.github.io/garuda/"
+}

@@ -1,0 +1,20 @@
+{
+  "authors" : [
+    "Siada Team"
+  ],
+  "description" : "Context-aware coding agent with cross-session persistent memory, specialized sub-agents, and cross-platform shell execution.",
+  "distribution" : {
+    "uvx" : {
+      "args" : [
+        "--acp"
+      ],
+      "package" : "siada-cli==1.7.41"
+    }
+  },
+  "id" : "siada-cli",
+  "license" : "Apache-2.0",
+  "name" : "Siada CLI",
+  "repository" : "https://github.com/liauto-siada/siada-cli",
+  "version" : "1.7.41",
+  "website" : "https://github.com/liauto-siada/siada-cli"
+}

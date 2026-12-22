@@ -1,0 +1,20 @@
+{
+  "authors" : [
+    "Whq02"
+  ],
+  "description" : "Mercury CLI: run multiple AI coding sessions in one terminal. Mix and match model providers, spawn cross-company agents, and use built-in debugging, screen control, and voice dictation.",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "acp"
+      ],
+      "package" : "mercury-tech-cli@1.1.10"
+    }
+  },
+  "id" : "mercury-cli",
+  "license" : "Apache-2.0",
+  "name" : "Mercury CLI",
+  "repository" : "https://github.com/Whq02/MercuryCLI",
+  "version" : "1.1.10",
+  "website" : "https://mercury-cli.ai"
+}

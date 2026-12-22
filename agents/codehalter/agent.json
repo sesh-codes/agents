@@ -1,0 +1,41 @@
+{
+  "authors" : [
+    "Thomas Bocek"
+  ],
+  "description" : "ACP-only coding agent that runs in a devcontainer sandbox against any OpenAI-compatible LLM (llama.cpp, Ollama, vLLM, ...)",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/tbocek/codehalter/releases/download/v25/codehalter-darwin-arm64",
+        "cmd" : "./codehalter-darwin-arm64",
+        "sha256" : "14b3bf4bbb05629c80588d66ef0c6bc22d1d6b805d005edc21666d8350c09916"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/tbocek/codehalter/releases/download/v25/codehalter-darwin-amd64",
+        "cmd" : "./codehalter-darwin-amd64",
+        "sha256" : "825064730ba9e9307d7c2b4be88f67ab2fb0ee56bda13dc86e2ee90959070668"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/tbocek/codehalter/releases/download/v25/codehalter-linux-arm64",
+        "cmd" : "./codehalter-linux-arm64",
+        "sha256" : "c090823493affbd7c314a70e704f6e74d43bc40bb15d607d57cc60cdd9d900a2"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/tbocek/codehalter/releases/download/v25/codehalter-linux-amd64",
+        "cmd" : "./codehalter-linux-amd64",
+        "sha256" : "9563157a852607cf8d03cc25c406700be659e097fe1d7de3c3591c1638005ed5"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/tbocek/codehalter/releases/download/v25/codehalter-windows-amd64.exe",
+        "cmd" : "./codehalter-windows-amd64.exe",
+        "sha256" : "b3bd4e7a8a1657f24f8903de78e7b5cc35c810f6badbb8707d0d18e71684429a"
+      }
+    }
+  },
+  "id" : "codehalter",
+  "license" : "MIT",
+  "name" : "codehalter",
+  "repository" : "https://github.com/tbocek/codehalter",
+  "version" : "25.0.0",
+  "website" : "https://tbocek.github.io/codehalter/"
+}

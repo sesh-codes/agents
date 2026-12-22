@@ -1,0 +1,20 @@
+{
+  "authors" : [
+    "DataLab Rotterdam"
+  ],
+  "description" : "ACP agent for DataLab Rotterdam's Nova AI, with tool calling, permissions, sessions, memory and MCP for editors/IDEs",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "--acp"
+      ],
+      "package" : "@datalabrotterdam/nova-ai-agent@1.2.0"
+    }
+  },
+  "id" : "nova-ai",
+  "license" : "Apache-2.0",
+  "name" : "Nova AI",
+  "repository" : "https://github.com/Datalab-Rotterdam/nova-ai-cli",
+  "version" : "1.2.0",
+  "website" : "https://github.com/Datalab-Rotterdam/nova-ai-cli/tree/main/packages/agent#readme"
+}

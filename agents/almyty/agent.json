@@ -1,0 +1,17 @@
+{
+  "authors" : [
+    "Almyty Inc."
+  ],
+  "description" : "Use the agents you build in almyty from an ACP-compatible editor, with your choice of models and tools.",
+  "distribution" : {
+    "npx" : {
+      "package" : "@almyty/acp-server@1.5.18"
+    }
+  },
+  "id" : "almyty",
+  "license" : "Apache-2.0",
+  "name" : "almyty",
+  "repository" : "https://github.com/almyty-inc/almyty",
+  "version" : "1.5.18",
+  "website" : "https://docs.almyty.com/cli/acp-server"
+}

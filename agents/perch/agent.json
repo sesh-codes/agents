@@ -1,0 +1,20 @@
+{
+  "authors" : [
+    "Perch AI"
+  ],
+  "description" : "Perch Terminal coding agent: reads, edits and runs code in your project",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "acp"
+      ],
+      "package" : "perchai-cli@2.4.153"
+    }
+  },
+  "id" : "perch",
+  "license" : "proprietary",
+  "name" : "Perch Terminal",
+  "repository" : "https://github.com/Perch-Terminal-AI/perch-terminal",
+  "version" : "2.4.153",
+  "website" : "https://perchai.app/cli"
+}

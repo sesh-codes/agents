@@ -1,0 +1,41 @@
+{
+  "authors" : [
+    "Nrupal Akolkar"
+  ],
+  "description" : "Read-only code-graph agent: indexes a repository into a deterministic graph of symbols, calls, imports, and heritage, then answers structural questions (descendants, blast radius, paths, diagnostics) with a tamper-evident audit chain and HMAC-signed proof certificates for snapshots.",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/nrupala/codetopo/releases/download/v0.11.0/codetopo-acp-darwin-aarch64.tar.gz",
+        "cmd" : "./codetopo-acp",
+        "sha256" : "b58997a7cfed5f56293c3e02f39b26904f773e4d700ccd4ea3c9b573eb70f72c"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/nrupala/codetopo/releases/download/v0.11.0/codetopo-acp-darwin-x86_64.tar.gz",
+        "cmd" : "./codetopo-acp",
+        "sha256" : "8d746a332e1d9a30b68bf59c343f4f83ffdef53ab8b837ce777302e2189bec0d"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/nrupala/codetopo/releases/download/v0.11.0/codetopo-acp-linux-aarch64.tar.gz",
+        "cmd" : "./codetopo-acp",
+        "sha256" : "ea368197dfdcaa78a0c9f5b23f9e4f2c7b3de23a849d02aed6718f4f8befa388"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/nrupala/codetopo/releases/download/v0.11.0/codetopo-acp-linux-x86_64.tar.gz",
+        "cmd" : "./codetopo-acp",
+        "sha256" : "77e28f875e528dbbaba0b00bf0782e129de85d8bcfa915a3cb66fcd9a21fed84"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/nrupala/codetopo/releases/download/v0.11.0/codetopo-acp-windows-x86_64.zip",
+        "cmd" : "codetopo-acp.exe",
+        "sha256" : "4c3226234ab27780fbbae8761888a6ba125e025222cb3c00ed888693bce09ccf"
+      }
+    }
+  },
+  "id" : "codetopo",
+  "license" : "AGPL-3.0-or-later",
+  "name" : "codetopo",
+  "repository" : "https://github.com/nrupala/codetopo",
+  "version" : "0.11.0",
+  "website" : "https://aimlds.org/codetopo"
+}

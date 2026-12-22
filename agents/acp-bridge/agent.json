@@ -1,0 +1,56 @@
+{
+  "authors" : [
+    "Blake Labs <blake@wchung.tw>"
+  ],
+  "description" : "ACP adapter for local AI — turns any local LLM backend (Ollama native, llama.cpp, or any OpenAI-compatible endpoint) into an ACP-compatible agent. Single ~5MB static Rust binary, zero runtime dependencies, zero telemetry; tools sandboxed to the session working directory.",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/BlakeHung/acp-bridge/releases/download/v0.10.0/acp-bridge-darwin-arm64",
+        "args" : [
+
+        ],
+        "cmd" : "./acp-bridge",
+        "sha256" : "599db15aae499672f0b99ac28a74e4740bc92e9e21854e6a10b64afa9f1a8c98"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/BlakeHung/acp-bridge/releases/download/v0.10.0/acp-bridge-darwin-amd64",
+        "args" : [
+
+        ],
+        "cmd" : "./acp-bridge",
+        "sha256" : "4d9251d655a290c0416524e9643fc6b1378b99a8fb9a6792a6c93ad9db5b7294"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/BlakeHung/acp-bridge/releases/download/v0.10.0/acp-bridge-linux-arm64",
+        "args" : [
+
+        ],
+        "cmd" : "./acp-bridge",
+        "sha256" : "fbe1dcf40c55be14224ec01f02b1b4d84732ea47cba66f341605d7e8b81a305c"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/BlakeHung/acp-bridge/releases/download/v0.10.0/acp-bridge-linux-amd64",
+        "args" : [
+
+        ],
+        "cmd" : "./acp-bridge",
+        "sha256" : "bfd15d8e23dc1c348e18d108e6e13209f00fd3599687a2771f6f0c34a87ab362"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/BlakeHung/acp-bridge/releases/download/v0.10.0/acp-bridge-windows-amd64.exe",
+        "args" : [
+
+        ],
+        "cmd" : "./acp-bridge.exe",
+        "sha256" : "fd01606202cf6be9845752816f503507f4d77087858f84cbe182e768cc691caf"
+      }
+    }
+  },
+  "id" : "acp-bridge",
+  "license" : "MIT",
+  "name" : "acp-bridge",
+  "repository" : "https://github.com/BlakeHung/acp-bridge",
+  "version" : "0.10.0",
+  "website" : "https://wchung.tw/acp-bridge/"
+}

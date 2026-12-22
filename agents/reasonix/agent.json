@@ -1,0 +1,20 @@
+{
+  "authors" : [
+    "esengine"
+  ],
+  "description" : "DeepSeek-native coding agent with cache-first context and verified delivery",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "acp"
+      ],
+      "package" : "reasonix@2.61.0"
+    }
+  },
+  "id" : "reasonix",
+  "license" : "MIT",
+  "name" : "Reasonix",
+  "repository" : "https://github.com/esengine/DeepSeek-Reasonix",
+  "version" : "2.61.0",
+  "website" : "https://reasonix.io"
+}

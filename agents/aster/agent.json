@@ -1,0 +1,56 @@
+{
+  "authors" : [
+    "chiziaruhoma"
+  ],
+  "description" : "Terminal coding agent that reviews changes, edits files, and runs commands with any OpenAI-compatible provider, served over ACP on stdio.",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/Zfinix/aster/releases/download/cli-v0.8.0/aster-0.8.0-aarch64-apple-darwin.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./aster-0.8.0-aarch64-apple-darwin/aster",
+        "sha256" : "fa0972611bbef0eec7689da6f98bbaae1bd22536afb6bbbd44480b96b5170d1e"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/Zfinix/aster/releases/download/cli-v0.8.0/aster-0.8.0-x86_64-apple-darwin.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./aster-0.8.0-x86_64-apple-darwin/aster",
+        "sha256" : "dc6f94c3acc048eadd4206bc5fb345ec3c96b884eaafd578211b0bb18929af6a"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/Zfinix/aster/releases/download/cli-v0.8.0/aster-0.8.0-aarch64-unknown-linux-gnu.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./aster-0.8.0-aarch64-unknown-linux-gnu/aster",
+        "sha256" : "0d41f84c6de060da74df0f3c49342d3894fb87ea043dcd67d747f0144883d306"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/Zfinix/aster/releases/download/cli-v0.8.0/aster-0.8.0-x86_64-unknown-linux-gnu.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./aster-0.8.0-x86_64-unknown-linux-gnu/aster",
+        "sha256" : "2d6fe83120377bdd592f6e6e93a7e3b2e7a1aa58e455392402cebf7ede06ba15"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/Zfinix/aster/releases/download/cli-v0.8.0/aster-0.8.0-x86_64-pc-windows-msvc.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "aster-0.8.0-x86_64-pc-windows-msvc/aster.exe",
+        "sha256" : "2f75244401f99d1b300084bf8276837d189246c38dad045de41354f15f995a3d"
+      }
+    }
+  },
+  "id" : "aster",
+  "license" : "Apache-2.0",
+  "name" : "Aster",
+  "repository" : "https://github.com/Zfinix/aster",
+  "version" : "0.8.0",
+  "website" : "https://github.com/Zfinix/aster"
+}

@@ -1,0 +1,19 @@
+{
+  "authors" : [
+    "AnyForge"
+  ],
+  "description" : "AnyForge's hosted Oracle for your programs, initiatives, crews and codebases",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "acp"
+      ],
+      "package" : "@anyforge/control@0.21.9"
+    }
+  },
+  "id" : "anyforge",
+  "license" : "Apache-2.0",
+  "name" : "AnyForge",
+  "version" : "0.21.9",
+  "website" : "https://anyforge.ai/docs?page=acp"
+}

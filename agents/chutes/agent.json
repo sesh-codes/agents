@@ -1,0 +1,17 @@
+{
+  "authors" : [
+    "Albert (heyalbert)"
+  ],
+  "description" : "Coding agent powered by Chutes.ai models (DeepSeek, Qwen, GLM, Kimi, …) with file editing, shell tools, and a live model picker",
+  "distribution" : {
+    "npx" : {
+      "package" : "chutes-agent@0.1.0"
+    }
+  },
+  "id" : "chutes",
+  "license" : "MIT",
+  "name" : "Chutes Agent",
+  "repository" : "https://github.com/heyalbert/zed-chutes-agent",
+  "version" : "0.1.0",
+  "website" : "https://chutes.ai"
+}

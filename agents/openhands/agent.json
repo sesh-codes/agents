@@ -1,0 +1,47 @@
+{
+  "authors" : [
+    "OpenHands <contact@all-hands.dev>"
+  ],
+  "description" : "AI-driven development platform - autonomous coding agent that can create/edit files, run commands, and browse the web",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/OpenHands/OpenHands-CLI/releases/download/1.16.0/openhands-macos-arm64",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./openhands",
+        "sha256" : "fa238330a452f2f1e933affb7edffda43c01f1ebd84194ecc564c5a6a306317f"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/OpenHands/OpenHands-CLI/releases/download/1.16.0/openhands-macos-intel",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./openhands",
+        "sha256" : "4984dbd796045cd12a7ab8e08bd0c9eb198ee58ce5f1a0b1052bb06d6d6ccbe1"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/OpenHands/OpenHands-CLI/releases/download/1.16.0/openhands-linux-arm64",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./openhands",
+        "sha256" : "67c5cfb94e5fd4c4120eb0360b0f23337da31f64a70e8496bcf008e4caeea6af"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/OpenHands/OpenHands-CLI/releases/download/1.16.0/openhands-linux-x86_64",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./openhands",
+        "sha256" : "cb04ee2da91c698733d5201c55cbc08d81dccc9d64b666275abf68a4e0c590e3"
+      }
+    }
+  },
+  "id" : "openhands",
+  "license" : "MIT",
+  "name" : "OpenHands",
+  "repository" : "https://github.com/OpenHands/OpenHands-CLI",
+  "version" : "1.16.0"
+}

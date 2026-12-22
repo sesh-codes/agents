@@ -1,0 +1,25 @@
+{
+  "authors" : [
+    "Enfour, Inc."
+  ],
+  "description" : "Server and network administrator for your Mac: servers, services, websites, TLS certificates, DNS, routers and devices, through the FrontierStack app (macOS; the app holds every credential and approves every change).",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://frontierstack.app/acp/frontierstack-acp-1.0.0.tar.gz",
+        "cmd" : "./frontierstack-acp",
+        "sha256" : "46e9194998d5fb5b4eadcc25032cb9e24b9a1ada4f3bc4d041e6d17c936aefdf"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://frontierstack.app/acp/frontierstack-acp-1.0.0.tar.gz",
+        "cmd" : "./frontierstack-acp",
+        "sha256" : "46e9194998d5fb5b4eadcc25032cb9e24b9a1ada4f3bc4d041e6d17c936aefdf"
+      }
+    }
+  },
+  "id" : "frontierstack",
+  "license" : "proprietary",
+  "name" : "FrontierStack",
+  "version" : "1.0.0",
+  "website" : "https://www.frontierstack.app"
+}

@@ -1,0 +1,20 @@
+{
+  "authors" : [
+    "EvoScientist Team <evoscientist.ai@gmail.com>"
+  ],
+  "description" : "Multi-agent research assistant for end-to-end scientific discovery",
+  "distribution" : {
+    "uvx" : {
+      "args" : [
+        "acp"
+      ],
+      "package" : "EvoScientist==0.4.8"
+    }
+  },
+  "id" : "evoscientist",
+  "license" : "Apache-2.0",
+  "name" : "EvoScientist",
+  "repository" : "https://github.com/EvoScientist/EvoScientist",
+  "version" : "0.4.8",
+  "website" : "https://evoscientist.ai"
+}

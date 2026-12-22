@@ -1,0 +1,48 @@
+{
+  "description" : "An open-source AI coding agent for your terminal and browser. Point it at a project, describe what you want, and review what it changed — every file edit is tracked and can be rolled back.",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/sprout-foundry/sprout/releases/download/v0.49.7/sprout-darwin-arm64.tar.gz",
+        "args" : [
+          "agent",
+          "--acp"
+        ],
+        "cmd" : "./sprout-darwin-arm64",
+        "sha256" : "21dc2b0723b40ade4c114e0c0c92a7fa2e40e892cee7c322fa5725ab4acb19ff"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/sprout-foundry/sprout/releases/download/v0.49.7/sprout-darwin-amd64.tar.gz",
+        "args" : [
+          "agent",
+          "--acp"
+        ],
+        "cmd" : "./sprout-darwin-amd64",
+        "sha256" : "94e34cd9bf8aa5646a3924950d5dbc5eb6f21086fb04711fa864e27e90450503"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/sprout-foundry/sprout/releases/download/v0.49.7/sprout-linux-arm64.tar.gz",
+        "args" : [
+          "agent",
+          "--acp"
+        ],
+        "cmd" : "./sprout-linux-arm64",
+        "sha256" : "695e82561d55543bfdaacf1be8fdf23068895ce619f1c261360cff4a9e98d599"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/sprout-foundry/sprout/releases/download/v0.49.7/sprout-linux-amd64.tar.gz",
+        "args" : [
+          "agent",
+          "--acp"
+        ],
+        "cmd" : "./sprout-linux-amd64",
+        "sha256" : "daf944ace9df223f0b9c5ca1d08d4ac293ece89466f17d698935c9d9b7247f89"
+      }
+    }
+  },
+  "id" : "sprout",
+  "license" : "Apache-2.0",
+  "name" : "Sprout",
+  "repository" : "https://github.com/sprout-foundry/sprout",
+  "version" : "0.49.7"
+}

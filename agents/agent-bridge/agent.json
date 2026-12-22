@@ -1,0 +1,21 @@
+{
+  "authors" : [
+    "xiaohuzai"
+  ],
+  "description" : "One bridge for many CLI coding agents: spawn codex (native adapter), Claude Code, pi, or any ACP agent by name as a single stdio ACP agent — with approval-flow mapping (once/always/deny by kind), session resume across bridge restarts, and image passthrough. Zero npm dependencies.",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "acp",
+        "claude"
+      ],
+      "package" : "@xiaohuzai/agent-bridge@0.12.1"
+    }
+  },
+  "id" : "agent-bridge",
+  "license" : "MIT",
+  "name" : "agent-bridge",
+  "repository" : "https://github.com/xiaohuzai/agent-bridge",
+  "version" : "0.12.1",
+  "website" : "https://github.com/xiaohuzai/agent-bridge#readme"
+}

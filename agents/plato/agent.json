@@ -1,0 +1,20 @@
+{
+  "authors" : [
+    "Applivity"
+  ],
+  "description" : "Plans in the open, takes direction mid-run, and asks before changing code. Runs alone in an editor.",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "--acp"
+      ],
+      "package" : "@applivity/plato@0.5.26"
+    }
+  },
+  "id" : "plato",
+  "license" : "Apache-2.0",
+  "name" : "Plato",
+  "repository" : "https://github.com/Applivity/plato",
+  "version" : "0.5.26",
+  "website" : "https://plato.applivity.com"
+}

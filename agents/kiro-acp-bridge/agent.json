@@ -1,0 +1,17 @@
+{
+  "authors" : [
+    "Abdrahamane Sarambounou <abdrahaman.dev@gmail.com>"
+  ],
+  "description" : "Adds native model, reasoning-effort and agent selectors plus dynamic slash commands to Kiro CLI over ACP",
+  "distribution" : {
+    "npx" : {
+      "package" : "kiro-acp-bridge@0.2.0"
+    }
+  },
+  "id" : "kiro-acp-bridge",
+  "license" : "Apache-2.0",
+  "name" : "Kiro Bridge",
+  "repository" : "https://github.com/AbduRahmanS/kiro-acp-bridge",
+  "version" : "0.2.0",
+  "website" : "https://github.com/AbduRahmanS/kiro-acp-bridge#readme"
+}

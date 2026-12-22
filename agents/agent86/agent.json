@@ -1,0 +1,20 @@
+{
+  "authors" : [
+    "Maetek Technologies"
+  ],
+  "description" : "An agentic CLI harness in Rust: a sandboxed, approval-gated coding agent that works with any OpenAI-compatible, Anthropic, or Ollama model.",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "acp"
+      ],
+      "package" : "agent86@1.5.0"
+    }
+  },
+  "id" : "agent86",
+  "license" : "MIT",
+  "name" : "agent86",
+  "repository" : "https://github.com/Maetek-Technologies/agent86",
+  "version" : "1.5.0",
+  "website" : "https://github.com/Maetek-Technologies/agent86/blob/main/docs/ACP.md"
+}

@@ -1,0 +1,17 @@
+{
+  "authors" : [
+    "N123999"
+  ],
+  "description" : "An open-source AI agent built to multiply your productivity.",
+  "distribution" : {
+    "npx" : {
+      "package" : "@spiritagent/acp-server@0.3.3"
+    }
+  },
+  "id" : "spirit",
+  "license" : "MIT",
+  "name" : "Spirit",
+  "repository" : "https://github.com/SpiritAgents/spirit",
+  "version" : "0.3.3",
+  "website" : "https://spirit.fast"
+}

@@ -1,0 +1,61 @@
+{
+  "authors" : [
+    "Bodega One"
+  ],
+  "description" : "Local-first AI coding agent — runs fully offline against local models (Ollama, llama.cpp) or BYOK cloud providers, with a hard air-gap mode and verified edits",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/BodegaoneAI/bodegaone-cli-releases/releases/download/v0.2.30/bodega-darwin-arm64.tar.gz",
+        "args" : [
+          "serve",
+          "--acp"
+        ],
+        "cmd" : "./bin/bodega",
+        "sha256" : "32fcd4756f6647367416590b147110c27d9a4ab62a23abdb9a180f9035c9f62d"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/BodegaoneAI/bodegaone-cli-releases/releases/download/v0.2.30/bodega-darwin-amd64.tar.gz",
+        "args" : [
+          "serve",
+          "--acp"
+        ],
+        "cmd" : "./bin/bodega",
+        "sha256" : "7e1545290065ebb0f8d973ea48aaf881f5f9ee239f5ac31241f2b2a521fa5804"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/BodegaoneAI/bodegaone-cli-releases/releases/download/v0.2.30/bodega-linux-arm64.tar.gz",
+        "args" : [
+          "serve",
+          "--acp"
+        ],
+        "cmd" : "./bin/bodega",
+        "sha256" : "db090b027c4d796a92879f1619567a7635e3a843f778fee783110e8b542b9769"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/BodegaoneAI/bodegaone-cli-releases/releases/download/v0.2.30/bodega-linux-amd64.tar.gz",
+        "args" : [
+          "serve",
+          "--acp"
+        ],
+        "cmd" : "./bin/bodega",
+        "sha256" : "8b2b83f75f009d144ffd0bf4845548ac5aad1b6d978faa0d4a4ec6fa15e2a0e1"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/BodegaoneAI/bodegaone-cli-releases/releases/download/v0.2.30/bodega-windows-amd64.zip",
+        "args" : [
+          "serve",
+          "--acp"
+        ],
+        "cmd" : "bin/bodega.exe",
+        "sha256" : "3755162a02cf301c7f748d63fbe23fc55f34228ea01df2ee8eadf1d99035538e"
+      }
+    }
+  },
+  "id" : "bodega-one-code",
+  "license" : "proprietary",
+  "name" : "Bodega One Code",
+  "repository" : "https://github.com/BodegaoneAI/bodegaone-cli-releases",
+  "version" : "0.2.30",
+  "website" : "https://bodegaone.ai"
+}

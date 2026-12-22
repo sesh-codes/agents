@@ -1,0 +1,21 @@
+{
+  "authors": [
+    "Aitherium <hello@aitherium.com>"
+  ],
+  "description": "AitherOS agents with persistent typed memory, a knowledge graph and a code graph, on any backend - local models, your own fleet, or cloud APIs",
+  "distribution": {
+    "uvx": {
+      "args": [
+        "acp",
+        "serve"
+      ],
+      "package": "aither-adk==4.0.1"
+    }
+  },
+  "id": "aither-adk",
+  "license": "proprietary",
+  "name": "AitherOS Agent",
+  "repository": "https://github.com/Aitherium/awdk",
+  "version": "4.0.1",
+  "website": "https://aitherium.com"
+}

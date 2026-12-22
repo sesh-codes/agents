@@ -1,0 +1,20 @@
+{
+  "authors" : [
+    "Alexey Samoylov"
+  ],
+  "description" : "ACP bridge for running the local Codex CLI with native sessions, models, tools, and authentication",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "--defer-backend"
+      ],
+      "package" : "codex-acp@1.13.0"
+    }
+  },
+  "id" : "codex-acp-bridge",
+  "license" : "MIT",
+  "name" : "Codex ACP Bridge",
+  "repository" : "https://github.com/baldaworks/codex-acp",
+  "version" : "1.13.0",
+  "website" : "https://github.com/baldaworks/codex-acp"
+}

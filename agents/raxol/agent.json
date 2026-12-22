@@ -1,0 +1,48 @@
+{
+  "authors" : [
+    "DROOdotFOO"
+  ],
+  "description" : "Coding agent on the BEAM. Serves over ACP from a self-contained binary with no Erlang or Elixir install required.",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/DROOdotFOO/raxol/releases/download/raxol-cli-v0.2.10/raxol_cli_macos",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "raxol",
+        "sha256" : "56c7877a4c55ee8820e5bf4daecea0e88b39504740a5e9181619b47163d1a8a5"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/DROOdotFOO/raxol/releases/download/raxol-cli-v0.2.10/raxol_cli_linux_arm",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "raxol",
+        "sha256" : "14affb3b8d1dfcf9e9dec73761b990dce86c61c8ae64b395eff5f983454e33f1"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/DROOdotFOO/raxol/releases/download/raxol-cli-v0.2.10/raxol_cli_linux",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "raxol",
+        "sha256" : "5a1c74c1f08708e08db5f373fb4e03a3ef7f87c7cdcb640f65614aa49fe991fe"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/DROOdotFOO/raxol/releases/download/raxol-cli-v0.2.10/raxol_cli_windows.exe",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "raxol.exe",
+        "sha256" : "af5d389e48a07d95d0565f7c0e37f8d2fa97801dc4c21b6dd8d4d3fdd421290a"
+      }
+    }
+  },
+  "id" : "raxol",
+  "license" : "MIT",
+  "name" : "Raxol",
+  "repository" : "https://github.com/DROOdotFOO/raxol",
+  "version" : "0.2.10",
+  "website" : "https://raxol.io"
+}

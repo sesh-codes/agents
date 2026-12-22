@@ -1,0 +1,56 @@
+{
+  "authors" : [
+    "JAIPilot"
+  ],
+  "description" : "Workflow-based Java testing: generate tests, improve coverage, fix failing tests, stabilize flaky tests, test changes, and lock behavior.",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/JAIPilot/jaipilot/releases/download/v1.2.1/jaipilot-acp-aarch64-apple-darwin.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./jaipilot-acp",
+        "sha256" : "a812f0d5c8d70c9c91630496fe94a27beec88474e4d21d7ca97c69094c7eb92c"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/JAIPilot/jaipilot/releases/download/v1.2.1/jaipilot-acp-x86_64-apple-darwin.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./jaipilot-acp",
+        "sha256" : "eeddaef0198c84cc9f27e7a9ec75c7e1de413f3f6c9b84bb9395492958d2d3e3"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/JAIPilot/jaipilot/releases/download/v1.2.1/jaipilot-acp-aarch64-unknown-linux-gnu.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./jaipilot-acp",
+        "sha256" : "59cb63f76da5771e84cd0fb1ffa4c9d1be426ccbb8adfd73500be5515f5aead5"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/JAIPilot/jaipilot/releases/download/v1.2.1/jaipilot-acp-x86_64-unknown-linux-gnu.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./jaipilot-acp",
+        "sha256" : "5611a830ad56aa4a326f2866fb85fa82eed7dd5514c73c76b9814c9c3882a0dc"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/JAIPilot/jaipilot/releases/download/v1.2.1/jaipilot-acp-x86_64-pc-windows-msvc.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./jaipilot-acp.exe",
+        "sha256" : "d719b6d830002108a58e6d43042865865311e268492418b4502c7c4e9e97b68a"
+      }
+    }
+  },
+  "id" : "jaipilot",
+  "license" : "MIT",
+  "name" : "JAIPilot",
+  "repository" : "https://github.com/JAIPilot/jaipilot",
+  "version" : "1.2.1",
+  "website" : "https://github.com/JAIPilot/jaipilot/blob/main/docs/intellij-acp.md"
+}

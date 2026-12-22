@@ -1,0 +1,20 @@
+{
+  "authors" : [
+    "Bo Jin"
+  ],
+  "description" : "Provider-neutral, local-first agent harness with permission modes, persistent memory and session replay",
+  "distribution" : {
+    "uvx" : {
+      "args" : [
+        "--acp"
+      ],
+      "package" : "agentao@0.5.28"
+    }
+  },
+  "id" : "agentao",
+  "license" : "MIT",
+  "name" : "Agentao",
+  "repository" : "https://github.com/jin-bo/agentao",
+  "version" : "0.5.28",
+  "website" : "https://agentao.cn"
+}

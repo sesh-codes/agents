@@ -1,0 +1,20 @@
+{
+  "authors" : [
+    "Linux2010"
+  ],
+  "description" : "Local-first coding agent with project tools and resumable sessions.",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "acp"
+      ],
+      "package" : "@orion-agents/orion-code@0.5.8"
+    }
+  },
+  "id" : "orion-code",
+  "license" : "MIT",
+  "name" : "Orion Code",
+  "repository" : "https://github.com/orion-agents/orion-code",
+  "version" : "0.5.8",
+  "website" : "https://orioncode.cn/"
+}

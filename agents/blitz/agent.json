@@ -1,0 +1,55 @@
+{
+  "authors": [
+    "Retail Cortex"
+  ],
+  "description": "AI coding agent for your workspace with multi-agent workflows, model tiering, and ACP support",
+  "distribution": {
+    "binary": {
+      "darwin-aarch64": {
+        "archive": "https://github.com/retail-cortex/blitz/releases/download/v1.6.3/blitz_1.6.3_darwin_arm64.tar.gz",
+        "args": [
+          "acp"
+        ],
+        "cmd": "./blitz_darwin_arm64/blitz",
+        "sha256": "426894272418b4439a13f577f9964d912bd11766b38e76f08926025d82dd4675"
+      },
+      "darwin-x86_64": {
+        "archive": "https://github.com/retail-cortex/blitz/releases/download/v1.6.3/blitz_1.6.3_darwin_amd64.tar.gz",
+        "args": [
+          "acp"
+        ],
+        "cmd": "./blitz_darwin_amd64/blitz",
+        "sha256": "3885c6d8ec45161d9af76a44f1ec912c0917ce4dba13b1dcddd48057ec4ae618"
+      },
+      "linux-aarch64": {
+        "archive": "https://github.com/retail-cortex/blitz/releases/download/v1.6.3/blitz_1.6.3_linux_arm64.tar.gz",
+        "args": [
+          "acp"
+        ],
+        "cmd": "./blitz_linux_arm64/blitz",
+        "sha256": "0f1f6989b8a2bba6897212de13c72f527c02efc1847b8b23a599e1ff59d25998"
+      },
+      "linux-x86_64": {
+        "archive": "https://github.com/retail-cortex/blitz/releases/download/v1.6.3/blitz_1.6.3_linux_amd64.tar.gz",
+        "args": [
+          "acp"
+        ],
+        "cmd": "./blitz_linux_amd64/blitz",
+        "sha256": "d4ad948dc07493861486d6d687b5f324b1699b4a2cffd9cf95cdee390750ef6d"
+      },
+      "windows-x86_64": {
+        "archive": "https://github.com/retail-cortex/blitz/releases/download/v1.6.3/blitz_1.6.3_windows_amd64.zip",
+        "args": [
+          "acp"
+        ],
+        "cmd": "./blitz_windows_amd64/blitz.exe",
+        "sha256": "54462767cecbbecd20e8c43fde6f25c5660e3d16bb97f575036347aca20cf804"
+      }
+    }
+  },
+  "id": "blitz",
+  "license": "Apache-2.0",
+  "name": "Blitz",
+  "repository": "https://github.com/retail-cortex/blitz",
+  "version": "1.6.3"
+}

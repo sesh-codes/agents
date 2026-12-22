@@ -1,0 +1,17 @@
+{
+  "authors" : [
+    "Suzent"
+  ],
+  "description" : "Personal AI agent with long-term memory, skills and your own models. Requires the Suzent app running on the same computer.",
+  "distribution" : {
+    "uvx" : {
+      "package" : "suzent-acp==0.1.0"
+    }
+  },
+  "id" : "suzent",
+  "license" : "Apache-2.0",
+  "name" : "Suzent",
+  "repository" : "https://github.com/cyzus/suzent",
+  "version" : "0.1.0",
+  "website" : "https://suzent.com/docs/features/nodes#use-suzent-from-your-editor-acp"
+}

@@ -1,0 +1,24 @@
+{
+  "authors" : [
+    "Gerardo Grisolini"
+  ],
+  "description" : "Native-Swift coding agent: one binary with no Node runtime, sub-agents with per-task model bindings, any OpenAI-compatible endpoint or local DS4 inference.",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/gerardogrisolini/ZenCODE/releases/download/v10.1.1/zen-10.1.1-macos-arm64.tar.gz",
+        "args" : [
+          "--acp"
+        ],
+        "cmd" : "./zen",
+        "sha256" : "da3df3e324da10759b288cc06d83fa2967bec2624b3400f504c98e942d76b436"
+      }
+    }
+  },
+  "id" : "zencode",
+  "license" : "MIT",
+  "name" : "ZenCODE",
+  "repository" : "https://github.com/gerardogrisolini/ZenCODE",
+  "version" : "10.1.1",
+  "website" : "https://github.com/gerardogrisolini/ZenCODE/blob/main/Docs/why-zen.md"
+}

@@ -1,0 +1,14 @@
+{
+  "description" : "ACP adapter connecting JetBrains IDEs to the pi coding agent, with session history, permission controls, file diffs, and subagents",
+  "distribution" : {
+    "npx" : {
+      "package" : "jetbrains-pi-acp@0.2.6"
+    }
+  },
+  "id" : "jetbrains-pi-acp",
+  "license" : "MIT",
+  "name" : "JetBrains pi ACP",
+  "repository" : "https://github.com/fun90/jetbrains-pi-acp",
+  "version" : "0.2.6",
+  "website" : "https://github.com/fun90/jetbrains-pi-acp#readme"
+}

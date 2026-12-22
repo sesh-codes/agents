@@ -1,0 +1,36 @@
+{
+  "authors" : [
+    "Antigma Labs"
+  ],
+  "description" : "A self-contained coding agent in one small Rust binary. Bring your own API keys or run models locally with built-in inference.",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/AntigmaLabs/ante/releases/download/v0.4.11/ante-acp-0.4.11-darwin-arm64.tar.gz",
+        "cmd" : "./ante-acp",
+        "sha256" : "546f27d2be2c5576028832e0e0c786cbb4596e5324391b5c1287605f37ada6d7"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/AntigmaLabs/ante/releases/download/v0.4.11/ante-acp-0.4.11-darwin-x86_64.tar.gz",
+        "cmd" : "./ante-acp",
+        "sha256" : "d961f182a081c8380dfba5a147cc0bc2d16936aee8802e94c92aa1eb4c86e634"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/AntigmaLabs/ante/releases/download/v0.4.11/ante-acp-0.4.11-linux-arm64-musl.tar.gz",
+        "cmd" : "./ante-acp",
+        "sha256" : "41aa7fad772598e6d5dfd73d889c12e46e92d851fc0f9ccb9bf65327026644f7"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/AntigmaLabs/ante/releases/download/v0.4.11/ante-acp-0.4.11-linux-x86_64-musl.tar.gz",
+        "cmd" : "./ante-acp",
+        "sha256" : "1be27a8dbc97339b9aafc1da22ddef6915dd8b48f87e5ab4d03d85590510c1a8"
+      }
+    }
+  },
+  "id" : "ante",
+  "license" : "proprietary",
+  "name" : "Ante",
+  "repository" : "https://github.com/AntigmaLabs/ante",
+  "version" : "0.4.11",
+  "website" : "https://docs.antigma.ai"
+}

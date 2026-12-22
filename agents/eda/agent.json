@@ -1,0 +1,20 @@
+{
+  "authors" : [
+    "Onde Inference"
+  ],
+  "description" : "Coding agent for your terminal and your editor, built on the Ed SDK. Sign in with Onde, or use a key for any OpenAI-compatible endpoint.",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "--acp"
+      ],
+      "package" : "@edagents/eda@0.2.0"
+    }
+  },
+  "id" : "eda",
+  "license" : "MIT OR Apache-2.0",
+  "name" : "Eda",
+  "repository" : "https://github.com/edagents/ed",
+  "version" : "0.2.0",
+  "website" : "https://github.com/edagents/ed"
+}

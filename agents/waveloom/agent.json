@@ -1,0 +1,63 @@
+{
+  "authors" : [
+    "menfre <menfre@proton.me>"
+  ],
+  "description" : "DeepSeek-native terminal code agent engineered for cache economics — prefix-cache keeps context cache-hot across turns, maximizing cache hits and minimizing token cost",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/Menfre01/waveloom/releases/download/v0.10.0/waveloom_darwin_arm64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./waveloom",
+        "sha256" : "34866f0ba3d2463062afa781928cd0f2d4b5e8110a0424874cecd540235f1fa3"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/Menfre01/waveloom/releases/download/v0.10.0/waveloom_darwin_amd64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./waveloom",
+        "sha256" : "92a9ca0b6bdab8e083eb360659e12873b76903f797926fcb5e185c482a4d40e9"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/Menfre01/waveloom/releases/download/v0.10.0/waveloom_linux_arm64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./waveloom",
+        "sha256" : "393eb67fb4b1f9183c9b8d58f886da1c76fb6c65bedcb4c5a62ae3a855794c23"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/Menfre01/waveloom/releases/download/v0.10.0/waveloom_linux_amd64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./waveloom",
+        "sha256" : "b85fbe7f73fe999ede1e75f0601d0e088c83431ec54dc503c710f3232e0421b0"
+      },
+      "windows-aarch64" : {
+        "archive" : "https://github.com/Menfre01/waveloom/releases/download/v0.10.0/waveloom_windows_arm64.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "waveloom.exe",
+        "sha256" : "7debd6f24e1a5b38ea55a4151f55eb4745caf8840e05068c104c04e7efb0c6f0"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/Menfre01/waveloom/releases/download/v0.10.0/waveloom_windows_amd64.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "waveloom.exe",
+        "sha256" : "9c90a2d9900fa696dbed02550130ff934d26812cfadad81e053352c877567b02"
+      }
+    }
+  },
+  "id" : "waveloom",
+  "license" : "Apache-2.0",
+  "name" : "Waveloom",
+  "repository" : "https://github.com/Menfre01/waveloom",
+  "version" : "0.10.0"
+}

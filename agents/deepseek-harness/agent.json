@@ -1,0 +1,19 @@
+{
+  "authors": [
+    "DeepSeek"
+  ],
+  "description": "DeepSeek's own coding agent, over its built-in ACP server.",
+  "distribution": {
+    "npx": {
+      "args": [
+        "--profile",
+        "acp"
+      ],
+      "package": "@deepseek-ai/dsh@0.3.0-rc.4"
+    }
+  },
+  "id": "deepseek-harness",
+  "name": "DeepSeek Harness",
+  "repository": "https://github.com/deepseek-ai/deepseek-harness",
+  "version": "0.3.0-rc.4"
+}

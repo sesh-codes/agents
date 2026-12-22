@@ -1,0 +1,56 @@
+{
+  "authors" : [
+    "SplitFire AI"
+  ],
+  "description" : "Music assistant for musicians, producers and engineers: exact music theory tools (scales, chords, keys, tempo maths), audio analysis (loudness, tempo and key estimates), optional stem separation, and project file tools.",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/SplitFireAI/splitfire-agent/releases/download/v1.6.0/splitfire-agent-darwin-arm64.tar.gz",
+        "args" : [
+          "--acp"
+        ],
+        "cmd" : "./splitfire-agent",
+        "sha256" : "9fbc716f5e0419fc270f85b95f2455b3ab28a031e5e5bcf607cf4412005dfe0d"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/SplitFireAI/splitfire-agent/releases/download/v1.6.0/splitfire-agent-darwin-x64.tar.gz",
+        "args" : [
+          "--acp"
+        ],
+        "cmd" : "./splitfire-agent",
+        "sha256" : "48e452a8755171b031304925a9f9fc493db0b79e3400815175fdee9d637ccb8a"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/SplitFireAI/splitfire-agent/releases/download/v1.6.0/splitfire-agent-linux-arm64.tar.gz",
+        "args" : [
+          "--acp"
+        ],
+        "cmd" : "./splitfire-agent",
+        "sha256" : "add6875d406a1fc9c1562807f27e0ae80bd2dd248fbfbebfed6e7a50399aff3f"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/SplitFireAI/splitfire-agent/releases/download/v1.6.0/splitfire-agent-linux-x64.tar.gz",
+        "args" : [
+          "--acp"
+        ],
+        "cmd" : "./splitfire-agent",
+        "sha256" : "0c3252fc9c8d54abf273ece8219c7087280918fd4115d0714ea389fb3926afc6"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/SplitFireAI/splitfire-agent/releases/download/v1.6.0/splitfire-agent-windows-x64.zip",
+        "args" : [
+          "--acp"
+        ],
+        "cmd" : "splitfire-agent.exe",
+        "sha256" : "3719198a51cd403e81528eb15da989daf7d0287ca4b6ff40ed964ceebc3454af"
+      }
+    }
+  },
+  "id" : "splitfire-agent",
+  "license" : "Apache-2.0",
+  "name" : "SplitFire AI",
+  "repository" : "https://github.com/SplitFireAI/splitfire-agent",
+  "version" : "1.6.0",
+  "website" : "https://splitfire.ai"
+}

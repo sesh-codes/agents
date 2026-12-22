@@ -1,0 +1,20 @@
+{
+  "authors" : [
+    "Mastra"
+  ],
+  "description" : "AI coding agent built on Mastra",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "--acp"
+      ],
+      "package" : "mastracode@0.52.3"
+    }
+  },
+  "id" : "mastracode",
+  "license" : "Apache-2.0",
+  "name" : "Mastra Code",
+  "repository" : "https://github.com/mastra-ai/mastra",
+  "version" : "0.52.3",
+  "website" : "https://code.mastra.ai"
+}

@@ -1,0 +1,17 @@
+{
+  "authors" : [
+    "Kyle Humphrey"
+  ],
+  "description" : "ACP adapter for the Pi coding agent",
+  "distribution" : {
+    "npx" : {
+      "package" : "magpi-acp@0.3.2"
+    }
+  },
+  "id" : "magpi-acp",
+  "license" : "MIT",
+  "name" : "MagPi ACP",
+  "repository" : "https://github.com/digital-overground/magpi-acp",
+  "version" : "0.3.2",
+  "website" : "https://github.com/digital-overground/magpi-acp#readme"
+}

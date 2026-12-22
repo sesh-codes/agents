@@ -1,0 +1,70 @@
+{
+  "authors" : [
+    "Pulumi"
+  ],
+  "description" : "Pulumi's AI agent for provisioning, governing, and optimizing cloud infrastructure",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/pulumi/pulumi/releases/download/v3.282.0/pulumi-v3.282.0-darwin-arm64.tar.gz",
+        "args" : [
+          "neo",
+          "acp"
+        ],
+        "cmd" : "./pulumi/pulumi",
+        "sha256" : "82ac2d6d018695ee69b30f030382f677ac6975a649dc8a8b2b4cced3bbd1dcfb"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/pulumi/pulumi/releases/download/v3.282.0/pulumi-v3.282.0-darwin-x64.tar.gz",
+        "args" : [
+          "neo",
+          "acp"
+        ],
+        "cmd" : "./pulumi/pulumi",
+        "sha256" : "640483c5da552cce31e16342ed6ffcfae0dad330c44fefa1141fdfc99668cf19"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/pulumi/pulumi/releases/download/v3.282.0/pulumi-v3.282.0-linux-arm64.tar.gz",
+        "args" : [
+          "neo",
+          "acp"
+        ],
+        "cmd" : "./pulumi/pulumi",
+        "sha256" : "c8984998410f081d75461963a3020f0cfaf71bb0da05f2f400d65f47d23ef13e"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/pulumi/pulumi/releases/download/v3.282.0/pulumi-v3.282.0-linux-x64.tar.gz",
+        "args" : [
+          "neo",
+          "acp"
+        ],
+        "cmd" : "./pulumi/pulumi",
+        "sha256" : "6168fab330f12ffc33db930d171a83f85059d959ad20c9931a4d14755c4f3f3b"
+      },
+      "windows-aarch64" : {
+        "archive" : "https://github.com/pulumi/pulumi/releases/download/v3.282.0/pulumi-v3.282.0-windows-arm64.zip",
+        "args" : [
+          "neo",
+          "acp"
+        ],
+        "cmd" : "pulumi\\bin\\pulumi.exe",
+        "sha256" : "bb232d94f90d5d38a230218f7b3f1697e0083efa27a0c1d002d8a00ac801c9cb"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/pulumi/pulumi/releases/download/v3.282.0/pulumi-v3.282.0-windows-x64.zip",
+        "args" : [
+          "neo",
+          "acp"
+        ],
+        "cmd" : "pulumi\\bin\\pulumi.exe",
+        "sha256" : "3d65032c79f0af0936f7796be9cf69f092d049af11f480996374ef05fee5c7f5"
+      }
+    }
+  },
+  "id" : "pulumi-neo",
+  "license" : "Apache-2.0",
+  "name" : "Pulumi Neo",
+  "repository" : "https://github.com/pulumi/pulumi",
+  "version" : "3.282.0",
+  "website" : "https://www.pulumi.com/product/neo/"
+}

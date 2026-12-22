@@ -1,0 +1,64 @@
+{
+  "authors": [
+    "Mammouth AI"
+  ],
+  "description": "Mammouth Code is Mammouth AI's terminal-based coding agent.",
+  "distribution": {
+    "binary": {
+      "darwin-aarch64": {
+        "archive": "https://github.com/mammouth-ai/code/releases/download/v2.2.5/mammouth-darwin-arm64.tar.gz",
+        "args": [
+          "acp"
+        ],
+        "cmd": "./mammouth-darwin-arm64/bin/mammouth",
+        "sha256": "5c9dacde16279a81d632e3fd9c1c9c1db929ab3de542993f166d8d2ab7114a3f"
+      },
+      "darwin-x86_64": {
+        "archive": "https://github.com/mammouth-ai/code/releases/download/v2.2.5/mammouth-darwin-x64.tar.gz",
+        "args": [
+          "acp"
+        ],
+        "cmd": "./mammouth-darwin-x64/bin/mammouth",
+        "sha256": "9e09c13b0627f7196d87866bdb52b1577452f905ac08b6ac2efdd2de39418829"
+      },
+      "linux-aarch64": {
+        "archive": "https://github.com/mammouth-ai/code/releases/download/v2.2.5/mammouth-linux-arm64.tar.gz",
+        "args": [
+          "acp"
+        ],
+        "cmd": "./mammouth-linux-arm64/bin/mammouth",
+        "sha256": "f3f8bf6e129283a3d97b2978aab5af304f0b416df44b90d219c733ccef104a2a"
+      },
+      "linux-x86_64": {
+        "archive": "https://github.com/mammouth-ai/code/releases/download/v2.2.5/mammouth-linux-x64.tar.gz",
+        "args": [
+          "acp"
+        ],
+        "cmd": "./mammouth-linux-x64/bin/mammouth",
+        "sha256": "e53825bdbb197e5a9ad0563ecc43082cefc6a017da3a1485467df315e0c2a1a3"
+      },
+      "windows-aarch64": {
+        "archive": "https://github.com/mammouth-ai/code/releases/download/v2.2.5/mammouth-windows-arm64.zip",
+        "args": [
+          "acp"
+        ],
+        "cmd": "./mammouth-windows-arm64/bin/mammouth.exe",
+        "sha256": "1cf7e17fb07e4307b1d87683dc5eff34994b82314fc83865e0c22c837aca8b7a"
+      },
+      "windows-x86_64": {
+        "archive": "https://github.com/mammouth-ai/code/releases/download/v2.2.5/mammouth-windows-x64.zip",
+        "args": [
+          "acp"
+        ],
+        "cmd": "./mammouth-windows-x64/bin/mammouth.exe",
+        "sha256": "c9b8dfad1902af7fec4236a204f0a80eb6b20ca1c4e617accd397904d656e242"
+      }
+    }
+  },
+  "id": "mammouth-code",
+  "license": "MIT",
+  "name": "Mammouth Code",
+  "repository": "https://github.com/mammouth-ai/code",
+  "version": "2.2.5",
+  "website": "https://mammouth.ai/"
+}

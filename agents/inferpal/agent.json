@@ -1,0 +1,49 @@
+{
+  "authors" : [
+    "EstaxNet"
+  ],
+  "description" : "A coding agent that runs on your own model server (Ollama, LM Studio or any OpenAI-compatible endpoint): no account, no telemetry.",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/EstaxNet/Inferpal/releases/download/v1.9.4/inferpal-acp-darwin-arm64-1.9.4.tar.gz",
+        "args" : [
+          "--acp"
+        ],
+        "cmd" : "./Inferpal.Host",
+        "env" : {
+
+        },
+        "sha256" : "4097c90c9918e7bd00dabed8a9abeedcaac12995809412f1711861a41d643644"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/EstaxNet/Inferpal/releases/download/v1.9.4/inferpal-acp-linux-x64-1.9.4.tar.gz",
+        "args" : [
+          "--acp"
+        ],
+        "cmd" : "./Inferpal.Host",
+        "env" : {
+
+        },
+        "sha256" : "bd1fe4e3d045a5939ec88c304c2854854f0c0a87ef4eaf23172cb09dd5d2dfa1"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/EstaxNet/Inferpal/releases/download/v1.9.4/inferpal-acp-win32-x64-1.9.4.zip",
+        "args" : [
+          "--acp"
+        ],
+        "cmd" : "./Inferpal.Host.exe",
+        "env" : {
+
+        },
+        "sha256" : "454458c7330a6f5285548f89383df52c871434926bfec45ae2f35b3c879e0571"
+      }
+    }
+  },
+  "id" : "inferpal",
+  "license" : "GPL-3.0-only",
+  "name" : "Inferpal",
+  "repository" : "https://github.com/EstaxNet/Inferpal",
+  "version" : "1.9.4",
+  "website" : "https://github.com/EstaxNet/Inferpal/blob/master/docs/acp.md"
+}

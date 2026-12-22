@@ -1,0 +1,47 @@
+{
+  "authors" : [
+    "Houssem Eddine BENABDALLAH"
+  ],
+  "description" : "A coding agent for any model provider, local ones included, that asks before anything that writes or executes",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/hbenabdallah/sherpa/releases/download/v1.10.1/sherpa-1.10.1-macos-aarch64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./sherpa",
+        "sha256" : "7f25c971520ba2089d85755dbe4cb00a197e38f15f1beccbf839d8f828eafb9f"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/hbenabdallah/sherpa/releases/download/v1.10.1/sherpa-1.10.1-macos-x86_64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./sherpa",
+        "sha256" : "e430e187e3db5e5d1ba5ea5b4a7af1a70018e66e3cae4581011f923b1e33299f"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/hbenabdallah/sherpa/releases/download/v1.10.1/sherpa-1.10.1-linux-aarch64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./sherpa",
+        "sha256" : "cb7226c687a52fd717dfc07283b73783c41b56654331342a397f5213658d2042"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/hbenabdallah/sherpa/releases/download/v1.10.1/sherpa-1.10.1-linux-x86_64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./sherpa",
+        "sha256" : "e08406251d4dcf12f55046ce5d369d4d2f70c27245397e1aa6c2259c27a03253"
+      }
+    }
+  },
+  "id" : "sherpa",
+  "license" : "MIT",
+  "name" : "Sherpa",
+  "repository" : "https://github.com/hbenabdallah/sherpa",
+  "version" : "1.10.1"
+}

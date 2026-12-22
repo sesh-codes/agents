@@ -1,0 +1,17 @@
+{
+  "authors" : [
+    "sanjay3290"
+  ],
+  "description" : "ACP adapter for Muse Code",
+  "distribution" : {
+    "npx" : {
+      "package" : "muse-acp@0.1.0"
+    }
+  },
+  "id" : "muse-acp",
+  "license" : "Apache-2.0",
+  "name" : "Muse",
+  "repository" : "https://github.com/sanjay3290/muse-acp",
+  "version" : "0.1.0",
+  "website" : "https://github.com/sanjay3290/muse-acp#readme"
+}

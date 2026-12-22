@@ -1,0 +1,17 @@
+{
+  "authors" : [
+    "Patric Eckhart <mail@patriceckhart.com>"
+  ],
+  "description" : "ACP adapter for zot coding agent",
+  "distribution" : {
+    "npx" : {
+      "package" : "@patriceckhart/zot-acp@0.0.1"
+    }
+  },
+  "id" : "zot-acp",
+  "license" : "MIT",
+  "name" : "zot ACP",
+  "repository" : "https://github.com/patriceckhart/zot-acp",
+  "version" : "0.0.1",
+  "website" : "https://www.zot.sh"
+}

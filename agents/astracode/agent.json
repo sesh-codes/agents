@@ -1,0 +1,18 @@
+{
+  "authors" : [
+    "Vanarx Tech Inc."
+  ],
+  "description" : "AI coding agent that plans, edits, runs your tests and proves them before it reports, with AstraOne choosing the model",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "acp"
+      ],
+      "package" : "astracode-agent@0.6.3"
+    }
+  },
+  "id" : "astracode",
+  "name" : "AstraCode",
+  "version" : "0.6.3",
+  "website" : "https://astracode.io/docs/cli/overview/"
+}

@@ -1,0 +1,56 @@
+{
+  "authors" : [
+    "Xiaomi MiMo"
+  ],
+  "description" : "MiMo Code: Where Models and Agents Co-Evolve — terminal-native AI coding assistant with persistent memory, intelligent context management, and self-improvement.",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/XiaomiMiMo/MiMo-Code/releases/download/v0.1.18/mimocode-darwin-arm64.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./mimo",
+        "sha256" : "e46dc2c806b79a06d66d4aaacde860d574f94883f680e591d8dd1c1f20a51d26"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/XiaomiMiMo/MiMo-Code/releases/download/v0.1.18/mimocode-darwin-x64.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./mimo",
+        "sha256" : "6d3ea94ced4e15ffb3d8cffda02c6391750423c0aced95e026be972088741700"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/XiaomiMiMo/MiMo-Code/releases/download/v0.1.18/mimocode-linux-arm64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./mimo",
+        "sha256" : "ff608a85492584889a00e036c883fae6b9fab5a86582ef108b38a136de7c4bf7"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/XiaomiMiMo/MiMo-Code/releases/download/v0.1.18/mimocode-linux-x64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./mimo",
+        "sha256" : "89774d40aa5b9c298b2532781a9f682b895663534ef8943f93471e436a3ad854"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/XiaomiMiMo/MiMo-Code/releases/download/v0.1.18/mimocode-windows-x64.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./mimo.exe",
+        "sha256" : "db9929005ddb919dc74af52878b8387e15f94d703500931d2f93a385a3c1a7df"
+      }
+    }
+  },
+  "id" : "mimocode",
+  "license" : "MIT",
+  "name" : "MiMo Code",
+  "repository" : "https://github.com/XiaomiMiMo/MiMo-Code",
+  "version" : "0.1.18",
+  "website" : "https://mimo.xiaomi.com/mimocode"
+}

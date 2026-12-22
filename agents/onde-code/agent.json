@@ -1,0 +1,62 @@
+{
+  "authors" : [
+    "Onde Inference <support@ondeinference.com>"
+  ],
+  "description" : "Coding agent for fine-tuning, managing and deploying models on Onde Inference.",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/ondeinference/onde-code/releases/download/v1.1.3/onde-code-darwin-arm64.tar.gz",
+        "args" : [
+          "--acp"
+        ],
+        "cmd" : "./onde-code",
+        "sha256" : "e57fe27b6e26c50891a1f54499d7ff7defd1c41d7f3e9b5501402f0dc53aba32"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/ondeinference/onde-code/releases/download/v1.1.3/onde-code-darwin-x64.tar.gz",
+        "args" : [
+          "--acp"
+        ],
+        "cmd" : "./onde-code",
+        "sha256" : "aa2a89b3d465a9b69f5c2460f41bedd56739b4c82a6a56240f5791484b0467ba"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/ondeinference/onde-code/releases/download/v1.1.3/onde-code-linux-arm64.tar.gz",
+        "args" : [
+          "--acp"
+        ],
+        "cmd" : "./onde-code",
+        "sha256" : "1ca400ae4267b24bd6cc2e7280ecc3b0b0da79ed10a5b4b6ba104e94dd4addd7"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/ondeinference/onde-code/releases/download/v1.1.3/onde-code-linux-x64.tar.gz",
+        "args" : [
+          "--acp"
+        ],
+        "cmd" : "./onde-code",
+        "sha256" : "59132192970bcfcee2ca75117aa00952b549e4dc2963a870910dcad77e967a6c"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/ondeinference/onde-code/releases/download/v1.1.3/onde-code-windows-x64.zip",
+        "args" : [
+          "--acp"
+        ],
+        "cmd" : "onde-code.exe",
+        "sha256" : "9443a39f3bbff101eaa8b7ba2fdcaa29908b77e4c15a63fc3f4ee73519e01d4a"
+      }
+    },
+    "npx" : {
+      "args" : [
+        "--acp"
+      ],
+      "package" : "@ondeinference/onde-code@1.1.3"
+    }
+  },
+  "id" : "onde-code",
+  "license" : "Apache-2.0",
+  "name" : "Onde Code",
+  "repository" : "https://github.com/ondeinference/onde-code",
+  "version" : "1.1.3",
+  "website" : "https://ondeinference.com"
+}

@@ -1,0 +1,64 @@
+{
+  "authors" : [
+    "Rach Pradhan"
+  ],
+  "description" : "Codegraff harness as an ACP agent (graff acp)",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/justrach/codegraff/releases/download/v0.302.74.112/graff-aarch64-macos.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./graff-aarch64-macos/graff",
+        "sha256" : "637b2fecb674f9cdd34750ee02d98ae8c25caecf4da71d5389a019f12f95f33f"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/justrach/codegraff/releases/download/v0.302.74.112/graff-x86_64-macos.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./graff-x86_64-macos/graff",
+        "sha256" : "fcd38ec78991b86d90eafc50f1530c7474ffdf360a2bcee6756ffb7ea56d8a8e"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/justrach/codegraff/releases/download/v0.302.74.112/graff-aarch64-linux.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./graff-aarch64-linux/graff",
+        "sha256" : "1fbc795d6c8874bb402d7e89dd5345ce93571771015ac77e3df5e6a5659be5c4"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/justrach/codegraff/releases/download/v0.302.74.112/graff-x86_64-linux.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./graff-x86_64-linux/graff",
+        "sha256" : "9fd6dcede2db43444a830769bdb62e7f69745f430c110c8053d112734f291206"
+      },
+      "windows-aarch64" : {
+        "archive" : "https://github.com/justrach/codegraff/releases/download/v0.302.74.112/graff-aarch64-windows.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./graff-aarch64-windows/graff.exe",
+        "sha256" : "41ed0a95de2110aff4b802b2461d4cec47dafb3b14aee7b95dccc2f99828eb34"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/justrach/codegraff/releases/download/v0.302.74.112/graff-x86_64-windows.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./graff-x86_64-windows/graff.exe",
+        "sha256" : "51e9cf52419072434c62065a2417b70b5c42797fca3671ec04b87fac9902f0f9"
+      }
+    }
+  },
+  "id" : "graff",
+  "license" : "AGPL-3.0-only",
+  "name" : "graff",
+  "repository" : "https://github.com/justrach/codegraff",
+  "version" : "0.302.74.112",
+  "website" : "https://codegraff.com"
+}

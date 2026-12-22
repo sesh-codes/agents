@@ -1,0 +1,20 @@
+{
+  "authors" : [
+    "NorahLabs"
+  ],
+  "description" : "AI coding agent with any model: Atlarix Auto, Atlarix Core, your own API key or local models. Build, Explore, Plan, Debug and Review modes; it asks before it changes a file.",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "acp"
+      ],
+      "package" : "atlarix@15.33.0"
+    }
+  },
+  "id" : "atlarix",
+  "license" : "proprietary",
+  "name" : "Atlarix",
+  "repository" : "https://github.com/AmariahAK/atlarix-releases",
+  "version" : "15.33.0",
+  "website" : "https://www.atlarix.dev/cli"
+}

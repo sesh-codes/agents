@@ -1,0 +1,21 @@
+{
+  "authors" : [
+    "Hunter Bown"
+  ],
+  "description" : "Open-source Rust terminal coding agent supporting hosted and local models.",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "serve",
+        "--acp"
+      ],
+      "package" : "codewhale@0.10.5"
+    }
+  },
+  "id" : "codewhale",
+  "license" : "MIT",
+  "name" : "Codewhale",
+  "repository" : "https://github.com/codewhale-hq/Codewhale",
+  "version" : "0.10.5",
+  "website" : "https://codewhale.net"
+}

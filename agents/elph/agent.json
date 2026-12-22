@@ -1,0 +1,61 @@
+{
+  "authors" : [
+    "Aris Ripandi"
+  ],
+  "description" : "Minimalist opinionated AI agent harness: extensible TUI and mouse support.",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/riipandi/elph/releases/download/v0.3.7/elph-macos-aarch64.tar.gz",
+        "args" : [
+          "acp",
+          "--stdio"
+        ],
+        "cmd" : "./elph",
+        "sha256" : "8531c5451042f297caa08cac0a398ff6b42c5c1dc0d00818a96fd3d0f85758c9"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/riipandi/elph/releases/download/v0.3.7/elph-macos-x86_64.tar.gz",
+        "args" : [
+          "acp",
+          "--stdio"
+        ],
+        "cmd" : "./elph",
+        "sha256" : "4d1b4810ccddc8c7bc8ab25108bed4823ac2d33d928d359ddf71c98c544448e1"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/riipandi/elph/releases/download/v0.3.7/elph-linux-arm64.tar.gz",
+        "args" : [
+          "acp",
+          "--stdio"
+        ],
+        "cmd" : "./elph",
+        "sha256" : "cd066b007666f9ddc93ba61c3acaa1207680f7d4093a291f1869cd02c654f3ba"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/riipandi/elph/releases/download/v0.3.7/elph-linux-x86_64.tar.gz",
+        "args" : [
+          "acp",
+          "--stdio"
+        ],
+        "cmd" : "./elph",
+        "sha256" : "57f466210e383bb7ff925f416d58047aad41e8a9bf44914ad6e6cb822d52c8eb"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/riipandi/elph/releases/download/v0.3.7/elph-windows-x86_64.zip",
+        "args" : [
+          "acp",
+          "--stdio"
+        ],
+        "cmd" : "elph.exe",
+        "sha256" : "55ed9152ebb6cf210912ffaf74c6773def20c06571b8b1bf3df1e8276a6d59ee"
+      }
+    }
+  },
+  "id" : "elph",
+  "license" : "Apache-2.0",
+  "name" : "Elph",
+  "repository" : "https://github.com/riipandi/elph",
+  "version" : "0.3.7",
+  "website" : "https://elph.space"
+}

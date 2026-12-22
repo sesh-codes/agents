@@ -1,0 +1,20 @@
+{
+  "authors" : [
+    "Truffle AI"
+  ],
+  "description" : "Dexto's coding agent. Runs on your Dexto account's models or your own provider keys.",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "acp"
+      ],
+      "package" : "dexto@3.2.1"
+    }
+  },
+  "id" : "dexto",
+  "license" : "Elastic-2.0",
+  "name" : "Dexto",
+  "repository" : "https://github.com/truffle-ai/dexto",
+  "version" : "3.2.1",
+  "website" : "https://dexto.ai"
+}

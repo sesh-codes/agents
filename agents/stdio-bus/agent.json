@@ -1,0 +1,19 @@
+{
+  "authors" : [
+    "Raman Marozau <raman@worktif.com>"
+  ],
+  "description" : "High-performance message routing daemon for agent protocols (ACP, MCP) via NDJSON over stdin/stdout with OAuth 2.1 authentication support",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "acp-registry"
+      ],
+      "package" : "@stdiobus/workers-registry@1.5.6"
+    }
+  },
+  "id" : "stdio-bus",
+  "license" : "Apache-2.0",
+  "name" : "stdio Bus",
+  "repository" : "https://github.com/stdiobus/workers-registry",
+  "version" : "1.5.6"
+}

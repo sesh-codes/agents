@@ -1,0 +1,64 @@
+{
+  "authors" : [
+    "adeotek"
+  ],
+  "description" : "Coding agent for the terminal in one static Go binary",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/adeotek/moca/releases/download/v0.9.5/moca-v0.9.5-darwin-arm64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./moca",
+        "sha256" : "0948b373b26206db42e64ccf3bf3214b2dcc194590affb1a0200b99cb0606c3f"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/adeotek/moca/releases/download/v0.9.5/moca-v0.9.5-darwin-amd64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./moca",
+        "sha256" : "006138360d087f9b1dadbc3284ed6e48661a1cb18a2b64cca9817483037d6559"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/adeotek/moca/releases/download/v0.9.5/moca-v0.9.5-linux-arm64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./moca",
+        "sha256" : "96ff69295adfdfbafd90299bf832804707e232781b59b51410ae8853a8465eec"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/adeotek/moca/releases/download/v0.9.5/moca-v0.9.5-linux-amd64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./moca",
+        "sha256" : "bb5e4d2ef29935437ce3ca8d1bae788a0609e67889b94c01b0f2a10ef54a5dd1"
+      },
+      "windows-aarch64" : {
+        "archive" : "https://github.com/adeotek/moca/releases/download/v0.9.5/moca-v0.9.5-windows-arm64.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "moca.exe",
+        "sha256" : "63093ba5fea71ff31653c058e9628ca1a4368139e5b1573c26ae7289986bc87e"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/adeotek/moca/releases/download/v0.9.5/moca-v0.9.5-windows-amd64.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "moca.exe",
+        "sha256" : "e074ee3ee4fedcf26c711b807db930027f73b66d0785f808a6ecbf24f8cd9727"
+      }
+    }
+  },
+  "id" : "moca",
+  "license" : "MIT",
+  "name" : "Mo Coding Agent",
+  "repository" : "https://github.com/adeotek/moca",
+  "version" : "0.9.5",
+  "website" : "https://github.com/adeotek/moca"
+}

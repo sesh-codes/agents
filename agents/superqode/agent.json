@@ -1,0 +1,21 @@
+{
+  "authors" : [
+    "Superagentic AI"
+  ],
+  "description" : "Harness engineering coding agent for local and open models. The agent loop is a versioned HarnessSpec in your repository: model routing, tools, approvals, sandbox, and evals you can measure and optimize.",
+  "distribution" : {
+    "uvx" : {
+      "args" : [
+        "serve",
+        "acp"
+      ],
+      "package" : "superqode==2.50.0"
+    }
+  },
+  "id" : "superqode",
+  "license" : "Apache-2.0",
+  "name" : "SuperQode",
+  "repository" : "https://github.com/SuperagenticAI/superqode",
+  "version" : "2.50.0",
+  "website" : "https://super-agentic.ai/superqode"
+}

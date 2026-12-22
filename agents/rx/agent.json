@@ -1,0 +1,48 @@
+{
+  "authors": [
+    "samzong"
+  ],
+  "description": "Coding agent built on pi with native ACP support.",
+  "distribution": {
+    "binary": {
+      "darwin-aarch64": {
+        "archive": "https://github.com/samzong/Rx/releases/download/rx-agent-v0.3.0/rx-agent-darwin-arm64.tar.gz",
+        "args": [
+          "acp"
+        ],
+        "cmd": "./rx-agent",
+        "sha256": "a93b2cf48f9f10162418e2cb9601736297c99150399290b20175e5e673009036"
+      },
+      "darwin-x86_64": {
+        "archive": "https://github.com/samzong/Rx/releases/download/rx-agent-v0.3.0/rx-agent-darwin-x64.tar.gz",
+        "args": [
+          "acp"
+        ],
+        "cmd": "./rx-agent",
+        "sha256": "6cc2d4c54f8f8f8cab3d0cf8c088cac547acf327a0354a302009752ac8d63b41"
+      },
+      "linux-x86_64": {
+        "archive": "https://github.com/samzong/Rx/releases/download/rx-agent-v0.3.0/rx-agent-linux-x64.tar.gz",
+        "args": [
+          "acp"
+        ],
+        "cmd": "./rx-agent",
+        "sha256": "0199ddf4c5ea524d16b99bee4e60e5ecdf2aea723df11109c7bb8261f6137443"
+      },
+      "windows-x86_64": {
+        "archive": "https://github.com/samzong/Rx/releases/download/rx-agent-v0.3.0/rx-agent-windows-x64.zip",
+        "args": [
+          "acp"
+        ],
+        "cmd": "./rx-agent.exe",
+        "sha256": "ad3e2d70df803c02507a1289d22b770ac82731aeaa3acb6c4c8b88fbbb5c77d1"
+      }
+    }
+  },
+  "id": "rx",
+  "license": "MIT",
+  "name": "Rx",
+  "repository": "https://github.com/samzong/Rx",
+  "version": "0.3.0",
+  "website": "https://github.com/samzong/Rx/tree/main/agent"
+}

@@ -1,0 +1,56 @@
+{
+  "authors" : [
+    "Ayushman Bhattacharya <ayushman.elixpo@gmail.com>"
+  ],
+  "description" : "Terminal coding agent with its own tools, sessions and approvals; Pollinations models by default",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/elixpo/crumb.elixpo/releases/download/v1.8.2/crumb-macos-aarch64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./crumb",
+        "sha256" : "533ef7946ac9b6786cc5e2774deb498051bd2ad252e648305b9b2fe45516dd75"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/elixpo/crumb.elixpo/releases/download/v1.8.2/crumb-macos-x86_64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./crumb",
+        "sha256" : "c34adfd31626fc953fd478979fa8374154bef36d2f132912bc75c8bd1cbce6a4"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/elixpo/crumb.elixpo/releases/download/v1.8.2/crumb-linux-aarch64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./crumb",
+        "sha256" : "156aefb16e511cf5ecce3078d6ad5c1dfaab583cefc920d4c76b0a8de4a125bd"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/elixpo/crumb.elixpo/releases/download/v1.8.2/crumb-linux-x86_64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./crumb",
+        "sha256" : "a928ff1ef090416c2bcb283693624e61ad41fb4794fa613743380aa66210d586"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/elixpo/crumb.elixpo/releases/download/v1.8.2/crumb-windows-x86_64.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "crumb.exe",
+        "sha256" : "d6658773fd47b87b015d7bae11bed2b5d78cbd58884d1d1c516d3d40aa19f704"
+      }
+    }
+  },
+  "id" : "crumb",
+  "license" : "MIT",
+  "name" : "Crumb",
+  "repository" : "https://github.com/elixpo/crumb.elixpo",
+  "version" : "1.8.2",
+  "website" : "https://crumb.elixpo.com"
+}

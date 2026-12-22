@@ -1,0 +1,11 @@
+{
+  "hermes-agent": "A third party's build of Nous Research's agent, which publishes no package of its own that's current.",
+  "kiro-gateway": "A proxy that serves another product's sign-in to other programs.",
+  "nine-router": "A proxy that serves other products' sign-ins to other programs.",
+  "gitlab-duo-acp": "The registry has GitLab's own.",
+  "qoder-agent-acp": "The registry has Qoder's own.",
+  "pi": "The registry has another adapter for Pi (pi-acp).",
+  "dsh-acp": "DeepSeek's own server is listed.",
+  "kimi": "In the registry.",
+  "kimi-code": "In the registry."
+}

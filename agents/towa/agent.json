@@ -1,0 +1,63 @@
+{
+  "authors" : [
+    "GFX Labs"
+  ],
+  "description" : "An ACP-first coding harness for agents and automation",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/gfx-labs/towa/releases/download/v0.15.0/towa_0.15.0_darwin_arm64.tar.gz",
+        "args" : [
+          "serve"
+        ],
+        "cmd" : "./towa",
+        "sha256" : "d9912a289c052db62e051f592c46c0669182cb932adafcffd1cabc35f3e5e894"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/gfx-labs/towa/releases/download/v0.15.0/towa_0.15.0_darwin_amd64.tar.gz",
+        "args" : [
+          "serve"
+        ],
+        "cmd" : "./towa",
+        "sha256" : "f61129c9202a7889945bddefaec259fca67858d56dae334e5a7f046312f52ae0"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/gfx-labs/towa/releases/download/v0.15.0/towa_0.15.0_linux_arm64.tar.gz",
+        "args" : [
+          "serve"
+        ],
+        "cmd" : "./towa",
+        "sha256" : "5b48f2f9d947bb8e119e9e841b21939724ff64738ab56739c02ca766d0137096"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/gfx-labs/towa/releases/download/v0.15.0/towa_0.15.0_linux_amd64.tar.gz",
+        "args" : [
+          "serve"
+        ],
+        "cmd" : "./towa",
+        "sha256" : "c42a3276365994fd8a7055ccd0d646337f2b4a9aab0358cfc06d02008b0bf94c"
+      },
+      "windows-aarch64" : {
+        "archive" : "https://github.com/gfx-labs/towa/releases/download/v0.15.0/towa_0.15.0_windows_arm64.zip",
+        "args" : [
+          "serve"
+        ],
+        "cmd" : "./towa.exe",
+        "sha256" : "9816b53d83290d661f4d96fa5b242f3f10cba275ac4deaea1cbe5e19789d780a"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/gfx-labs/towa/releases/download/v0.15.0/towa_0.15.0_windows_amd64.zip",
+        "args" : [
+          "serve"
+        ],
+        "cmd" : "./towa.exe",
+        "sha256" : "d878e792d2861bfa2fe76fb101fea8b20cc38ce5e04f3562dfd6e636da525e5d"
+      }
+    }
+  },
+  "id" : "towa",
+  "license" : "Apache-2.0",
+  "name" : "towa",
+  "repository" : "https://github.com/gfx-labs/towa",
+  "version" : "0.15.0"
+}

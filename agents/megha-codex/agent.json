@@ -1,0 +1,21 @@
+{
+  "authors" : [
+    "Kausthubh Nandimandalam"
+  ],
+  "description" : "Run threads on Codex Cloud from your editor, signed in with your existing codex CLI login.",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "--backend",
+        "codex"
+      ],
+      "package" : "t3-megha@0.1.1"
+    }
+  },
+  "id" : "megha-codex",
+  "license" : "MIT",
+  "name" : "megha for Codex Cloud",
+  "repository" : "https://github.com/kausthubh-coder/megha",
+  "version" : "0.1.1",
+  "website" : "https://t3-megha.vercel.app"
+}

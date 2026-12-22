@@ -1,0 +1,16 @@
+{
+  "authors" : [
+    "Sergii Kozak"
+  ],
+  "description" : "Run the pi coding agent inside JetBrains IDEs over the Agent Client Protocol",
+  "distribution" : {
+    "npx" : {
+      "package" : "pi-acp-jetbrain@0.0.40"
+    }
+  },
+  "id" : "pi-acp-jetbrain",
+  "license" : "MIT",
+  "name" : "pi-acp-jetbrain",
+  "repository" : "https://github.com/ryan-brosas/pi-acp-jetbrain",
+  "version" : "0.0.40"
+}

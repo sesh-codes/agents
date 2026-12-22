@@ -1,0 +1,41 @@
+{
+  "authors" : [
+    "Aleksejs Kozlitins"
+  ],
+  "description" : "Native GLM ACP — an open-source ACP-native coding agent runtime for Z.ai GLM models.",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/99percentgrip/Native-GLM-ACP/releases/download/v2.7.38/native-glm-acp-darwin-aarch64.tar.gz",
+        "cmd" : "./native-glm-acp/native-glm-acp",
+        "sha256" : "dc9fbf25a1e15094b053efa18faf7ec8e70198ce7149a2b25605f26190516ea7"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/99percentgrip/Native-GLM-ACP/releases/download/v2.7.38/native-glm-acp-darwin-x86_64.tar.gz",
+        "cmd" : "./native-glm-acp/native-glm-acp",
+        "sha256" : "147017ff4a4c21af4ef27717d79144a70f1120376a01b27467d5748c22fa4116"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/99percentgrip/Native-GLM-ACP/releases/download/v2.7.38/native-glm-acp-linux-aarch64.tar.gz",
+        "cmd" : "./native-glm-acp/native-glm-acp",
+        "sha256" : "b049f2d77bcc3faa29b14853234ffbe891a28b1bb88efef412c55f34cd7fea12"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/99percentgrip/Native-GLM-ACP/releases/download/v2.7.38/native-glm-acp-linux-x86_64.tar.gz",
+        "cmd" : "./native-glm-acp/native-glm-acp",
+        "sha256" : "b2c3404a2b27af291b51902b7b0c4d2643c68583788fff8f6b2f28d6784c0de3"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/99percentgrip/Native-GLM-ACP/releases/download/v2.7.38/native-glm-acp-windows-x86_64.zip",
+        "cmd" : "./native-glm-acp/native-glm-acp.exe",
+        "sha256" : "430e7648dcb30567d967a1a2afaf09b0fd478e9137734517c6895e0a03a8910f"
+      }
+    }
+  },
+  "id" : "native-glm-acp",
+  "license" : "Apache-2.0",
+  "name" : "Native GLM ACP",
+  "repository" : "https://github.com/99percentgrip/Native-GLM-ACP",
+  "version" : "2.7.38",
+  "website" : "https://github.com/99percentgrip/Native-GLM-ACP"
+}

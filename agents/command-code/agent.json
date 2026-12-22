@@ -1,0 +1,20 @@
+{
+  "authors" : [
+    "Command Code"
+  ],
+  "description" : "Coding agent that continuously learns your taste of writing code.",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "acp"
+      ],
+      "package" : "command-code@1.100.1"
+    }
+  },
+  "id" : "command-code",
+  "license" : "proprietary",
+  "name" : "Command Code",
+  "repository" : "https://github.com/CommandCodeAI/command-code",
+  "version" : "1.100.1",
+  "website" : "https://commandcode.ai/docs/acp"
+}

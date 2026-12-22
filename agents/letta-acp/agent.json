@@ -1,0 +1,16 @@
+{
+  "authors" : [
+    "Letta"
+  ],
+  "description" : "Stateful coding agent with persistent memory, exposed over ACP.",
+  "distribution" : {
+    "npx" : {
+      "package" : "@letta-ai/letta-acp@0.1.11"
+    }
+  },
+  "id" : "letta-acp",
+  "license" : "Apache-2.0",
+  "name" : "Letta",
+  "repository" : "https://github.com/letta-ai/letta-acp",
+  "version" : "0.1.11"
+}

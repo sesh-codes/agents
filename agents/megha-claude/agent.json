@@ -1,0 +1,21 @@
+{
+  "authors" : [
+    "Kausthubh Nandimandalam"
+  ],
+  "description" : "Run threads on Claude Code on the web from your editor, signed in with your existing Claude Code login.",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "--backend",
+        "claude"
+      ],
+      "package" : "t3-megha@0.1.1"
+    }
+  },
+  "id" : "megha-claude",
+  "license" : "MIT",
+  "name" : "megha for Claude Code on the web",
+  "repository" : "https://github.com/kausthubh-coder/megha",
+  "version" : "0.1.1",
+  "website" : "https://t3-megha.vercel.app"
+}

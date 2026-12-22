@@ -1,0 +1,51 @@
+# Every day: agents waiting on the ACP registry that pass the checks, as a pull request here.
+# A person merges it; only updates to agents already listed go out by themselves.
+name: Intake
+on:
+  schedule: [{cron: "43 6 * * *"}]
+  workflow_dispatch:
+permissions: {}
+concurrency: {group: intake}
+jobs:
+  look:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    permissions: {contents: read}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - run: swift build --product agent-list && cp "$(swift build --show-bin-path)/agent-list" "$RUNNER_TEMP/"
+      - env: {GITHUB_TOKEN: "${{ github.token }}"}
+        run: |
+          "$RUNNER_TEMP/agent-list" intake --new --jobs 6
+          "$RUNNER_TEMP/agent-list" check --changed --drop --jobs 6
+      - run: |
+          "$RUNNER_TEMP/agent-list" try --changed --drop --jobs 2
+          git add --intent-to-add agents
+          git diff --output="$RUNNER_TEMP/intake.patch" -- agents
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: {name: intake, path: "${{ runner.temp }}/intake.patch", retention-days: 7}
+
+  propose:
+    needs: look
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions: {contents: write, pull-requests: write}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: {name: intake, path: "${{ runner.temp }}/intake"}
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          patch="$RUNNER_TEMP/intake/intake.patch"
+          test -s "$patch" || exit 0
+          if git apply --numstat "$patch" | cut -f3 | grep -vE '^agents/[a-z0-9][a-z0-9._+-]*/(agent\.json|sesh\.json|icon\.svg)$'; then echo "The patch changes something else"; exit 1; fi
+          git switch --quiet --create intake
+          git apply --index "$patch"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --quiet -m "Add agents waiting on the ACP registry"
+          git push --quiet --force origin intake
+          test "$(gh pr view intake --json state --jq .state 2>/dev/null)" = OPEN || gh pr create --head intake \
+            --title "Add agents waiting on the ACP registry" \
+            --body "These passed the checks and started in a container. Before merging, look at whose each one is, and add \"community\": true to its sesh.json if its maker didn't package it. To turn one down for good, name it in refused.json."

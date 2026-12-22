@@ -1,0 +1,17 @@
+{
+  "authors" : [
+    "Randy Northrup"
+  ],
+  "description" : "Unofficial coding agent for Meta's Muse Spark, through the Muse Code CLI or the Meta Model API, with subagents, browser checks and permission modes",
+  "distribution" : {
+    "npx" : {
+      "package" : "muse-spark-code-acp@0.19.3"
+    }
+  },
+  "id" : "muse-spark-code",
+  "license" : "MIT",
+  "name" : "Muse Spark Code",
+  "repository" : "https://github.com/RandyNorthrup/muse-spark-code",
+  "version" : "0.19.3",
+  "website" : "https://github.com/RandyNorthrup/muse-spark-code#readme"
+}

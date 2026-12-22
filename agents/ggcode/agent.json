@@ -1,0 +1,64 @@
+{
+  "authors" : [
+    "topcheer"
+  ],
+  "description" : "An open-source AI coding agent with multi-model support, MCP, A2A protocol, and an extensible tool system",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/topcheer/ggcode/releases/download/v1.3.310/ggcode_darwin_arm64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./ggcode",
+        "sha256" : "f6541dc7e05ab10ec76e06d92d911c90aae5fc761c2772320b63c3bd249146a9"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/topcheer/ggcode/releases/download/v1.3.310/ggcode_darwin_x86_64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./ggcode",
+        "sha256" : "7671f2c297f994307e9f6b92488f1930c595b9b943f07380302cde5ce3ae4b9c"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/topcheer/ggcode/releases/download/v1.3.310/ggcode_linux_arm64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./ggcode",
+        "sha256" : "d3fc284fcf05c62830b2347c3cd7f59cef8add8b24dcab880639f66e896dc932"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/topcheer/ggcode/releases/download/v1.3.310/ggcode_linux_x86_64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./ggcode",
+        "sha256" : "5fc4961b44b48a90707baa4788edec77862b83ebae04da4be08734b480d0d67d"
+      },
+      "windows-aarch64" : {
+        "archive" : "https://github.com/topcheer/ggcode/releases/download/v1.3.310/ggcode_windows_arm64.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "ggcode.exe",
+        "sha256" : "ce8858484a546da835188ad047fef5385778c9bff0546c36aded9c1f622daf92"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/topcheer/ggcode/releases/download/v1.3.310/ggcode_windows_x86_64.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "ggcode.exe",
+        "sha256" : "11e7c8deec36bf73ae1fdb3c75fb96e7fbb9003317a388763c0c1e0a1e776f5c"
+      }
+    }
+  },
+  "id" : "ggcode",
+  "license" : "MIT",
+  "name" : "ggcode",
+  "repository" : "https://github.com/topcheer/ggcode",
+  "version" : "1.3.310",
+  "website" : "https://ggcode.dev"
+}

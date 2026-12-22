@@ -1,0 +1,53 @@
+{
+  "description" : "A YAML-configurable AI agent runtime with a built-in ACP chat agent.",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/SK-ENT/rakitsu/releases/download/v0.3.3/rakitsu-darwin-arm64",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./rakitsu-darwin-arm64",
+        "sha256" : "ae6df141b1dd086dfafca0263ad8257a5b687ac380370890699186ee7249680a"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/SK-ENT/rakitsu/releases/download/v0.3.3/rakitsu-darwin-amd64",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./rakitsu-darwin-amd64",
+        "sha256" : "6b45dac42afe9a07b6c82a04c896bc1a809be3006f12f9220981a5dfeda97a28"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/SK-ENT/rakitsu/releases/download/v0.3.3/rakitsu-linux-arm64",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./rakitsu-linux-arm64",
+        "sha256" : "170f8869078dbfb1e5b7fafca860d70cec6b277c2a8253ea30a2c3c8a10d0c50"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/SK-ENT/rakitsu/releases/download/v0.3.3/rakitsu-linux-amd64",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./rakitsu-linux-amd64",
+        "sha256" : "261172d22c5820450697f5ddec9913e01068b9f99c679b93f3df3c82b58fc84d"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/SK-ENT/rakitsu/releases/download/v0.3.3/rakitsu-windows-amd64.exe",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./rakitsu-windows-amd64.exe",
+        "sha256" : "aabb0b1f89d7315d8795af93badcf3bb959700291133db1c7492a03161feff7d"
+      }
+    }
+  },
+  "id" : "rakitsu",
+  "license" : "BUSL-1.1",
+  "name" : "Rakitsu",
+  "repository" : "https://github.com/SK-ENT/rakitsu",
+  "version" : "0.3.3",
+  "website" : "https://rakitsu.com"
+}

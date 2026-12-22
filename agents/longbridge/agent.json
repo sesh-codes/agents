@@ -1,0 +1,56 @@
+{
+  "authors" : [
+    "Longbridge"
+  ],
+  "description" : "Research US and HK stocks with market data, fundamentals, analyst ratings, news, filings, screeners, movers, rankings, and short interest. Connect your Longbridge account to analyze balances, positions, profit and loss, cash flow, statements, watchlists, and order history.",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/longbridge/longbridge-terminal/releases/download/v0.34.1/longbridge-terminal-darwin-arm64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./longbridge",
+        "sha256" : "749c9c7c1c72ede8143ec9f1cedbec90586f6d48f55dc8b728e5e21ed814934f"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/longbridge/longbridge-terminal/releases/download/v0.34.1/longbridge-terminal-darwin-amd64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./longbridge",
+        "sha256" : "9904cf0d2cc0db50c883f3d74db08b52b615e34def77ca0f952ca897408e2795"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/longbridge/longbridge-terminal/releases/download/v0.34.1/longbridge-terminal-linux-arm64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./longbridge",
+        "sha256" : "1a72a1ccc8a86160c4f518d74ffc1f66682e81fae88f18c3c4f9d907e31212ee"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/longbridge/longbridge-terminal/releases/download/v0.34.1/longbridge-terminal-linux-amd64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./longbridge",
+        "sha256" : "4763e36010151faae592721c76695651ba374a7fcb01222150e4a8f603ab54cf"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/longbridge/longbridge-terminal/releases/download/v0.34.1/longbridge-terminal-windows-amd64.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "longbridge.exe",
+        "sha256" : "39768ba1f6cb53f2243cd92de92fa473018c406953644ec05870f401839dd878"
+      }
+    }
+  },
+  "id" : "longbridge",
+  "license" : "Apache-2.0",
+  "name" : "Longbridge AI",
+  "repository" : "https://github.com/longbridge/longbridge-terminal",
+  "version" : "0.34.1",
+  "website" : "https://longbridge.com/ai"
+}

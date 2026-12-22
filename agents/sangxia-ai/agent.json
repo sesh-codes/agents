@@ -1,0 +1,17 @@
+{
+  "authors" : [
+    "ethan"
+  ],
+  "description" : "Coding agent speaking ACP over stdio, with a built-in tool harness and JSON-configured OpenAI-compatible LLM backends",
+  "distribution" : {
+    "npx" : {
+      "package" : "sangxia-ai@0.7.0"
+    }
+  },
+  "id" : "sangxia-ai",
+  "license" : "MIT",
+  "name" : "Sangxia.ai",
+  "repository" : "https://github.com/EthanYin-0701/sangxia-ai",
+  "version" : "0.7.0",
+  "website" : "https://github.com/EthanYin-0701/sangxia-ai#readme"
+}

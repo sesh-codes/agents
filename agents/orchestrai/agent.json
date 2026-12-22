@@ -1,0 +1,17 @@
+{
+  "authors" : [
+    "OrchestrAI <support@orchestrai.io>"
+  ],
+  "description" : "Your team's OrchestrAI agent in the editor: shared team conversations, infrastructure runs and approvals, streamed live.",
+  "distribution" : {
+    "npx" : {
+      "package" : "@orchestrai/acp@0.1.0"
+    }
+  },
+  "id" : "orchestrai",
+  "license" : "MIT",
+  "name" : "OrchestrAI",
+  "repository" : "https://github.com/OrchestrAIio/orchestrai",
+  "version" : "0.1.0",
+  "website" : "https://orchestrai.io"
+}

@@ -1,0 +1,19 @@
+{
+  "authors" : [
+    "Fenghuang"
+  ],
+  "description" : "Coding agent with plan mode, session restore, model selector, and multi-provider routing — terminal TUI and ACP in one Python package.",
+  "distribution" : {
+    "uvx" : {
+      "args" : [
+        "--acp"
+      ],
+      "package" : "xiaoyu-agent==0.101.0"
+    }
+  },
+  "id" : "xiaoyu",
+  "license" : "MIT",
+  "name" : "小羽 (Xiaoyu)",
+  "repository" : "https://github.com/pholex/zhinu",
+  "version" : "0.101.0"
+}

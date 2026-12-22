@@ -1,0 +1,20 @@
+{
+  "authors" : [
+    "Chrono <s.saadabbas@gmail.com>"
+  ],
+  "description" : "Local-first autonomous AI engineering agent harness supporting Ollama, OpenAI, Anthropic, Gemini, OpenRouter, and zero-port local models.",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "--acp"
+      ],
+      "package" : "omega-harness@1.2.1"
+    }
+  },
+  "id" : "omega",
+  "license" : "MIT",
+  "name" : "OMega",
+  "repository" : "https://github.com/code10/OMega",
+  "version" : "1.2.1",
+  "website" : "https://github.com/code10/OMega#readme"
+}
