@@ -69,4 +69,10 @@ jobs:
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with: {path: "${{ runner.temp }}/site"}
       - id: pages
+        continue-on-error: true
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+      # Pages sometimes looks for the upload before it's there.
+      - if: steps.pages.outcome == 'failure'
+        run: sleep 30
+      - if: steps.pages.outcome == 'failure'
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
