@@ -125,6 +125,8 @@ public struct Checks: Sendable {
         }
         if let home {
             await attempt("its repo") {
+                // Sesh's own builds, as the Zed bridge's: whoever has that owner has this list too.
+                if home.owner.lowercased() == "sesh-codes" { return [] }
                 let repo = try await web.repo(home.owner, home.repo)
                 return now.timeIntervalSince(repo.created_at) < Self.repoAge ? ["Its repo is less than 30 days old."] : []
             }
