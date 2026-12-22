@@ -19,6 +19,9 @@ let usage = """
     --changed        check, try and update: only agents that differ from the last commit
     """
 
+/// A line now, even into a file or a pipe, where `print` would hold it back.
+func say(_ line: String) { FileHandle.standardOutput.write(Data((line + "\n").utf8)) }
+
 func fail(_ message: String) -> Never {
     FileHandle.standardError.write(Data("agent-list: \(message)\n".utf8))
     exit(1)
@@ -38,7 +41,6 @@ var arguments = Array(CommandLine.arguments.dropFirst())
 let folder = Folder(root: URL(fileURLWithPath: option("--root") ?? FileManager.default.currentDirectoryPath))
 let jobs = option("--jobs").flatMap(Int.init) ?? 4
 let (drop, changedOnly, new) = (flag("--drop"), flag("--changed"), flag("--new"))
-setvbuf(stdout, nil, _IOLBF, 0)
 guard let command = arguments.first else { fail("\n" + usage) }
 let operands = Array(arguments.dropFirst())
 let web = Web()
@@ -114,12 +116,12 @@ do {
             do { return await checks.problems(try folder.read(id), folder: id) } catch { return ["Can't be read: \(error)"] }
         }
         for (id, problems) in results where !problems.isEmpty {
-            print("✗ \(id)")
-            for problem in problems { print("    \(problem)") }
+            say("✗ \(id)")
+            for problem in problems { say("    \(problem)") }
             if drop { putBack(id) }
         }
         let failed = results.count { !$0.1.isEmpty }
-        print("\(results.count - failed) of \(results.count) pass")
+        say("\(results.count - failed) of \(results.count) pass")
         if failed > 0, !drop { exit(1) }
 
     case "try":
@@ -132,16 +134,16 @@ do {
             guard let agent = try? folder.read(id) else { return .failed("Can't be read") }
             let result = await trial.start(agent.entry)
             switch result {
-            case .started(let how): print("✓ \(id) \(agent.entry.version): \(how)")
-            case .failed(let why): print("✗ \(id) \(agent.entry.version): \(why)")
-            case .untested: print("– \(id) \(agent.entry.version): no Linux build to start")
+            case .started(let how): say("✓ \(id) \(agent.entry.version): \(how)")
+            case .failed(let why): say("✗ \(id) \(agent.entry.version): \(why)")
+            case .untested: say("– \(id) \(agent.entry.version): no Linux build to start")
             }
             return result
         }
         let failed = results.filter { if case .failed = $0.1 { return true }; return false }
         let untested = results.count { $0.1 == .untested }
         if drop { for (id, _) in failed { putBack(id) } }
-        print("\(results.count - failed.count - untested) of \(results.count) start, \(untested) have no Linux build")
+        say("\(results.count - failed.count - untested) of \(results.count) start, \(untested) have no Linux build")
         if !failed.isEmpty, !drop { exit(1) }
 
     case "update":
@@ -157,7 +159,7 @@ do {
                 return "\(id) \(old) → \(updated.version)"
             } catch { return "✗ \(id): \(error)" }
         }
-        for line in results.compactMap(\.1) { print(line) }
+        for line in results.compactMap(\.1) { say(line) }
 
     case "intake":
         let updater = Updater(web: web)
@@ -176,7 +178,7 @@ do {
         guard !numbers.isEmpty else { fail("intake which pull requests?") }
         struct File: Decodable { var filename: String }
         let files = await each(numbers) { number -> [String] in
-            do { return try await web.json([File].self, "\(pulls)/\(number)/files?per_page=100").map(\.filename) } catch { print("✗ \(number): \(error)"); return [] }
+            do { return try await web.json([File].self, "\(pulls)/\(number)/files?per_page=100").map(\.filename) } catch { say("✗ \(number): \(error)"); return [] }
         }
         // Where several pull requests add the same agent, the newest.
         var newest: [String: (number: String, icon: Bool)] = [:]
@@ -197,8 +199,8 @@ do {
                 entry = try await updater.updated(try await updater.tidied(entry))
                 entry = try await updater.withChecksums(entry)
                 try folder.write(.init(entry: entry, notes: Notes(from: "https://github.com/agentclientprotocol/registry/pull/\(pull.number)"), icon: icon))
-                print("✓ \(pull.number) \(id) \(entry.version)")
-            } catch { print("✗ \(pull.number) \(id): \(error)") }
+                say("✓ \(pull.number) \(id) \(entry.version)")
+            } catch { say("✗ \(pull.number) \(id): \(error)") }
         }
 
     case "build":
@@ -216,18 +218,18 @@ do {
         let signed = try Published.sign(list, key: key)
         _ = try Published.open(signed, key: key.publicKey)
         try signed.write(to: target.appendingPathComponent("list.json"))
-        for warning in warnings { print(warning) }
-        print("\(ours.count) of ours, \(list.count / 1024) KB")
+        for warning in warnings { say(warning) }
+        say("\(ours.count) of ours, \(list.count / 1024) KB")
 
     case "verify":
         guard operands.count == 2, let raw = Data(base64Encoded: operands[1]) else { fail("verify <file> <public key>") }
         let list = try Published.open(Data(contentsOf: URL(fileURLWithPath: operands[0])), key: .init(rawRepresentation: raw))
-        print("Signed by this key, \(list.count / 1024) KB")
+        say("Signed by this key, \(list.count / 1024) KB")
 
     case "keygen":
         let key = Curve25519.Signing.PrivateKey()
         FileHandle.standardError.write(Data("\(key.publicKey.rawRepresentation.base64EncodedString())\n".utf8))
-        print(key.rawRepresentation.base64EncodedString())
+        say(key.rawRepresentation.base64EncodedString())
 
     default: fail("\n" + usage)
     }
