@@ -6,44 +6,44 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/Zfinix/aster/releases/download/cli-v0.8.0/aster-0.8.0-aarch64-apple-darwin.tar.gz",
+        "archive" : "https://github.com/Zfinix/aster/releases/download/cli-v0.8.1/aster-0.8.1-aarch64-apple-darwin.tar.gz",
         "args" : [
           "acp"
         ],
-        "cmd" : "./aster-0.8.0-aarch64-apple-darwin/aster",
-        "sha256" : "fa0972611bbef0eec7689da6f98bbaae1bd22536afb6bbbd44480b96b5170d1e"
+        "cmd" : "./aster-0.8.1-aarch64-apple-darwin/aster",
+        "sha256" : "858b0733b52511058b1a9c12190746b2f31d37a2a0ff58a7cfcc9f006c1f64f9"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/Zfinix/aster/releases/download/cli-v0.8.0/aster-0.8.0-x86_64-apple-darwin.tar.gz",
+        "archive" : "https://github.com/Zfinix/aster/releases/download/cli-v0.8.1/aster-0.8.1-x86_64-apple-darwin.tar.gz",
         "args" : [
           "acp"
         ],
-        "cmd" : "./aster-0.8.0-x86_64-apple-darwin/aster",
-        "sha256" : "dc6f94c3acc048eadd4206bc5fb345ec3c96b884eaafd578211b0bb18929af6a"
+        "cmd" : "./aster-0.8.1-x86_64-apple-darwin/aster",
+        "sha256" : "050168a9c6e9944abce55d5f14721faccef3a7e0e1f758f825d541f553d0d49b"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/Zfinix/aster/releases/download/cli-v0.8.0/aster-0.8.0-aarch64-unknown-linux-gnu.tar.gz",
+        "archive" : "https://github.com/Zfinix/aster/releases/download/cli-v0.8.1/aster-0.8.1-aarch64-unknown-linux-gnu.tar.gz",
         "args" : [
           "acp"
         ],
-        "cmd" : "./aster-0.8.0-aarch64-unknown-linux-gnu/aster",
-        "sha256" : "0d41f84c6de060da74df0f3c49342d3894fb87ea043dcd67d747f0144883d306"
+        "cmd" : "./aster-0.8.1-aarch64-unknown-linux-gnu/aster",
+        "sha256" : "76e8ba27ddf125ee703d45da68ebd218addcd02a850ba1da8fbfa13c9f746bfd"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/Zfinix/aster/releases/download/cli-v0.8.0/aster-0.8.0-x86_64-unknown-linux-gnu.tar.gz",
+        "archive" : "https://github.com/Zfinix/aster/releases/download/cli-v0.8.1/aster-0.8.1-x86_64-unknown-linux-gnu.tar.gz",
         "args" : [
           "acp"
         ],
-        "cmd" : "./aster-0.8.0-x86_64-unknown-linux-gnu/aster",
-        "sha256" : "2d6fe83120377bdd592f6e6e93a7e3b2e7a1aa58e455392402cebf7ede06ba15"
+        "cmd" : "./aster-0.8.1-x86_64-unknown-linux-gnu/aster",
+        "sha256" : "ecc90ccbee43f8826f3ab0fb80c7fbf4a8b30ffe59b21078a86c2021ac71b6eb"
       },
       "windows-x86_64" : {
-        "archive" : "https://github.com/Zfinix/aster/releases/download/cli-v0.8.0/aster-0.8.0-x86_64-pc-windows-msvc.zip",
+        "archive" : "https://github.com/Zfinix/aster/releases/download/cli-v0.8.1/aster-0.8.1-x86_64-pc-windows-msvc.zip",
         "args" : [
           "acp"
         ],
-        "cmd" : "aster-0.8.0-x86_64-pc-windows-msvc/aster.exe",
-        "sha256" : "2f75244401f99d1b300084bf8276837d189246c38dad045de41354f15f995a3d"
+        "cmd" : "aster-0.8.1-x86_64-pc-windows-msvc/aster.exe",
+        "sha256" : "65c83859db73349575b3bce6520cdeebd18925bc56999b2b3c29644597f53153"
       }
     }
   },
@@ -51,6 +51,6 @@
   "license" : "Apache-2.0",
   "name" : "Aster",
   "repository" : "https://github.com/Zfinix/aster",
-  "version" : "0.8.0",
+  "version" : "0.8.1",
   "website" : "https://github.com/Zfinix/aster"
 }
