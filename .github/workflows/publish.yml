@@ -1,10 +1,11 @@
-# Every hour: agents move to their newest releases, and the signed list goes out.
+# Several times a day: agents move to their newest releases, and the signed list goes out. GitHub skips
+# many scheduled runs (of an hourly one it ran about one in seven), so this asks for three an hour.
 #
 # The first job runs other people's programs, so it has no secrets and can't write here: all it
 # hands on is a patch. The second has the signing key and runs none of them.
 name: Publish
 on:
-  schedule: [{cron: "17 * * * *"}]
+  schedule: [{cron: "7,27,47 * * * *"}]
   push: {branches: [main]}
   workflow_dispatch:
 permissions: {}

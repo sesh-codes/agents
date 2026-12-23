@@ -2,13 +2,13 @@
 
 The agents [Sesh](https://sesh.codes) offers in **Add an Agent**: everything in the [ACP Registry](https://agentclientprotocol.com/get-started/registry), and more that speak the [Agent Client Protocol](https://agentclientprotocol.com) but aren't in it.
 
-The list is published every hour at <https://sesh.codes/agents/list.json>.
+The list is published several times a day at <https://sesh.codes/agents/list.json>.
 
 ## How it works
 
 - The registry's own entries go through as they are. If the registry takes an agent that's here, theirs replaces ours.
 - Ours are in `agents/<id>/`: `agent.json` in the registry's format, `sesh.json` with what we know beyond it, and `icon.svg`.
-- Every hour, each agent moves to its newest release that has been out for 2 days.
+- Several times a day, each agent moves to its newest release that has been out for 2 days.
 
 Most of these entries were written by the people who opened pull requests on the [registry](https://github.com/agentclientprotocol/registry). Each `sesh.json` links to the one it came from. Thank you.
 
