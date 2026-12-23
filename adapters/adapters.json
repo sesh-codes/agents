@@ -1,15 +1,15 @@
 {
-  "claude": {
-    "bundles": "2.1.347",
-    "package": "@agentclientprotocol/claude-agent-acp",
-    "baseline": "0.117.1",
-    "seshd": "0.74.0",
-    "version": "0.118.1"
+  "claude" : {
+    "baseline" : "0.117.1",
+    "bundles" : "2.1.353",
+    "package" : "@agentclientprotocol/claude-agent-acp",
+    "seshd" : "0.74.0",
+    "version" : "0.119.0"
   },
-  "codex": {
-    "package": "@agentclientprotocol/codex-acp",
-    "baseline": "2.16.1",
-    "seshd": "0.74.0",
-    "version": "2.16.1"
+  "codex" : {
+    "baseline" : "2.16.1",
+    "package" : "@agentclientprotocol/codex-acp",
+    "seshd" : "0.74.0",
+    "version" : "2.16.1"
   }
 }
