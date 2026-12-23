@@ -6,34 +6,34 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/HelloVIMS/vims-acp/releases/download/v0.5.26/vims-acp-darwin-arm64.tar.gz",
+        "archive" : "https://github.com/HelloVIMS/vims-acp/releases/download/v0.5.29/vims-acp-darwin-arm64.tar.gz",
         "cmd" : "./vims-acp",
-        "sha256" : "407f3f370fbd8acbe3295fa644ee101c2a83fca279aad45ccaddb4131abafded"
+        "sha256" : "05c40e987508171431fae445034bab89a22b544c283eefb326aa36ca41e00765"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/HelloVIMS/vims-acp/releases/download/v0.5.26/vims-acp-darwin-amd64.tar.gz",
+        "archive" : "https://github.com/HelloVIMS/vims-acp/releases/download/v0.5.29/vims-acp-darwin-amd64.tar.gz",
         "cmd" : "./vims-acp",
-        "sha256" : "9898677d8533d618a95c41b7d6df36e8fb940c849f50ac878ce4366691f59108"
+        "sha256" : "6b6274b5a58e2dc0258c524e4c4a7ea00891393d58ba73c128203ea747539894"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/HelloVIMS/vims-acp/releases/download/v0.5.26/vims-acp-linux-arm64.tar.gz",
+        "archive" : "https://github.com/HelloVIMS/vims-acp/releases/download/v0.5.29/vims-acp-linux-arm64.tar.gz",
         "cmd" : "./vims-acp",
-        "sha256" : "7062a7c90a7505de689aa826899f49d5cc764fe4d76c55fe4b0d67d0c3b09eca"
+        "sha256" : "d75919dc4592815420a8e0071a46ad230ba482cf4c8583a6fe4da75df2b1c56b"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/HelloVIMS/vims-acp/releases/download/v0.5.26/vims-acp-linux-amd64.tar.gz",
+        "archive" : "https://github.com/HelloVIMS/vims-acp/releases/download/v0.5.29/vims-acp-linux-amd64.tar.gz",
         "cmd" : "./vims-acp",
-        "sha256" : "7786a67b01eb1383fd5edef08d90d0c78b3a237df9b2d3216bf3f0a36296be92"
+        "sha256" : "efc8c1ea37e471ac888a300a9e61edf8c6d7b48c56ed68e705a4b00c05c6e068"
       },
       "windows-aarch64" : {
-        "archive" : "https://github.com/HelloVIMS/vims-acp/releases/download/v0.5.26/vims-acp-windows-arm64.zip",
+        "archive" : "https://github.com/HelloVIMS/vims-acp/releases/download/v0.5.29/vims-acp-windows-arm64.zip",
         "cmd" : "./vims-acp.exe",
-        "sha256" : "4c0632cf161ea33d23118116a43b50ea409fce0e5ec4507add59c829326722d3"
+        "sha256" : "0a3387c7b49e2f0754c6a5e9d4573623cd707f42913b9ed66b263cce86db0b0b"
       },
       "windows-x86_64" : {
-        "archive" : "https://github.com/HelloVIMS/vims-acp/releases/download/v0.5.26/vims-acp-windows-amd64.zip",
+        "archive" : "https://github.com/HelloVIMS/vims-acp/releases/download/v0.5.29/vims-acp-windows-amd64.zip",
         "cmd" : "./vims-acp.exe",
-        "sha256" : "2ccfcecee6481ebc5d55f745c42c590275199a8bf33ec22abe2e4dcb1946d8e7"
+        "sha256" : "9987a1ac587484e59f67efb7af504813af7ed5ed431b5631d33513da8d7434f6"
       }
     }
   },
@@ -41,6 +41,6 @@
   "license" : "proprietary",
   "name" : "VIMS",
   "repository" : "https://github.com/HelloVIMS/vims-acp",
-  "version" : "0.5.26",
+  "version" : "0.5.29",
   "website" : "https://vims.com"
 }

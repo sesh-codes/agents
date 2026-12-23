@@ -6,44 +6,44 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/Dhanuzh/dcode-ai/releases/download/v1.3.14/dcode-ai-aarch64-apple-darwin.tar.gz",
+        "archive" : "https://github.com/Dhanuzh/dcode-ai/releases/download/v1.3.16/dcode-ai-aarch64-apple-darwin.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./dcode-ai",
-        "sha256" : "1ab06838a1b92aed42158a6f086accf238955f37c276c077efe02df549dcc5cb"
+        "sha256" : "c33275f40bb6d985278451b4929cdbfcd2ad33970cfcf2cc66ee705b397ed142"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/Dhanuzh/dcode-ai/releases/download/v1.3.14/dcode-ai-x86_64-apple-darwin.tar.gz",
+        "archive" : "https://github.com/Dhanuzh/dcode-ai/releases/download/v1.3.16/dcode-ai-x86_64-apple-darwin.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./dcode-ai",
-        "sha256" : "982f17fb27d3ac0b97849df9378be373d46298517e42670a7bf15e52f1d7970f"
+        "sha256" : "66e7604329c0e1f65cd4e017899f03ad0d3ea562a5bc5fe20229a829ad2509bd"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/Dhanuzh/dcode-ai/releases/download/v1.3.14/dcode-ai-aarch64-unknown-linux-gnu.tar.gz",
+        "archive" : "https://github.com/Dhanuzh/dcode-ai/releases/download/v1.3.16/dcode-ai-aarch64-unknown-linux-gnu.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./dcode-ai",
-        "sha256" : "0d91aea9cf6efda4bf7fed991cc76e9e3ff25b80100b7f9bcc4c07740d4a5d95"
+        "sha256" : "9f15faca5b706ec99a9ad3791daa1bf512e22f46b6f5eb8e1fab5faffdfe3c85"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/Dhanuzh/dcode-ai/releases/download/v1.3.14/dcode-ai-x86_64-unknown-linux-gnu.tar.gz",
+        "archive" : "https://github.com/Dhanuzh/dcode-ai/releases/download/v1.3.16/dcode-ai-x86_64-unknown-linux-gnu.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./dcode-ai",
-        "sha256" : "d8607643b7ab3908ff9f8e69818e771750a941d0ce290a633e930acabd24cabb"
+        "sha256" : "3f022c63974cf1bbee0f9fab8ee7560f3caca105f94b2c6009cc7ad813aee822"
       },
       "windows-x86_64" : {
-        "archive" : "https://github.com/Dhanuzh/dcode-ai/releases/download/v1.3.14/dcode-ai-x86_64-pc-windows-msvc.zip",
+        "archive" : "https://github.com/Dhanuzh/dcode-ai/releases/download/v1.3.16/dcode-ai-x86_64-pc-windows-msvc.zip",
         "args" : [
           "acp"
         ],
         "cmd" : "dcode-ai.exe",
-        "sha256" : "78a6ba8bf55f8df33a3443a7fe7086dc694273a4c905a0ee33883d27695ede06"
+        "sha256" : "9cb187a8c1a2313582f594ebd069d38df099e2ea550f1310c701db3e4bd78496"
       }
     }
   },
@@ -51,6 +51,6 @@
   "license" : "MIT",
   "name" : "dcode-ai",
   "repository" : "https://github.com/Dhanuzh/dcode-ai",
-  "version" : "1.3.14",
+  "version" : "1.3.16",
   "website" : "https://dcodes.site"
 }
