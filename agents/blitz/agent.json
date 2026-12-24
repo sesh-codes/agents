@@ -1,55 +1,55 @@
 {
-  "authors": [
+  "authors" : [
     "Retail Cortex"
   ],
-  "description": "AI coding agent for your workspace with multi-agent workflows, model tiering, and ACP support",
-  "distribution": {
-    "binary": {
-      "darwin-aarch64": {
-        "archive": "https://github.com/retail-cortex/blitz/releases/download/v1.6.3/blitz_1.6.3_darwin_arm64.tar.gz",
-        "args": [
+  "description" : "AI coding agent for your workspace with multi-agent workflows, model tiering, and ACP support",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/retail-cortex/blitz/releases/download/v1.7.0/blitz_1.7.0_darwin_arm64.tar.gz",
+        "args" : [
           "acp"
         ],
-        "cmd": "./blitz_darwin_arm64/blitz",
-        "sha256": "426894272418b4439a13f577f9964d912bd11766b38e76f08926025d82dd4675"
+        "cmd" : "./blitz_darwin_arm64/blitz",
+        "sha256" : "4090e2330b7a7d53565b4b090c7e256316b7b6b62b3a3c6f25920c1730b5c64e"
       },
-      "darwin-x86_64": {
-        "archive": "https://github.com/retail-cortex/blitz/releases/download/v1.6.3/blitz_1.6.3_darwin_amd64.tar.gz",
-        "args": [
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/retail-cortex/blitz/releases/download/v1.7.0/blitz_1.7.0_darwin_amd64.tar.gz",
+        "args" : [
           "acp"
         ],
-        "cmd": "./blitz_darwin_amd64/blitz",
-        "sha256": "3885c6d8ec45161d9af76a44f1ec912c0917ce4dba13b1dcddd48057ec4ae618"
+        "cmd" : "./blitz_darwin_amd64/blitz",
+        "sha256" : "2f18d0e171b6030104c90d0ebb1ef321852febc619590a2ba1e5eb609944b13c"
       },
-      "linux-aarch64": {
-        "archive": "https://github.com/retail-cortex/blitz/releases/download/v1.6.3/blitz_1.6.3_linux_arm64.tar.gz",
-        "args": [
+      "linux-aarch64" : {
+        "archive" : "https://github.com/retail-cortex/blitz/releases/download/v1.7.0/blitz_1.7.0_linux_arm64.tar.gz",
+        "args" : [
           "acp"
         ],
-        "cmd": "./blitz_linux_arm64/blitz",
-        "sha256": "0f1f6989b8a2bba6897212de13c72f527c02efc1847b8b23a599e1ff59d25998"
+        "cmd" : "./blitz_linux_arm64/blitz",
+        "sha256" : "4f5d958a2cac2571744f693095a4be153a92bcc0cdb7352ef87155cbceb47268"
       },
-      "linux-x86_64": {
-        "archive": "https://github.com/retail-cortex/blitz/releases/download/v1.6.3/blitz_1.6.3_linux_amd64.tar.gz",
-        "args": [
+      "linux-x86_64" : {
+        "archive" : "https://github.com/retail-cortex/blitz/releases/download/v1.7.0/blitz_1.7.0_linux_amd64.tar.gz",
+        "args" : [
           "acp"
         ],
-        "cmd": "./blitz_linux_amd64/blitz",
-        "sha256": "d4ad948dc07493861486d6d687b5f324b1699b4a2cffd9cf95cdee390750ef6d"
+        "cmd" : "./blitz_linux_amd64/blitz",
+        "sha256" : "80b11f586efcf18845f38d7d2b02e8f5b13d13080b1fa316a4472d293df0dbb4"
       },
-      "windows-x86_64": {
-        "archive": "https://github.com/retail-cortex/blitz/releases/download/v1.6.3/blitz_1.6.3_windows_amd64.zip",
-        "args": [
+      "windows-x86_64" : {
+        "archive" : "https://github.com/retail-cortex/blitz/releases/download/v1.7.0/blitz_1.7.0_windows_amd64.zip",
+        "args" : [
           "acp"
         ],
-        "cmd": "./blitz_windows_amd64/blitz.exe",
-        "sha256": "54462767cecbbecd20e8c43fde6f25c5660e3d16bb97f575036347aca20cf804"
+        "cmd" : "./blitz_windows_amd64/blitz.exe",
+        "sha256" : "0964ffe24bdb06f07fb0a269d9418dc57287137498efa0174d224a1bd27d835d"
       }
     }
   },
-  "id": "blitz",
-  "license": "Apache-2.0",
-  "name": "Blitz",
-  "repository": "https://github.com/retail-cortex/blitz",
-  "version": "1.6.3"
+  "id" : "blitz",
+  "license" : "Apache-2.0",
+  "name" : "Blitz",
+  "repository" : "https://github.com/retail-cortex/blitz",
+  "version" : "1.7.0"
 }

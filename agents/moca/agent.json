@@ -6,52 +6,52 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/adeotek/moca/releases/download/v0.9.5/moca-v0.9.5-darwin-arm64.tar.gz",
+        "archive" : "https://github.com/adeotek/moca/releases/download/v0.9.6/moca-v0.9.6-darwin-arm64.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./moca",
-        "sha256" : "0948b373b26206db42e64ccf3bf3214b2dcc194590affb1a0200b99cb0606c3f"
+        "sha256" : "2db617195a89094522bbe3750f4d5a3ca3e7f898cd27d79719eac48d7b272d35"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/adeotek/moca/releases/download/v0.9.5/moca-v0.9.5-darwin-amd64.tar.gz",
+        "archive" : "https://github.com/adeotek/moca/releases/download/v0.9.6/moca-v0.9.6-darwin-amd64.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./moca",
-        "sha256" : "006138360d087f9b1dadbc3284ed6e48661a1cb18a2b64cca9817483037d6559"
+        "sha256" : "08b6382b6181f3552167837b233f3f57d2f24068ae47da630cdd6a34f22445c1"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/adeotek/moca/releases/download/v0.9.5/moca-v0.9.5-linux-arm64.tar.gz",
+        "archive" : "https://github.com/adeotek/moca/releases/download/v0.9.6/moca-v0.9.6-linux-arm64.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./moca",
-        "sha256" : "96ff69295adfdfbafd90299bf832804707e232781b59b51410ae8853a8465eec"
+        "sha256" : "619491c3885efa8cd915c6733eb40080d676d98ae8989d75ef42dbc27e71934c"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/adeotek/moca/releases/download/v0.9.5/moca-v0.9.5-linux-amd64.tar.gz",
+        "archive" : "https://github.com/adeotek/moca/releases/download/v0.9.6/moca-v0.9.6-linux-amd64.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./moca",
-        "sha256" : "bb5e4d2ef29935437ce3ca8d1bae788a0609e67889b94c01b0f2a10ef54a5dd1"
+        "sha256" : "116cbcc2124d75e4069e05474a1f5d0b880f2bc4cfbecd3188b5698af530fe18"
       },
       "windows-aarch64" : {
-        "archive" : "https://github.com/adeotek/moca/releases/download/v0.9.5/moca-v0.9.5-windows-arm64.zip",
+        "archive" : "https://github.com/adeotek/moca/releases/download/v0.9.6/moca-v0.9.6-windows-arm64.zip",
         "args" : [
           "acp"
         ],
         "cmd" : "moca.exe",
-        "sha256" : "63093ba5fea71ff31653c058e9628ca1a4368139e5b1573c26ae7289986bc87e"
+        "sha256" : "6101fbf0fd148c38f36313d016eade954785fb71fdf296378e5e50971ed7f2fa"
       },
       "windows-x86_64" : {
-        "archive" : "https://github.com/adeotek/moca/releases/download/v0.9.5/moca-v0.9.5-windows-amd64.zip",
+        "archive" : "https://github.com/adeotek/moca/releases/download/v0.9.6/moca-v0.9.6-windows-amd64.zip",
         "args" : [
           "acp"
         ],
         "cmd" : "moca.exe",
-        "sha256" : "e074ee3ee4fedcf26c711b807db930027f73b66d0785f808a6ecbf24f8cd9727"
+        "sha256" : "7d3e42f3adc10d6e37eb1d0cfb99fdd4dd781853d045005a9fd8a476a68efc25"
       }
     }
   },
@@ -59,6 +59,6 @@
   "license" : "MIT",
   "name" : "Mo Coding Agent",
   "repository" : "https://github.com/adeotek/moca",
-  "version" : "0.9.5",
+  "version" : "0.9.6",
   "website" : "https://github.com/adeotek/moca"
 }
