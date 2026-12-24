@@ -13,6 +13,24 @@ import Testing
     }
     func shape(_ agent: Folder.Agent) -> [String] { Checks.shape(agent, folder: agent.entry.id) }
 
+    @Test func anUpdateLeavesHandWrittenNotesAlone() throws {
+        let root = FileManager.default.temporaryDirectory.appendingPathComponent("agent-list-\(UUID().uuidString)")
+        defer { try? FileManager.default.removeItem(at: root) }
+        let folder = Folder(root: root)
+        try folder.write(agent(community: true))
+        let notes = root.appendingPathComponent("agents/tidy/sesh.json")
+        let byHand = Data("{\n  \"community\": true\n}\n".utf8)
+        try byHand.write(to: notes)
+
+        var updated = try folder.read("tidy")
+        updated.entry.version = "1.1.0"
+        try folder.write(updated)
+        #expect(try folder.read("tidy").entry.version == "1.1.0" && Data(contentsOf: notes) == byHand)
+        updated.notes.program = "tidy"
+        try folder.write(updated)
+        #expect(try folder.read("tidy").notes == updated.notes)
+    }
+
     @Test func namesArePlainAndPinned() throws {
         #expect(Names.npm("@scope/name@1.2.3")?.name == "@scope/name" && Names.npm("cline@3.0.1")?.version == "3.0.1")
         for spec in ["cline", "cline@latest", "cline@^1", "x@npm:y@1.0.0", "x@file:../y", "https://x/y.tgz", "--prefix=/", "@a/../b@1.0.0"] { #expect(Names.npm(spec) == nil, "\(spec)") }

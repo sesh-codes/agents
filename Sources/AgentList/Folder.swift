@@ -26,11 +26,14 @@ public struct Folder: Sendable {
         return Agent(entry: entry, notes: notes ?? Notes(), icon: try? Data(contentsOf: folder.appendingPathComponent("icon.svg")))
     }
 
+    /// Leaves `sesh.json` as it is when it already says the same: people write it by hand, with their
+    /// own spacing, and the publish job refuses an update that touches it.
     public func write(_ agent: Agent) throws {
+        let known = (try? read(agent.entry.id))?.notes
         let folder = agents.appendingPathComponent(agent.entry.id)
         try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
         try Self.json(agent.entry).write(to: folder.appendingPathComponent("agent.json"))
-        try Self.json(agent.notes).write(to: folder.appendingPathComponent("sesh.json"))
+        if agent.notes != known { try Self.json(agent.notes).write(to: folder.appendingPathComponent("sesh.json")) }
         if let icon = agent.icon { try icon.write(to: folder.appendingPathComponent("icon.svg")) }
     }
 
