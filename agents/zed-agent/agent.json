@@ -6,24 +6,24 @@
   "distribution": {
     "binary": {
       "darwin-aarch64": {
-        "archive": "https://github.com/sesh-codes/zed-agent-acp/releases/download/v0.1.1/zed-agent-acp-darwin-aarch64.tar.gz",
+        "archive": "https://github.com/sesh-codes/zed-agent-acp/releases/download/v0.2.0/zed-agent-acp-darwin-aarch64.tar.gz",
         "cmd": "./zed-agent-acp",
-        "sha256": "b448bc6e955df92dd5120f0a9b8ffbda8fd33f51dc48aefc34dab7dfcc1f96b9"
+        "sha256": "8915ce88993835c378f772fd014728a18596cefe3b6c0bfb7138b14a12a8df2c"
       },
       "darwin-x86_64": {
-        "archive": "https://github.com/sesh-codes/zed-agent-acp/releases/download/v0.1.1/zed-agent-acp-darwin-x86_64.tar.gz",
+        "archive": "https://github.com/sesh-codes/zed-agent-acp/releases/download/v0.2.0/zed-agent-acp-darwin-x86_64.tar.gz",
         "cmd": "./zed-agent-acp",
-        "sha256": "f9644642ccf58878661824a65a8db6fca1d316d1986048192c8f9b477df39907"
+        "sha256": "40ca21ef4c48b4a3467e9e31bef36ea5befe2adb35d6c6bf7b701fc79c40d313"
       },
       "linux-aarch64": {
-        "archive": "https://github.com/sesh-codes/zed-agent-acp/releases/download/v0.1.1/zed-agent-acp-linux-aarch64.tar.gz",
+        "archive": "https://github.com/sesh-codes/zed-agent-acp/releases/download/v0.2.0/zed-agent-acp-linux-aarch64.tar.gz",
         "cmd": "./zed-agent-acp",
-        "sha256": "82fe5d0c3333560d24e4c1cdc307f562832748fb942786d49f972d6bec8de5d5"
+        "sha256": "76294f3603c44ffef44714fc9400fc48500f81acfdc04fdf33189fa0fd9ea016"
       },
       "linux-x86_64": {
-        "archive": "https://github.com/sesh-codes/zed-agent-acp/releases/download/v0.1.1/zed-agent-acp-linux-x86_64.tar.gz",
+        "archive": "https://github.com/sesh-codes/zed-agent-acp/releases/download/v0.2.0/zed-agent-acp-linux-x86_64.tar.gz",
         "cmd": "./zed-agent-acp",
-        "sha256": "96ff94ffc486e01f86b188a16991786a735b91f9251a24ef3d17f8a780805fa9"
+        "sha256": "f33253700cb7b40701b9e37382364648d55504b6b64d3494777404f84d232103"
       }
     }
   },
@@ -31,5 +31,5 @@
   "license": "GPL-3.0-or-later",
   "name": "Zed Agent",
   "repository": "https://github.com/sesh-codes/zed-agent-acp",
-  "version": "0.1.1"
+  "version": "0.2.0"
 }
