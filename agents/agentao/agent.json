@@ -8,13 +8,13 @@
       "args" : [
         "--acp"
       ],
-      "package" : "agentao@0.5.28"
+      "package" : "agentao@0.6.0"
     }
   },
   "id" : "agentao",
   "license" : "MIT",
   "name" : "Agentao",
   "repository" : "https://github.com/jin-bo/agentao",
-  "version" : "0.5.28",
+  "version" : "0.6.0",
   "website" : "https://agentao.cn"
 }

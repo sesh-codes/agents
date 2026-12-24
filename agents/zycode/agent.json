@@ -6,29 +6,29 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/zy1233/zycode/releases/download/v1.8.0/zycode-agent-darwin-aarch64-1.8.0.tar.gz",
+        "archive" : "https://github.com/zy1233/zycode/releases/download/v1.9.0/zycode-agent-darwin-aarch64-1.9.0.tar.gz",
         "cmd" : "./zycode-agent",
-        "sha256" : "4dc6506d3c29da72b94c9c163614356b39d88bee5b394122903c78bfe541ae36"
+        "sha256" : "3a744917882eca53a74a5ff869a10cc8c355650b9f5c227a98debcc801d711b5"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/zy1233/zycode/releases/download/v1.8.0/zycode-agent-darwin-x86_64-1.8.0.tar.gz",
+        "archive" : "https://github.com/zy1233/zycode/releases/download/v1.9.0/zycode-agent-darwin-x86_64-1.9.0.tar.gz",
         "cmd" : "./zycode-agent",
-        "sha256" : "94a546a9623d6b129b37cfd3e9a976e7e202856606703e332d4d00900dfbb3ea"
+        "sha256" : "7f314016671aaf3361b19e3f924ea860998d3cdbeb648aba85fadc3ae36cbd91"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/zy1233/zycode/releases/download/v1.8.0/zycode-agent-linux-aarch64-1.8.0.tar.gz",
+        "archive" : "https://github.com/zy1233/zycode/releases/download/v1.9.0/zycode-agent-linux-aarch64-1.9.0.tar.gz",
         "cmd" : "./zycode-agent",
-        "sha256" : "c8cda8cad8c66341c1ba810e69cfc66ed50abb6b19697e41ab31ae5a62f61d9f"
+        "sha256" : "4f8701c950106c91e09929e7e02c089e0772d1649eefef18b98725940462c929"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/zy1233/zycode/releases/download/v1.8.0/zycode-agent-linux-x86_64-1.8.0.tar.gz",
+        "archive" : "https://github.com/zy1233/zycode/releases/download/v1.9.0/zycode-agent-linux-x86_64-1.9.0.tar.gz",
         "cmd" : "./zycode-agent",
-        "sha256" : "6eb6389ce0317824e72417b446f650ca90a1f018cfc656935cea847a2845b576"
+        "sha256" : "baeec6312c1b1e101df6309d7a3b0bd3657639528a9f33aa412cbcddf02e9626"
       },
       "windows-x86_64" : {
-        "archive" : "https://github.com/zy1233/zycode/releases/download/v1.8.0/zycode-agent-windows-x86_64-1.8.0.zip",
+        "archive" : "https://github.com/zy1233/zycode/releases/download/v1.9.0/zycode-agent-windows-x86_64-1.9.0.zip",
         "cmd" : "./zycode-agent.exe",
-        "sha256" : "d5d61306329818cd0823bd4640af80193cd75bbbc567f37b0c2e2fa1950f0244"
+        "sha256" : "360e19afa422033a6f7d4bb9990fae69f4ef233f5a77abc0f26933cc91ce564b"
       }
     }
   },
@@ -36,6 +36,6 @@
   "license" : "MIT",
   "name" : "zycode",
   "repository" : "https://github.com/zy1233/zycode",
-  "version" : "1.8.0",
+  "version" : "1.9.0",
   "website" : "https://zycode.dev"
 }

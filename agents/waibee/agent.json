@@ -6,52 +6,52 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/waibee-main/waibee-code/releases/download/v0.6.0/waibee-0.6.0-aarch64-apple-darwin.tar.gz",
+        "archive" : "https://github.com/waibee-main/waibee-code/releases/download/v0.7.0/waibee-0.7.0-aarch64-apple-darwin.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./waibee",
-        "sha256" : "ed769d9733292bde2f211756d4a1c46ee332b8264a5cef28dce2b58bf296d7d2"
+        "sha256" : "2f4f6664c3f5b383cf5e121b489ecadb800a8b85094d0b6e8be6cdb15d1cff6c"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/waibee-main/waibee-code/releases/download/v0.6.0/waibee-0.6.0-x86_64-apple-darwin.tar.gz",
+        "archive" : "https://github.com/waibee-main/waibee-code/releases/download/v0.7.0/waibee-0.7.0-x86_64-apple-darwin.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./waibee",
-        "sha256" : "146d3a0da984b4e8dd755452a46ad158b7bb966ef1814ea25ac6bc98ca255419"
+        "sha256" : "09ba818a2552eb642f016035531827beb410c51b3ccc2002bec505860d1f45b5"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/waibee-main/waibee-code/releases/download/v0.6.0/waibee-0.6.0-aarch64-unknown-linux-gnu.tar.gz",
+        "archive" : "https://github.com/waibee-main/waibee-code/releases/download/v0.7.0/waibee-0.7.0-aarch64-unknown-linux-gnu.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./waibee",
-        "sha256" : "e5f35e50faaafa276770c6deb78a9db15b1b6fb5e07b1e2b229d3f78afcc7500"
+        "sha256" : "92c6edd2d017cbbfe1853d54c6ef1ed5f6d6875f055452cd19509f18536602de"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/waibee-main/waibee-code/releases/download/v0.6.0/waibee-0.6.0-x86_64-unknown-linux-gnu.tar.gz",
+        "archive" : "https://github.com/waibee-main/waibee-code/releases/download/v0.7.0/waibee-0.7.0-x86_64-unknown-linux-gnu.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./waibee",
-        "sha256" : "eccfe0ba92bf79e73b2b2164c788f9c5e421dd17d8577d602098f74fa38b491a"
+        "sha256" : "c3a0deb3a1c2647dda93261af629678bfb1f0f75eb05c7f3c688c35687467199"
       },
       "windows-aarch64" : {
-        "archive" : "https://github.com/waibee-main/waibee-code/releases/download/v0.6.0/waibee-0.6.0-aarch64-pc-windows-msvc.zip",
+        "archive" : "https://github.com/waibee-main/waibee-code/releases/download/v0.7.0/waibee-0.7.0-aarch64-pc-windows-msvc.zip",
         "args" : [
           "acp"
         ],
         "cmd" : "./waibee.exe",
-        "sha256" : "5441dd9cb5d352a736db400972a2cb3ea24e3247a1f8ce121ee75ac90b6e9631"
+        "sha256" : "d5ce7771cb8383e2b05b0633e913145a2eedbe37b98d0536c36f67bc7e5be8c4"
       },
       "windows-x86_64" : {
-        "archive" : "https://github.com/waibee-main/waibee-code/releases/download/v0.6.0/waibee-0.6.0-x86_64-pc-windows-msvc.zip",
+        "archive" : "https://github.com/waibee-main/waibee-code/releases/download/v0.7.0/waibee-0.7.0-x86_64-pc-windows-msvc.zip",
         "args" : [
           "acp"
         ],
         "cmd" : "./waibee.exe",
-        "sha256" : "43897992a800351c7a3314828c9531734315f29228f41c661416da738054a478"
+        "sha256" : "6b96d05e1d8383a915674332bf2d48d8c1d8a11197910159de08e5bb1cc53c01"
       }
     }
   },
@@ -59,6 +59,6 @@
   "license" : "proprietary",
   "name" : "Waibee Code",
   "repository" : "https://github.com/waibee-main/waibee-code",
-  "version" : "0.6.0",
+  "version" : "0.7.0",
   "website" : "https://github.com/waibee-main/waibee-code"
 }

@@ -6,36 +6,36 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/ailucius/praex-cli/releases/download/v0.1.109/praex-darwin-arm64.tar.gz",
+        "archive" : "https://github.com/ailucius/praex-cli/releases/download/v0.1.111/praex-darwin-arm64.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./praex",
-        "sha256" : "9fca6cf265c37a6fd767682e8f841de1bfb74a03c0aa192f4d9aa91ea24833c5"
+        "sha256" : "e7a4cfb16c6bc7743f5f7a4b81a6e3340de45c094612f5c1b070b54bff453484"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/ailucius/praex-cli/releases/download/v0.1.109/praex-darwin-x64.tar.gz",
+        "archive" : "https://github.com/ailucius/praex-cli/releases/download/v0.1.111/praex-darwin-x64.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./praex",
-        "sha256" : "71158222d8ccc3c326c0468f9f1d91f7ef4034cb48c0d6e5b9fe4bee7312b992"
+        "sha256" : "8c9f32f5730d78654aa405bfa5d6a217003adc466349db1f1fd62d0ac5856903"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/ailucius/praex-cli/releases/download/v0.1.109/praex-linux-x64.tar.gz",
+        "archive" : "https://github.com/ailucius/praex-cli/releases/download/v0.1.111/praex-linux-x64.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./praex",
-        "sha256" : "dec157cd0be117d63f9fa2e4692913b056e5de3229d9d7f1ac97c8284f76ad20"
+        "sha256" : "aebaddfa14c91a9d6d93116baa9e585dcc452a7572cb9d277b9b9b1389b578bd"
       },
       "windows-x86_64" : {
-        "archive" : "https://github.com/ailucius/praex-cli/releases/download/v0.1.109/praex-windows-x64.zip",
+        "archive" : "https://github.com/ailucius/praex-cli/releases/download/v0.1.111/praex-windows-x64.zip",
         "args" : [
           "acp"
         ],
         "cmd" : "./praex.exe",
-        "sha256" : "02c7c6490d8f760ad54b9624780e5af631a8c519c7c6b1af01dd325cc2a352f0"
+        "sha256" : "fbc85284b6859f901567cb5369b7ef87010130e4a0cd4c21428dabbc1214c561"
       }
     }
   },
@@ -43,6 +43,6 @@
   "license" : "MIT",
   "name" : "Praex",
   "repository" : "https://github.com/ailucius/praex-cli",
-  "version" : "0.1.109",
+  "version" : "0.1.111",
   "website" : "https://praex.ai"
 }
