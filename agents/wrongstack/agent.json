@@ -6,52 +6,52 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/WrongStack/WrongStack/releases/download/v1.8.21/wstack-darwin-arm64",
+        "archive" : "https://github.com/WrongStack/WrongStack/releases/download/v1.8.22/wstack-darwin-arm64",
         "args" : [
           "acp"
         ],
         "cmd" : "./wstack-darwin-arm64",
-        "sha256" : "41e5f9fd28b9dae1813d1e34390b3dbb5b78ad20101d9397deed8d08a24a7f8b"
+        "sha256" : "fce4852f99046658b3aa87e40295a5fdcacf4df3591c39c8429a8a003fef2076"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/WrongStack/WrongStack/releases/download/v1.8.21/wstack-darwin-x64",
+        "archive" : "https://github.com/WrongStack/WrongStack/releases/download/v1.8.22/wstack-darwin-x64",
         "args" : [
           "acp"
         ],
         "cmd" : "./wstack-darwin-x64",
-        "sha256" : "55a4080e031686b27047d958275e4706691f0ef16b47bc0e5c54f54eca05858a"
+        "sha256" : "853c38ae99056f612fc597617fbbb5ebba9aea5b58fc516648d16b51f8051e2c"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/WrongStack/WrongStack/releases/download/v1.8.21/wstack-linux-arm64",
+        "archive" : "https://github.com/WrongStack/WrongStack/releases/download/v1.8.22/wstack-linux-arm64",
         "args" : [
           "acp"
         ],
         "cmd" : "./wstack-linux-arm64",
-        "sha256" : "e3cb076152372c9402e7793560d0671f90025dbd3a3e41a7a9b9dc538756f0fe"
+        "sha256" : "7e236e9d1233abfd40cfbf88e68098f2e8fdd40d4f94719e82c8433ee14bc3b7"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/WrongStack/WrongStack/releases/download/v1.8.21/wstack-linux-x64",
+        "archive" : "https://github.com/WrongStack/WrongStack/releases/download/v1.8.22/wstack-linux-x64",
         "args" : [
           "acp"
         ],
         "cmd" : "./wstack-linux-x64",
-        "sha256" : "31b53f196243a3a7bb0114c957754a18f3c8b7eeefb3c129f62b3c42ec829776"
+        "sha256" : "6d36200d1ba2c0bde1cb2a13295c30dc1ea1ed662ecc3f1db03a8bd7aa0f3a30"
       },
       "windows-aarch64" : {
-        "archive" : "https://github.com/WrongStack/WrongStack/releases/download/v1.8.21/wstack-windows-arm64.exe",
+        "archive" : "https://github.com/WrongStack/WrongStack/releases/download/v1.8.22/wstack-windows-arm64.exe",
         "args" : [
           "acp"
         ],
         "cmd" : "./wstack-windows-arm64.exe",
-        "sha256" : "e827633f7b4e81a2efaf71c1394c0c6b998551090dae5ad4fa1ab76e9dc2ce4d"
+        "sha256" : "e1a5eab2235ef4eebc86ab085e3c68f4bf09a0e487b93ab6f218dfe0371b31af"
       },
       "windows-x86_64" : {
-        "archive" : "https://github.com/WrongStack/WrongStack/releases/download/v1.8.21/wstack-windows-x64.exe",
+        "archive" : "https://github.com/WrongStack/WrongStack/releases/download/v1.8.22/wstack-windows-x64.exe",
         "args" : [
           "acp"
         ],
         "cmd" : "./wstack-windows-x64.exe",
-        "sha256" : "395680b5d3e146bf2da9c7f3ca353723d7ee3e9fbc1d22b04d5e09e27e27cf4e"
+        "sha256" : "e4e5d698129b6bacc2908679f6da0ab2db1f1c75dc3f139959eba0b953e896b3"
       }
     }
   },
@@ -59,6 +59,6 @@
   "license" : "MIT",
   "name" : "WrongStack",
   "repository" : "https://github.com/WrongStack/WrongStack",
-  "version" : "1.8.21",
+  "version" : "1.8.22",
   "website" : "https://wrongstack.com"
 }

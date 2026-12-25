@@ -6,44 +6,44 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/longbridge/longbridge-terminal/releases/download/v0.35.0/longbridge-terminal-darwin-arm64.tar.gz",
+        "archive" : "https://github.com/longbridge/longbridge-terminal/releases/download/v0.35.1/longbridge-terminal-darwin-arm64.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./longbridge",
-        "sha256" : "660732d5241a1d9df398be2c4f12e49745bb80c97e418543f201e6c4a46d975e"
+        "sha256" : "617abc2d05e618691631a631c2049eb4c354209abc22daa68d57cee770ba1c60"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/longbridge/longbridge-terminal/releases/download/v0.35.0/longbridge-terminal-darwin-amd64.tar.gz",
+        "archive" : "https://github.com/longbridge/longbridge-terminal/releases/download/v0.35.1/longbridge-terminal-darwin-amd64.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./longbridge",
-        "sha256" : "aa225433716d08935160d333090c729227b4abe562426cbe458aa498dd6522bd"
+        "sha256" : "7dbe2360129a7791db9cc8e4f7ccff7c1b1c6e2bf108e011d275133b532ceea0"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/longbridge/longbridge-terminal/releases/download/v0.35.0/longbridge-terminal-linux-arm64.tar.gz",
+        "archive" : "https://github.com/longbridge/longbridge-terminal/releases/download/v0.35.1/longbridge-terminal-linux-arm64.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./longbridge",
-        "sha256" : "508f92b8c73766b30838b8043df363c8ab3a93b57b3e306397da76a71dda29ac"
+        "sha256" : "b411f871f26926901c257dc3f1069d8e8cbc45285c65e7608c9aed0f2fdf0174"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/longbridge/longbridge-terminal/releases/download/v0.35.0/longbridge-terminal-linux-amd64.tar.gz",
+        "archive" : "https://github.com/longbridge/longbridge-terminal/releases/download/v0.35.1/longbridge-terminal-linux-amd64.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./longbridge",
-        "sha256" : "ca84cf18edb527312c2086e5ebabd5643490185fe79c26c9f46b4ecebdaa329c"
+        "sha256" : "d02e599a91069a4917decb45a0ff054a4f9757f7800043ec3e5d51f8a609a6a9"
       },
       "windows-x86_64" : {
-        "archive" : "https://github.com/longbridge/longbridge-terminal/releases/download/v0.35.0/longbridge-terminal-windows-amd64.zip",
+        "archive" : "https://github.com/longbridge/longbridge-terminal/releases/download/v0.35.1/longbridge-terminal-windows-amd64.zip",
         "args" : [
           "acp"
         ],
         "cmd" : "longbridge.exe",
-        "sha256" : "287e141979053bf2834f465d4704a917eeb79c226f5c551620105a41c16dd762"
+        "sha256" : "e55037dafb3f52d08b55faa5f3cabd4d12e0fbbaa500fc5b66107625d8deabb5"
       }
     }
   },
@@ -51,6 +51,6 @@
   "license" : "Apache-2.0",
   "name" : "Longbridge AI",
   "repository" : "https://github.com/longbridge/longbridge-terminal",
-  "version" : "0.35.0",
+  "version" : "0.35.1",
   "website" : "https://longbridge.com/ai"
 }

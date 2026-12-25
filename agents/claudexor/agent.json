@@ -9,13 +9,13 @@
         "acp",
         "serve"
       ],
-      "package" : "claudexor@6.8.0"
+      "package" : "claudexor@6.9.0"
     }
   },
   "id" : "claudexor",
   "license" : "MIT",
   "name" : "Claudexor",
   "repository" : "https://github.com/razzant/claudexor",
-  "version" : "6.8.0",
+  "version" : "6.9.0",
   "website" : "https://claudexor.ai/"
 }
