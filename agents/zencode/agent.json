@@ -6,12 +6,12 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/gerardogrisolini/ZenCODE/releases/download/v11.0.0/zen-11.0.0-macos-arm64.tar.gz",
+        "archive" : "https://github.com/gerardogrisolini/ZenCODE/releases/download/v11.1.0/zen-11.1.0-macos-arm64.tar.gz",
         "args" : [
           "--acp"
         ],
         "cmd" : "./zen",
-        "sha256" : "7d949e4687447d76d066fe58eabfb5b4718dd3ab45772f880235a10677c6ff51"
+        "sha256" : "45ddfc051c22a601d559b4f7739baf3042b2edec1f10f28f87ff415629553e06"
       }
     }
   },
@@ -19,6 +19,6 @@
   "license" : "MIT",
   "name" : "ZenCODE",
   "repository" : "https://github.com/gerardogrisolini/ZenCODE",
-  "version" : "11.0.0",
+  "version" : "11.1.0",
   "website" : "https://github.com/gerardogrisolini/ZenCODE/blob/main/Docs/why-zen.md"
 }

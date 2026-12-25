@@ -8,13 +8,13 @@
       "args" : [
         "acp"
       ],
-      "package" : "command-code@1.100.1"
+      "package" : "command-code@1.100.2"
     }
   },
   "id" : "command-code",
   "license" : "proprietary",
   "name" : "Command Code",
   "repository" : "https://github.com/CommandCodeAI/command-code",
-  "version" : "1.100.1",
+  "version" : "1.100.2",
   "website" : "https://commandcode.ai/docs/acp"
 }
