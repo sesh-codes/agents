@@ -6,36 +6,36 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/localixai/localix-cli/releases/download/v0.13.0/localix-cli-aarch64-apple-darwin.tar.gz",
+        "archive" : "https://github.com/localixai/localix-cli/releases/download/v0.14.1/localix-cli-aarch64-apple-darwin.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./llx",
-        "sha256" : "46eb9cf878d16eb92e206bc41801e5d166c8dc08f4b36e52bc77fa4d8950466e"
+        "sha256" : "69fbf629f61b4d61dee2131d366dc76bfe6fb67eaa4576a1ddf428bd43a65e4c"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/localixai/localix-cli/releases/download/v0.13.0/localix-cli-x86_64-apple-darwin.tar.gz",
+        "archive" : "https://github.com/localixai/localix-cli/releases/download/v0.14.1/localix-cli-x86_64-apple-darwin.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./llx",
-        "sha256" : "1a18cb37a82dac902d9b9617adfeeedc3c5a9160679abb8be4a27bdf22ba435b"
+        "sha256" : "99185d294777c385a0317fdd8e890256cc8380320847c42274de21143b52f218"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/localixai/localix-cli/releases/download/v0.13.0/localix-cli-aarch64-unknown-linux-gnu.tar.gz",
+        "archive" : "https://github.com/localixai/localix-cli/releases/download/v0.14.1/localix-cli-aarch64-unknown-linux-gnu.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./llx",
-        "sha256" : "c42a0d39c61d06e8ffda09abeaa86675eac4eb73e9249f825fb8834785c75593"
+        "sha256" : "79298b744f7245a1b819419384e24a25f4217d818ac76074f7b0f86204718e09"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/localixai/localix-cli/releases/download/v0.13.0/localix-cli-x86_64-unknown-linux-gnu.tar.gz",
+        "archive" : "https://github.com/localixai/localix-cli/releases/download/v0.14.1/localix-cli-x86_64-unknown-linux-gnu.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./llx",
-        "sha256" : "2d730eb175819fc8577bdeea1bca13f5e92323c93c3d0afbe66b87dc698af9b9"
+        "sha256" : "786aaacffb0b1b53b6275b3a6b6ad5a3c40cceec6e8ee533cb1a0f676bc2164a"
       }
     }
   },
@@ -43,6 +43,6 @@
   "license" : "MIT",
   "name" : "Localix CLI",
   "repository" : "https://github.com/localixai/localix-cli",
-  "version" : "0.13.0",
+  "version" : "0.14.1",
   "website" : "https://localix.ai/cli/"
 }

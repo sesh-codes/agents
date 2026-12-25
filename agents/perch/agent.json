@@ -8,13 +8,13 @@
       "args" : [
         "acp"
       ],
-      "package" : "perchai-cli@2.4.153"
+      "package" : "perchai-cli@2.4.154"
     }
   },
   "id" : "perch",
   "license" : "proprietary",
   "name" : "Perch Terminal",
   "repository" : "https://github.com/Perch-Terminal-AI/perch-terminal",
-  "version" : "2.4.153",
+  "version" : "2.4.154",
   "website" : "https://perchai.app/cli"
 }

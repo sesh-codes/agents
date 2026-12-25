@@ -6,34 +6,34 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/speakeasy-api/kit/releases/download/v0.3.10/kit-v0.3.10-aarch64-apple-darwin.tar.gz",
+        "archive" : "https://github.com/speakeasy-api/kit/releases/download/v0.4.0/kit-v0.4.0-aarch64-apple-darwin.tar.gz",
         "args" : [
           "acp",
           "--credential-store",
           "keychain"
         ],
         "cmd" : "./kit",
-        "sha256" : "3035f4eb78ac3431389dcd2e5897d8298ab6bf6b30f788f6e6f2b05290d99939"
+        "sha256" : "f8b82ed8d2861093e80abb4c16b38809cf5a0f660064e8827c8f5c8f6491b261"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/speakeasy-api/kit/releases/download/v0.3.10/kit-v0.3.10-aarch64-unknown-linux-gnu.tar.gz",
+        "archive" : "https://github.com/speakeasy-api/kit/releases/download/v0.4.0/kit-v0.4.0-aarch64-unknown-linux-gnu.tar.gz",
         "args" : [
           "acp",
           "--credential-store",
           "keychain"
         ],
         "cmd" : "./kit",
-        "sha256" : "c1ea4c31c8dae3f992fb4b4b526e822ffb245c4d74549200efcab7599bd1a6ac"
+        "sha256" : "2a0ffe4be88493775e336d6c58963e603c0d90e829e31948dfb583d0a6baee0d"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/speakeasy-api/kit/releases/download/v0.3.10/kit-v0.3.10-x86_64-unknown-linux-gnu.tar.gz",
+        "archive" : "https://github.com/speakeasy-api/kit/releases/download/v0.4.0/kit-v0.4.0-x86_64-unknown-linux-gnu.tar.gz",
         "args" : [
           "acp",
           "--credential-store",
           "keychain"
         ],
         "cmd" : "./kit",
-        "sha256" : "298239bd4f0cf663472fbf5e58f20d7d13aa2690150a9d356c299cb41bdf2a5c"
+        "sha256" : "eab5d462a0318115b05836baa2f349e8451e85daf32161e941d0f3a7ebafcd46"
       }
     }
   },
@@ -41,6 +41,6 @@
   "license" : "MIT",
   "name" : "Kit",
   "repository" : "https://github.com/speakeasy-api/kit",
-  "version" : "0.3.10",
+  "version" : "0.4.0",
   "website" : "https://kitagent.dev"
 }

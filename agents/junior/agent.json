@@ -5,13 +5,13 @@
       "args" : [
         "acp"
       ],
-      "package" : "@sentry/junior@0.362.0"
+      "package" : "@sentry/junior@0.363.0"
     }
   },
   "id" : "junior",
   "license" : "Apache-2.0",
   "name" : "Junior",
   "repository" : "https://github.com/getsentry/junior",
-  "version" : "0.362.0",
+  "version" : "0.363.0",
   "website" : "https://junior.sentry.dev/reference/config-and-env/#remote-acp"
 }
