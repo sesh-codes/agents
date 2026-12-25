@@ -1,0 +1,16 @@
+{
+  "authors" : [
+    "Yaz Caleb"
+  ],
+  "description" : "Community ACP adapter for Capy coding agents, not affiliated with Capy",
+  "distribution" : {
+    "npx" : {
+      "package" : "capy-acp@0.3.1"
+    }
+  },
+  "id" : "capy-acp",
+  "license" : "MIT",
+  "name" : "Capy ACP",
+  "repository" : "https://github.com/yazcaleb/capy-acp",
+  "version" : "0.3.1"
+}

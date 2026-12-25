@@ -1,0 +1,56 @@
+{
+  "authors" : [
+    "Emmanuek5"
+  ],
+  "description" : "Coding agent for your own AI gateway (e.g. CLIProxyAPI): any model it serves, subagents, memory, skills, MCP and a safety guard",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/Emmanuek5/opengate/releases/download/v0.4.2/opengate-darwin-arm64",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./opengate-darwin-arm64",
+        "sha256" : "64d0809c53d9ff38566d721dec405a45c6cd64fed2c17077e7a3fdfad04900af"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/Emmanuek5/opengate/releases/download/v0.4.2/opengate-darwin-x64",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./opengate-darwin-x64",
+        "sha256" : "5172c98fa08c574d6e7783914af89c6544a0e9cde38915307f2b00a1b2058e0c"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/Emmanuek5/opengate/releases/download/v0.4.2/opengate-linux-arm64",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./opengate-linux-arm64",
+        "sha256" : "e0708567c56118cf0e94a4a8fcbb2a09ac14fad2a2fc3bc660014e18d5616547"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/Emmanuek5/opengate/releases/download/v0.4.2/opengate-linux-x64",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./opengate-linux-x64",
+        "sha256" : "d7f51a40daa2fe6294c7750c92ce4ac4fba561fb34e041aa20630c340453e38a"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/Emmanuek5/opengate/releases/download/v0.4.2/opengate-windows-x64.exe",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "opengate-windows-x64.exe",
+        "sha256" : "a92ade95662bb9c33d5409b3317950f2eb9339047fb610b2f95887829f2a6c5f"
+      }
+    }
+  },
+  "id" : "opengate",
+  "license" : "MIT",
+  "name" : "OpenGate",
+  "repository" : "https://github.com/Emmanuek5/opengate",
+  "version" : "0.4.2",
+  "website" : "https://github.com/Emmanuek5/opengate#readme"
+}

@@ -1,0 +1,48 @@
+{
+  "authors" : [
+    "Sanjeev Gulati"
+  ],
+  "description" : "Skill-first Rust coding agent: injects only the context your task needs, AST code index, any provider (Claude, OpenAI, Gemini, local models).",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/zap-coding-agent/zap-coding-agent/releases/download/v0.16.4/zap-macos-arm64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./zap",
+        "sha256" : "93013a4dde7474bc5101ed6a17c69a91538cc5fe843c64f6da844c8b53400c98"
+      },
+      "darwin-x86_64" : {
+        "archive" : "https://github.com/zap-coding-agent/zap-coding-agent/releases/download/v0.16.4/zap-macos-x86_64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./zap",
+        "sha256" : "09f0c23dd56947b14f86cbb40f7e9818bfb1d46d7cc307667586228168a0ade8"
+      },
+      "linux-aarch64" : {
+        "archive" : "https://github.com/zap-coding-agent/zap-coding-agent/releases/download/v0.16.4/zap-linux-arm64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./zap",
+        "sha256" : "444db3f6722b6242d7cea2f63eeb7425fe875753159368ffb7f5e79cd712aaf4"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/zap-coding-agent/zap-coding-agent/releases/download/v0.16.4/zap-linux-x86_64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./zap",
+        "sha256" : "e0c9c3a5d52c430eb8b612605957c2e025c756e8718d2981f97828a5c697289b"
+      }
+    }
+  },
+  "id" : "zap",
+  "license" : "MIT",
+  "name" : "Zap",
+  "repository" : "https://github.com/zap-coding-agent/zap-coding-agent",
+  "version" : "0.16.4",
+  "website" : "https://zap.justpush.cloud"
+}
