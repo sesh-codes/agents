@@ -3,20 +3,20 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/areal-project/AReaL-Harness/releases/download/v0.1.33/areal-harness-v0.1.33-aarch64-apple-darwin.tar.gz",
+        "archive" : "https://github.com/areal-project/AReaL-Harness/releases/download/v0.1.34/areal-harness-v0.1.34-aarch64-apple-darwin.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./areal/bin/areal",
-        "sha256" : "841b79f807fe0214dda6f53fac83e0be840507fdd44ff25306f01bc97537a0a2"
+        "sha256" : "11ec2aeddbc86d5aeff095d3762639dce55430e73a80ecc41927d659486fba3a"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/areal-project/AReaL-Harness/releases/download/v0.1.33/areal-harness-v0.1.33-x86_64-unknown-linux-gnu.tar.gz",
+        "archive" : "https://github.com/areal-project/AReaL-Harness/releases/download/v0.1.34/areal-harness-v0.1.34-x86_64-unknown-linux-gnu.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./areal/bin/areal",
-        "sha256" : "7c6621ac286bc83f73fca2b21f218a3889493293758920c7c4c207d967eb6788"
+        "sha256" : "8ef18a547e434eb6801968ffe7cbc0334b439903f0c52ff48db1f6b8d1096e27"
       }
     }
   },
@@ -24,6 +24,6 @@
   "license" : "Apache-2.0",
   "name" : "AReaL Harness",
   "repository" : "https://github.com/areal-project/AReaL-Harness",
-  "version" : "0.1.33",
+  "version" : "0.1.34",
   "website" : "https://github.com/areal-project/AReaL-Harness/blob/main/docs/guides/clients.en.md"
 }
