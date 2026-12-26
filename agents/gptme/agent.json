@@ -5,13 +5,13 @@
   "description" : "Powerful AI agent for coding and general tasks. Terminal-first with shell, code execution, file editing, web browsing, vision, and computer use.",
   "distribution" : {
     "uvx" : {
-      "package" : "gptme-acp==0.39.0"
+      "package" : "gptme-acp==0.40.0"
     }
   },
   "id" : "gptme",
   "license" : "MIT",
   "name" : "gptme",
   "repository" : "https://github.com/gptme/gptme",
-  "version" : "0.39.0",
+  "version" : "0.40.0",
   "website" : "https://gptme.org"
 }
