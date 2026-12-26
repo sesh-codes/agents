@@ -3,40 +3,40 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/sprout-foundry/sprout/releases/download/v0.52.0/sprout-darwin-arm64.tar.gz",
+        "archive" : "https://github.com/sprout-foundry/sprout/releases/download/v0.52.1/sprout-darwin-arm64.tar.gz",
         "args" : [
           "agent",
           "--acp"
         ],
         "cmd" : "./sprout-darwin-arm64",
-        "sha256" : "0854bef15bdfd73f94a18f0f46663370f37166a0131e38aadc83f84e7e815bf3"
+        "sha256" : "497512223d934e95f6e25a88319aa5179c66632a5148cdb6ed0b76190a32a1f9"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/sprout-foundry/sprout/releases/download/v0.52.0/sprout-darwin-amd64.tar.gz",
+        "archive" : "https://github.com/sprout-foundry/sprout/releases/download/v0.52.1/sprout-darwin-amd64.tar.gz",
         "args" : [
           "agent",
           "--acp"
         ],
         "cmd" : "./sprout-darwin-amd64",
-        "sha256" : "0cefadaba815065fee51486923c1b012b9ed1a92899c384c99517831fedb4af5"
+        "sha256" : "d57458dfe79e9e312d5e0760d51f683837027d81abf3a526d92cdd538f245e42"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/sprout-foundry/sprout/releases/download/v0.52.0/sprout-linux-arm64.tar.gz",
+        "archive" : "https://github.com/sprout-foundry/sprout/releases/download/v0.52.1/sprout-linux-arm64.tar.gz",
         "args" : [
           "agent",
           "--acp"
         ],
         "cmd" : "./sprout-linux-arm64",
-        "sha256" : "1e4c764a89fbcbaffe596241a327f986f95489f152decedb0304502a22da9f22"
+        "sha256" : "250d8f4b2ae8a53f034356cc3c4d06d85b818f1ec10bf3ca37bfe0b31b399638"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/sprout-foundry/sprout/releases/download/v0.52.0/sprout-linux-amd64.tar.gz",
+        "archive" : "https://github.com/sprout-foundry/sprout/releases/download/v0.52.1/sprout-linux-amd64.tar.gz",
         "args" : [
           "agent",
           "--acp"
         ],
         "cmd" : "./sprout-linux-amd64",
-        "sha256" : "a483958eef1307eb274d699513a64006a35b5e0e14c28ea49c83e52e9768fc43"
+        "sha256" : "7add84afc59436a562a3992ca8dbeadabd07b84866452cf04b7c01cc74d32397"
       }
     }
   },
@@ -44,5 +44,5 @@
   "license" : "Apache-2.0",
   "name" : "Sprout",
   "repository" : "https://github.com/sprout-foundry/sprout",
-  "version" : "0.52.0"
+  "version" : "0.52.1"
 }
