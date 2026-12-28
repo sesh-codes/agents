@@ -6,44 +6,44 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/elixpo/crumb.elixpo/releases/download/v2.5.0/crumb-macos-aarch64.tar.gz",
+        "archive" : "https://github.com/elixpo/crumb.elixpo/releases/download/v2.6.0/crumb-macos-aarch64.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./crumb",
-        "sha256" : "43f1f68a67e2e3a0483cfe687e2a57f386105670dcd9906ca524ac2e324ccc2a"
+        "sha256" : "2cab649c1b1f908cb615cfc299ee06e57a3064d880507603cd797eae9b8eac66"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/elixpo/crumb.elixpo/releases/download/v2.5.0/crumb-macos-x86_64.tar.gz",
+        "archive" : "https://github.com/elixpo/crumb.elixpo/releases/download/v2.6.0/crumb-macos-x86_64.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./crumb",
-        "sha256" : "d452e7c319e50f0beba300a1745a68e411ec9da45fe3d8070f92a815bb90a8df"
+        "sha256" : "9b3f4a2d1090f9c90fe06216852bcb01e1928a8f3e46b64c6dfedf049c61076f"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/elixpo/crumb.elixpo/releases/download/v2.5.0/crumb-linux-aarch64.tar.gz",
+        "archive" : "https://github.com/elixpo/crumb.elixpo/releases/download/v2.6.0/crumb-linux-aarch64.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./crumb",
-        "sha256" : "fc6c4f722bc115d023c563dcf4f3a751b9fbb849230d34804757a5de4b71dfd5"
+        "sha256" : "7932cfda3afbbde730ea27d3d8b21a3357fc9274d67bd63c3b4ffec957549696"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/elixpo/crumb.elixpo/releases/download/v2.5.0/crumb-linux-x86_64.tar.gz",
+        "archive" : "https://github.com/elixpo/crumb.elixpo/releases/download/v2.6.0/crumb-linux-x86_64.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./crumb",
-        "sha256" : "4af529d191540eeb8b3853b655594dcb2ac00cb969bc978399c8fe1851987165"
+        "sha256" : "377273658a405ded4d195ba21d137f293432713171b2e336f6bb5107ee58c8d2"
       },
       "windows-x86_64" : {
-        "archive" : "https://github.com/elixpo/crumb.elixpo/releases/download/v2.5.0/crumb-windows-x86_64.zip",
+        "archive" : "https://github.com/elixpo/crumb.elixpo/releases/download/v2.6.0/crumb-windows-x86_64.zip",
         "args" : [
           "acp"
         ],
         "cmd" : "crumb.exe",
-        "sha256" : "4f0166f563006e621f41fd3d5a93bcb58ba4dc0f0fe621ed89c0db55df22ef44"
+        "sha256" : "2164aee802a3a392f4e394f15e29b18b818b909c825f6b2887f321f933f15e43"
       }
     }
   },
@@ -51,6 +51,6 @@
   "license" : "MIT",
   "name" : "Crumb",
   "repository" : "https://github.com/elixpo/crumb.elixpo",
-  "version" : "2.5.0",
+  "version" : "2.6.0",
   "website" : "https://crumb.elixpo.com"
 }

@@ -8,13 +8,13 @@
       "args" : [
         "acp"
       ],
-      "package" : "@orion-agents/orion-code@0.5.8"
+      "package" : "@orion-agents/orion-code@0.5.9"
     }
   },
   "id" : "orion-code",
   "license" : "MIT",
   "name" : "Orion Code",
   "repository" : "https://github.com/orion-agents/orion-code",
-  "version" : "0.5.8",
+  "version" : "0.5.9",
   "website" : "https://orioncode.cn/"
 }

@@ -6,36 +6,36 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/igness-ai/blaze-cli/releases/download/v0.20.0/blaze-v0.20.0-aarch64-apple-darwin.tar.gz",
+        "archive" : "https://github.com/igness-ai/blaze-cli/releases/download/v0.21.0/blaze-v0.21.0-aarch64-apple-darwin.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./blaze",
-        "sha256" : "35d5a8b716280f3401eae3516ea5c3bbea26127e9da7b2deaa4d094ddcd6e471"
+        "sha256" : "169180949554430c38e8dfcb9aafeda2b5823bf5f611c8380787b188d8ed08dc"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/igness-ai/blaze-cli/releases/download/v0.20.0/blaze-v0.20.0-x86_64-apple-darwin.tar.gz",
+        "archive" : "https://github.com/igness-ai/blaze-cli/releases/download/v0.21.0/blaze-v0.21.0-x86_64-apple-darwin.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./blaze",
-        "sha256" : "175e0f0474ecce43698ce69c1e7417247e54888d9cefa76d60d8bbb2bbeb3041"
+        "sha256" : "0023308bebc1107d80804de4cf8935a71e58265a298097a6f2d69ff6a94aec47"
       },
       "windows-aarch64" : {
-        "archive" : "https://github.com/igness-ai/blaze-cli/releases/download/v0.20.0/blaze-v0.20.0-aarch64-pc-windows-msvc.zip",
+        "archive" : "https://github.com/igness-ai/blaze-cli/releases/download/v0.21.0/blaze-v0.21.0-aarch64-pc-windows-msvc.zip",
         "args" : [
           "acp"
         ],
         "cmd" : "./blaze.exe",
-        "sha256" : "e608f96561d5c4f4f71dc99e03d775d8cc2fc052fd6b8c9a23cff657cfe769a5"
+        "sha256" : "acc799219f340050b24d2ce20e6d7acf1afaeb9a293a1e045c9d1a4e6780ad28"
       },
       "windows-x86_64" : {
-        "archive" : "https://github.com/igness-ai/blaze-cli/releases/download/v0.20.0/blaze-v0.20.0-x86_64-pc-windows-msvc.zip",
+        "archive" : "https://github.com/igness-ai/blaze-cli/releases/download/v0.21.0/blaze-v0.21.0-x86_64-pc-windows-msvc.zip",
         "args" : [
           "acp"
         ],
         "cmd" : "./blaze.exe",
-        "sha256" : "b6c8df17f99fba00887083181179908d9ecc8aa3bdee69c338e8968fca02ab8b"
+        "sha256" : "b7ef7911f9e55bdd6094ae91b027a1fa277b4ecbda2a7cae87931fa63b62e7ab"
       }
     }
   },
@@ -43,6 +43,6 @@
   "license" : "proprietary",
   "name" : "Blaze",
   "repository" : "https://github.com/igness-ai/blaze-cli",
-  "version" : "0.20.0",
+  "version" : "0.21.0",
   "website" : "https://help.igness.ai/blaze/cli"
 }
