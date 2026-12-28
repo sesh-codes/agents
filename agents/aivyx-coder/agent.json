@@ -3,20 +3,20 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/Aivyx-Agent/aivyx-coder/releases/download/v2.5.2/aivyx-coder-aarch64-apple-darwin.tar.gz",
+        "archive" : "https://github.com/Aivyx-Agent/aivyx-coder/releases/download/v2.6.0/aivyx-coder-aarch64-apple-darwin.tar.gz",
         "args" : [
           "--acp"
         ],
         "cmd" : "./aivyx-coder-aarch64-apple-darwin/aivyx-coder",
-        "sha256" : "4897277854e3ecfc850322f2c9187ecbf6a295edcd399417ce7b814b3ad60417"
+        "sha256" : "77b848616d10e2dd74899077dcae0019c5d94d3c901f44c20fbac73ec9f6fd5f"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/Aivyx-Agent/aivyx-coder/releases/download/v2.5.2/aivyx-coder-x86_64-unknown-linux-musl.tar.gz",
+        "archive" : "https://github.com/Aivyx-Agent/aivyx-coder/releases/download/v2.6.0/aivyx-coder-x86_64-unknown-linux-musl.tar.gz",
         "args" : [
           "--acp"
         ],
         "cmd" : "./aivyx-coder-x86_64-unknown-linux-musl/aivyx-coder",
-        "sha256" : "a8a90e19d24bf15b70a212a44266434a4d6f7ae0ed287cb74ec875f681a9bba0"
+        "sha256" : "14c146fb83e761adc0956f3bc37b8ffd12bb2cf26007d3c8618dcdd0dd7eee7b"
       }
     }
   },
@@ -24,5 +24,5 @@
   "license" : "BUSL-1.1",
   "name" : "aivyx-coder",
   "repository" : "https://github.com/Aivyx-Agent/aivyx-coder",
-  "version" : "2.5.2"
+  "version" : "2.6.0"
 }

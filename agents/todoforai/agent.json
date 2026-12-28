@@ -8,13 +8,13 @@
       "args" : [
         "acp"
       ],
-      "package" : "@todoforai/cli@0.1.111"
+      "package" : "@todoforai/cli@0.1.112"
     }
   },
   "id" : "todoforai",
   "license" : "proprietary",
   "name" : "TODOforAI",
   "repository" : "https://github.com/todoforai/cli",
-  "version" : "0.1.111",
+  "version" : "0.1.112",
   "website" : "https://todofor.ai"
 }

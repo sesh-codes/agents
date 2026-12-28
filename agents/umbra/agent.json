@@ -6,52 +6,52 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/Black-Rainbow-Labs/umbra/releases/download/v1.4.1/umbra-aarch64-apple-darwin.tar.gz",
+        "archive" : "https://github.com/Black-Rainbow-Labs/umbra/releases/download/v1.5.1/umbra-aarch64-apple-darwin.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./umbra",
-        "sha256" : "30a886befac7d9f3b9e8c059df1abeea96032e2f9206b73aa70c6e7828134667"
+        "sha256" : "231398417ab1365d3077bf2b97d8a8ce31c73025f52ade7b4ad14600ca21cac0"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/Black-Rainbow-Labs/umbra/releases/download/v1.4.1/umbra-x86_64-apple-darwin.tar.gz",
+        "archive" : "https://github.com/Black-Rainbow-Labs/umbra/releases/download/v1.5.1/umbra-x86_64-apple-darwin.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./umbra",
-        "sha256" : "a9732ed46a982107189cbd1d249fa096267b61fe92291630a3b85199d2991f74"
+        "sha256" : "aae04b6d4ccc475fbccaa2a9548d54983a111b990a1f10d6aeadf798d22873b0"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/Black-Rainbow-Labs/umbra/releases/download/v1.4.1/umbra-aarch64-unknown-linux-musl.tar.gz",
+        "archive" : "https://github.com/Black-Rainbow-Labs/umbra/releases/download/v1.5.1/umbra-aarch64-unknown-linux-musl.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./umbra",
-        "sha256" : "89b25e048881f3530f182e7c7b73835311944bc0c95cd4016e42f4fa9f266e4a"
+        "sha256" : "68e81709d416723a1dfc1cff52805fc1be362346cddf578ae4292ef0824eb516"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/Black-Rainbow-Labs/umbra/releases/download/v1.4.1/umbra-x86_64-unknown-linux-musl.tar.gz",
+        "archive" : "https://github.com/Black-Rainbow-Labs/umbra/releases/download/v1.5.1/umbra-x86_64-unknown-linux-musl.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./umbra",
-        "sha256" : "6a20cd0a7b039a309391778b20cd08adcd4378d6ca9aaae62014c1576570fda4"
+        "sha256" : "03b17241638952c3608352c94e6c35bef94738fff3101ae92f1fa83b876dfedd"
       },
       "windows-aarch64" : {
-        "archive" : "https://github.com/Black-Rainbow-Labs/umbra/releases/download/v1.4.1/umbra-aarch64-pc-windows-msvc.zip",
+        "archive" : "https://github.com/Black-Rainbow-Labs/umbra/releases/download/v1.5.1/umbra-aarch64-pc-windows-msvc.zip",
         "args" : [
           "acp"
         ],
         "cmd" : "./umbra.exe",
-        "sha256" : "3d4e06bf3305acf1c46a80b4035d1a0df5187b2198c899b4123551c8496f7f98"
+        "sha256" : "5ebd414a88421b425fb370f8c44c63e7aa7211a355376312fe82a3f1c54690e3"
       },
       "windows-x86_64" : {
-        "archive" : "https://github.com/Black-Rainbow-Labs/umbra/releases/download/v1.4.1/umbra-x86_64-pc-windows-msvc.zip",
+        "archive" : "https://github.com/Black-Rainbow-Labs/umbra/releases/download/v1.5.1/umbra-x86_64-pc-windows-msvc.zip",
         "args" : [
           "acp"
         ],
         "cmd" : "./umbra.exe",
-        "sha256" : "599a310601227cb3ae06c17cd882f24fd4674db6f94abf37ef9a09234bc3f1dc"
+        "sha256" : "51ebca955d0696723af7dbbee0a8d2cdc1ef26a08f4c4b3d4aca1b754287d5b7"
       }
     }
   },
@@ -59,5 +59,5 @@
   "license" : "MIT",
   "name" : "Umbra",
   "repository" : "https://github.com/Black-Rainbow-Labs/umbra",
-  "version" : "1.4.1"
+  "version" : "1.5.1"
 }

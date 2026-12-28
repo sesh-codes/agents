@@ -6,58 +6,58 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/smbcloudXYZ/smbcloud-cli/releases/download/v1.8.0/smb-macos-arm64.tar.gz",
+        "archive" : "https://github.com/smbcloudXYZ/smbcloud-cli/releases/download/v1.8.1/smb-macos-arm64.tar.gz",
         "args" : [
           "agent",
           "--acp"
         ],
         "cmd" : "./smb",
-        "sha256" : "df0ad1014a81216867b0f785b37120e859284854d3841118c26de63b38820bf1"
+        "sha256" : "766d26c019fd29face69f80935ded962f4f1a84fa5b3ec78b0b13bdb740f25bc"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/smbcloudXYZ/smbcloud-cli/releases/download/v1.8.0/smb-macos-amd64.tar.gz",
+        "archive" : "https://github.com/smbcloudXYZ/smbcloud-cli/releases/download/v1.8.1/smb-macos-amd64.tar.gz",
         "args" : [
           "agent",
           "--acp"
         ],
         "cmd" : "./smb",
-        "sha256" : "03c614cb6739a53d4d097d97979511c3695a847e81b78800fac23d0331cb412c"
+        "sha256" : "32a0bdb25e4bfa82695dee94efc9df2737e394e94c6a1b37fa83acce14f4be27"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/smbcloudXYZ/smbcloud-cli/releases/download/v1.8.0/smb-linux-arm64",
+        "archive" : "https://github.com/smbcloudXYZ/smbcloud-cli/releases/download/v1.8.1/smb-linux-arm64",
         "args" : [
           "agent",
           "--acp"
         ],
         "cmd" : "./smb-linux-arm64",
-        "sha256" : "c80c6e52067d29800e3916bd5d2d432641a431cd6df704a0b84858fc9b55a007"
+        "sha256" : "1fcd0fb43d7aed521f4f5c28bcf84001c53c72dc8bb3f8417e6460fa4a4aaabe"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/smbcloudXYZ/smbcloud-cli/releases/download/v1.8.0/smb-linux-amd64",
+        "archive" : "https://github.com/smbcloudXYZ/smbcloud-cli/releases/download/v1.8.1/smb-linux-amd64",
         "args" : [
           "agent",
           "--acp"
         ],
         "cmd" : "./smb-linux-amd64",
-        "sha256" : "f8869c5ef5767b534f6191ff6dbad204241ad98e081daeadd77bfa6bd4af80db"
+        "sha256" : "8abc0c87b655df01e6ffa29be4a4f3fe6e7b306ff692a595b0d9b2a938850899"
       },
       "windows-aarch64" : {
-        "archive" : "https://github.com/smbcloudXYZ/smbcloud-cli/releases/download/v1.8.0/smb-win-arm64.exe",
+        "archive" : "https://github.com/smbcloudXYZ/smbcloud-cli/releases/download/v1.8.1/smb-win-arm64.exe",
         "args" : [
           "agent",
           "--acp"
         ],
         "cmd" : "./smb-win-arm64.exe",
-        "sha256" : "f55123726d46f7fbc42d51b71a8c82940c8cd3dccafcc75968fb425f1c261e8d"
+        "sha256" : "f478d8cebcf424e2110cfa1395b4b0e23f041c6e2a9ae92c868ec44f986827c4"
       },
       "windows-x86_64" : {
-        "archive" : "https://github.com/smbcloudXYZ/smbcloud-cli/releases/download/v1.8.0/smb-win-amd64.exe",
+        "archive" : "https://github.com/smbcloudXYZ/smbcloud-cli/releases/download/v1.8.1/smb-win-amd64.exe",
         "args" : [
           "agent",
           "--acp"
         ],
         "cmd" : "./smb-win-amd64.exe",
-        "sha256" : "c1a95533b1b6ae5e44ae373979b4117634a1bcaaa531298bd6a4a273ae853adf"
+        "sha256" : "20c0d520143598ceef789cabb08b9942cee36f9c98cc547ce66bc3a1e2e2aa95"
       }
     },
     "npx" : {
@@ -65,13 +65,13 @@
         "agent",
         "--acp"
       ],
-      "package" : "@smbcloud/cli@1.8.0"
+      "package" : "@smbcloud/cli@1.8.1"
     }
   },
   "id" : "smbcloud-agent",
   "license" : "Apache-2.0",
   "name" : "smbCloud Agent",
   "repository" : "https://github.com/smbcloudXYZ/smbcloud-cli",
-  "version" : "1.8.0",
+  "version" : "1.8.1",
   "website" : "https://smbcloud.xyz"
 }
