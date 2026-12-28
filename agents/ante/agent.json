@@ -6,24 +6,24 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/AntigmaLabs/ante/releases/download/v0.4.11/ante-acp-0.4.11-darwin-arm64.tar.gz",
+        "archive" : "https://github.com/AntigmaLabs/ante/releases/download/v0.5.0/ante-acp-0.5.0-darwin-arm64.tar.gz",
         "cmd" : "./ante-acp",
-        "sha256" : "546f27d2be2c5576028832e0e0c786cbb4596e5324391b5c1287605f37ada6d7"
+        "sha256" : "a0f357c156e976d5f5af30e0108c2f169e538a7034bfdb8a0262aa196759c779"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/AntigmaLabs/ante/releases/download/v0.4.11/ante-acp-0.4.11-darwin-x86_64.tar.gz",
+        "archive" : "https://github.com/AntigmaLabs/ante/releases/download/v0.5.0/ante-acp-0.5.0-darwin-x86_64.tar.gz",
         "cmd" : "./ante-acp",
-        "sha256" : "d961f182a081c8380dfba5a147cc0bc2d16936aee8802e94c92aa1eb4c86e634"
+        "sha256" : "b2979792ca32e447b9001250bd71552b89d877219db9c6a780f30f3d270b8dcf"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/AntigmaLabs/ante/releases/download/v0.4.11/ante-acp-0.4.11-linux-arm64-musl.tar.gz",
+        "archive" : "https://github.com/AntigmaLabs/ante/releases/download/v0.5.0/ante-acp-0.5.0-linux-arm64-musl.tar.gz",
         "cmd" : "./ante-acp",
-        "sha256" : "41aa7fad772598e6d5dfd73d889c12e46e92d851fc0f9ccb9bf65327026644f7"
+        "sha256" : "06e28732070736bd4d8b779528ad76da48c91d6afd6c7564ef91f933594b531a"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/AntigmaLabs/ante/releases/download/v0.4.11/ante-acp-0.4.11-linux-x86_64-musl.tar.gz",
+        "archive" : "https://github.com/AntigmaLabs/ante/releases/download/v0.5.0/ante-acp-0.5.0-linux-x86_64-musl.tar.gz",
         "cmd" : "./ante-acp",
-        "sha256" : "1be27a8dbc97339b9aafc1da22ddef6915dd8b48f87e5ab4d03d85590510c1a8"
+        "sha256" : "c367669c6ec933a1724819cdc822d9b8dfa1bd6eecd9be0c6b1a32137fd4bc3e"
       }
     }
   },
@@ -31,6 +31,6 @@
   "license" : "proprietary",
   "name" : "Ante",
   "repository" : "https://github.com/AntigmaLabs/ante",
-  "version" : "0.4.11",
+  "version" : "0.5.0",
   "website" : "https://docs.antigma.ai"
 }
