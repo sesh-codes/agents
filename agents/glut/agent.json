@@ -6,36 +6,36 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/axiomata-labs/glut/releases/download/v0.4.1/glut-aarch64-apple-darwin.tar.gz",
+        "archive" : "https://github.com/axiomata-labs/glut/releases/download/v0.5.0/glut-aarch64-apple-darwin.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./glut-aarch64-apple-darwin/glut",
-        "sha256" : "9ee7e6b6f1d9f657074245b6b83e31dafdc1f62f1861bce0e83ba10215dce413"
+        "sha256" : "a6e6242a2b6a02b4d6e79e2243c10692b5d0de67a5c248c0eaffb690b8a7586d"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/axiomata-labs/glut/releases/download/v0.4.1/glut-x86_64-apple-darwin.tar.gz",
+        "archive" : "https://github.com/axiomata-labs/glut/releases/download/v0.5.0/glut-x86_64-apple-darwin.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./glut-x86_64-apple-darwin/glut",
-        "sha256" : "5d0d5b34bf8b1dee177cff9292c26814dbcb85d0389093fb7d1e17a2b838a52d"
+        "sha256" : "bce72da4dfd293db4c5127ece71875ba01a61ceb8cd29e29a758fe270a408eef"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/axiomata-labs/glut/releases/download/v0.4.1/glut-aarch64-unknown-linux-musl.tar.gz",
+        "archive" : "https://github.com/axiomata-labs/glut/releases/download/v0.5.0/glut-aarch64-unknown-linux-musl.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./glut-aarch64-unknown-linux-musl/glut",
-        "sha256" : "f2b2c4536c916251e55aabccc62e1269381745c7f7242ece0719c3a1291aa470"
+        "sha256" : "f4c5fac706b85f90f956422bff60c0123972d29fec6e29104f81c7baf88202a2"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/axiomata-labs/glut/releases/download/v0.4.1/glut-x86_64-unknown-linux-musl.tar.gz",
+        "archive" : "https://github.com/axiomata-labs/glut/releases/download/v0.5.0/glut-x86_64-unknown-linux-musl.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./glut-x86_64-unknown-linux-musl/glut",
-        "sha256" : "bc9a2f13bb7748bab74c17a4ea02c4a60b0a73c9fde6d25de34f436817eecfce"
+        "sha256" : "eed7568424378bf7ed9bcf7fc642c142c1bb12801f61542333935c835252a624"
       }
     }
   },
@@ -43,6 +43,6 @@
   "license" : "MIT OR Apache-2.0",
   "name" : "Glut",
   "repository" : "https://github.com/axiomata-labs/glut",
-  "version" : "0.4.1",
+  "version" : "0.5.0",
   "website" : "https://glut-ai.com"
 }

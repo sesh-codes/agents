@@ -6,49 +6,49 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/Muvon/octomind/releases/download/0.86.1/octomind-0.86.1-aarch64-apple-darwin.tar.gz",
+        "archive" : "https://github.com/Muvon/octomind/releases/download/0.86.2/octomind-0.86.2-aarch64-apple-darwin.tar.gz",
         "args" : [
           "acp",
           "developer:general"
         ],
         "cmd" : "./octomind",
-        "sha256" : "ef0b30a4655248565f70974e351a31954c750e9e20138012dd4468c802ef4895"
+        "sha256" : "fe4a98e18d66e59841abd82f2223cfeef08f2dc6df4183d90ab0004efa3b6339"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/Muvon/octomind/releases/download/0.86.1/octomind-0.86.1-aarch64-unknown-linux-musl.tar.gz",
+        "archive" : "https://github.com/Muvon/octomind/releases/download/0.86.2/octomind-0.86.2-aarch64-unknown-linux-musl.tar.gz",
         "args" : [
           "acp",
           "developer:general"
         ],
         "cmd" : "./octomind",
-        "sha256" : "9373bc66e87832f94aa7aef86a41c997602bbd031ca1a69b6a9f31538e3da5cf"
+        "sha256" : "319dd6e5e50a8a6b0e829b3bdc9f60a0b458b41112e50bd5caa8f2cd636b521d"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/Muvon/octomind/releases/download/0.86.1/octomind-0.86.1-x86_64-unknown-linux-musl.tar.gz",
+        "archive" : "https://github.com/Muvon/octomind/releases/download/0.86.2/octomind-0.86.2-x86_64-unknown-linux-musl.tar.gz",
         "args" : [
           "acp",
           "developer:general"
         ],
         "cmd" : "./octomind",
-        "sha256" : "deca192cdf8528e99214136fef64edcce01f34ed2e88ac7283287ea4b82d0cf5"
+        "sha256" : "9a42eed75199fa3b7040ed90568e2b19997071aaf0355a2f32b8bb9900c16d5e"
       },
       "windows-aarch64" : {
-        "archive" : "https://github.com/Muvon/octomind/releases/download/0.86.1/octomind-0.86.1-aarch64-pc-windows-msvc.zip",
+        "archive" : "https://github.com/Muvon/octomind/releases/download/0.86.2/octomind-0.86.2-aarch64-pc-windows-msvc.zip",
         "args" : [
           "acp",
           "developer:general"
         ],
         "cmd" : "./octomind.exe",
-        "sha256" : "9df48c791e669b0cd993334e4c91c99169886d975d368a64dd54e9c67aeb27d3"
+        "sha256" : "6904e80a2541b21d98f866cc52d20206e83d232fb59ece470f8f96a9ad10b149"
       },
       "windows-x86_64" : {
-        "archive" : "https://github.com/Muvon/octomind/releases/download/0.86.1/octomind-0.86.1-x86_64-pc-windows-msvc.zip",
+        "archive" : "https://github.com/Muvon/octomind/releases/download/0.86.2/octomind-0.86.2-x86_64-pc-windows-msvc.zip",
         "args" : [
           "acp",
           "developer:general"
         ],
         "cmd" : "./octomind.exe",
-        "sha256" : "ced325315dac6622615e9b0ad4fc95c00e164a64a79e3aa3394360f0d2ddb255"
+        "sha256" : "94d1072e4dd3554d1830c6140150cda2df76a717ccbb36cafbdb3d6f3d426981"
       }
     }
   },
@@ -56,6 +56,6 @@
   "license" : "Apache-2.0",
   "name" : "Octomind",
   "repository" : "https://github.com/muvon/octomind",
-  "version" : "0.86.1",
+  "version" : "0.86.2",
   "website" : "https://octomind.run"
 }
