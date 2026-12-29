@@ -6,44 +6,44 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/digiogithub/pando/releases/download/v1.26.1/pando-darwin-arm64.zip",
+        "archive" : "https://github.com/digiogithub/pando/releases/download/v1.27.0/pando-darwin-arm64.zip",
         "args" : [
           "acp"
         ],
         "cmd" : "./pando-darwin-arm64",
-        "sha256" : "9729517c390cf01977687f6ec3d91c18204d92e9ad8dbbb158d944aff46385d2"
+        "sha256" : "953a497a1f72abba1d50908753e8196f12d7627f082590ad7038e710764d004a"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/digiogithub/pando/releases/download/v1.26.1/pando-darwin-x64.zip",
+        "archive" : "https://github.com/digiogithub/pando/releases/download/v1.27.0/pando-darwin-x64.zip",
         "args" : [
           "acp"
         ],
         "cmd" : "./pando-darwin-x64",
-        "sha256" : "b061c02c0e25d56efc2c043be92d8992119a5778d8056f4641578aef86e737be"
+        "sha256" : "e32312ad1e80f8dd901308fe804d587416e6f4f10ef47364f1cbf6bbcdbd2f7a"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/digiogithub/pando/releases/download/v1.26.1/pando-linux-arm64.zip",
+        "archive" : "https://github.com/digiogithub/pando/releases/download/v1.27.0/pando-linux-arm64.zip",
         "args" : [
           "acp"
         ],
         "cmd" : "./pando-linux-arm64",
-        "sha256" : "db4d6d7fc0625b70df56a3c49b0038201b93159669052a919e12750b5ae62015"
+        "sha256" : "32f58b5423f04ee52cd4dc847501c8ed2ad8bc8aaf1f7713b25a9dd9a651cd92"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/digiogithub/pando/releases/download/v1.26.1/pando-linux-x64.zip",
+        "archive" : "https://github.com/digiogithub/pando/releases/download/v1.27.0/pando-linux-x64.zip",
         "args" : [
           "acp"
         ],
         "cmd" : "./pando-linux-x64",
-        "sha256" : "65a24df43be421b065c752bd74a46565210f0d92ecb5e07e8ad37b5e36f578f0"
+        "sha256" : "1f30c345a52e47af7514c1527b30304c26bb65fb4e5787294f7f4f8bdf02a102"
       },
       "windows-x86_64" : {
-        "archive" : "https://github.com/digiogithub/pando/releases/download/v1.26.1/pando-windows-x64.zip",
+        "archive" : "https://github.com/digiogithub/pando/releases/download/v1.27.0/pando-windows-x64.zip",
         "args" : [
           "acp"
         ],
         "cmd" : "./pando-windows-x64.exe",
-        "sha256" : "a6b0bdf2d102488299dcd58d190f6b87f2869233b778cfd90cbb05b8f03593a2"
+        "sha256" : "375c196fbd8ab36e40380e476437167681ed500cab8a7471aa137696c6bf296e"
       }
     }
   },
@@ -51,6 +51,6 @@
   "license" : "MIT",
   "name" : "Pando",
   "repository" : "https://github.com/digiogithub/pando",
-  "version" : "1.26.1",
+  "version" : "1.27.0",
   "website" : "https://madeindigio.github.io/pando-docs/en/"
 }
