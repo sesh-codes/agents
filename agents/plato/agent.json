@@ -8,13 +8,13 @@
       "args" : [
         "--acp"
       ],
-      "package" : "@applivity/plato@0.5.28"
+      "package" : "@applivity/plato@0.5.31"
     }
   },
   "id" : "plato",
   "license" : "Apache-2.0",
   "name" : "Plato",
   "repository" : "https://github.com/Applivity/plato",
-  "version" : "0.5.28",
+  "version" : "0.5.31",
   "website" : "https://plato.applivity.com"
 }
