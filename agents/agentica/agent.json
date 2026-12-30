@@ -8,13 +8,13 @@
       "args" : [
         "acp"
       ],
-      "package" : "agentica==1.7.0"
+      "package" : "agentica==1.7.1"
     }
   },
   "id" : "agentica",
   "license" : "Apache-2.0",
   "name" : "Agentica",
   "repository" : "https://github.com/shibing624/agentica",
-  "version" : "1.7.0",
+  "version" : "1.7.1",
   "website" : "https://shibing624.github.io/agentica"
 }
