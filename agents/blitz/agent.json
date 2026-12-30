@@ -6,44 +6,44 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/retail-cortex/blitz/releases/download/v1.9.0/blitz_1.9.0_darwin_arm64.tar.gz",
+        "archive" : "https://github.com/retail-cortex/blitz/releases/download/v1.10.0/blitz_1.10.0_darwin_arm64.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./blitz_darwin_arm64/blitz",
-        "sha256" : "42e71b089fb50d72d27521aab78284e9a9c4b71e119135300fd63dad49c254cf"
+        "sha256" : "051440db2e1136b1f365241b9ef9e8bb9945131e3ea3e593f57164c2ace63986"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/retail-cortex/blitz/releases/download/v1.9.0/blitz_1.9.0_darwin_amd64.tar.gz",
+        "archive" : "https://github.com/retail-cortex/blitz/releases/download/v1.10.0/blitz_1.10.0_darwin_amd64.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./blitz_darwin_amd64/blitz",
-        "sha256" : "d21023d1dfece3dd3c9b06b3102dd72886aedc09316fb2c6abccbc135cce9b69"
+        "sha256" : "b06432f1c989cf7fad83e9387f04af734997939aa44c9d149fe1121809e64df2"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/retail-cortex/blitz/releases/download/v1.9.0/blitz_1.9.0_linux_arm64.tar.gz",
+        "archive" : "https://github.com/retail-cortex/blitz/releases/download/v1.10.0/blitz_1.10.0_linux_arm64.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./blitz_linux_arm64/blitz",
-        "sha256" : "feab34d144f999eadc7e3b4956920b9e1288af5c5c96c476d273f3d9efd6fe4a"
+        "sha256" : "9b2893b8bcd55e41c0dd29cc1fd44f0c33ebaad5b9f18289506523e280d45824"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/retail-cortex/blitz/releases/download/v1.9.0/blitz_1.9.0_linux_amd64.tar.gz",
+        "archive" : "https://github.com/retail-cortex/blitz/releases/download/v1.10.0/blitz_1.10.0_linux_amd64.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./blitz_linux_amd64/blitz",
-        "sha256" : "ed82cccf3e4aa36f5ebb5a4f26b6ae2df9e4a805935b098b68aac9c7ec0d5934"
+        "sha256" : "ffc49c4e71ea3b5cdcc63fd36118226b26c4dac302fbb1898e57f4e2b83e3399"
       },
       "windows-x86_64" : {
-        "archive" : "https://github.com/retail-cortex/blitz/releases/download/v1.9.0/blitz_1.9.0_windows_amd64.zip",
+        "archive" : "https://github.com/retail-cortex/blitz/releases/download/v1.10.0/blitz_1.10.0_windows_amd64.zip",
         "args" : [
           "acp"
         ],
         "cmd" : "./blitz_windows_amd64/blitz.exe",
-        "sha256" : "92f3a9575b79eeaea38140afcdef4aa4e008a64b6b61fb294b46735727ea1b1a"
+        "sha256" : "6b20de7c49058323e08a9b0cbb6a2fff5e772c8b1742324f67983046e9ee9872"
       }
     }
   },
@@ -51,5 +51,5 @@
   "license" : "Apache-2.0",
   "name" : "Blitz",
   "repository" : "https://github.com/retail-cortex/blitz",
-  "version" : "1.9.0"
+  "version" : "1.10.0"
 }
