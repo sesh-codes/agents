@@ -8,12 +8,12 @@
       "args" : [
         "acp"
       ],
-      "package" : "@anyforge/control@0.23.18"
+      "package" : "@anyforge/control@0.23.21"
     }
   },
   "id" : "anyforge",
   "license" : "Apache-2.0",
   "name" : "AnyForge",
-  "version" : "0.23.18",
+  "version" : "0.23.21",
   "website" : "https://anyforge.ai/docs?page=acp"
 }

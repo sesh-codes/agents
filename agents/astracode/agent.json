@@ -8,11 +8,11 @@
       "args" : [
         "acp"
       ],
-      "package" : "astracode-agent@0.6.3"
+      "package" : "astracode-agent@0.7.0"
     }
   },
   "id" : "astracode",
   "name" : "AstraCode",
-  "version" : "0.6.3",
+  "version" : "0.7.0",
   "website" : "https://astracode.io/docs/cli/overview/"
 }
