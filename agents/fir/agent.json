@@ -6,40 +6,40 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/kfet/fir/releases/download/v1.91.1/fir-darwin-arm64",
+        "archive" : "https://github.com/kfet/fir/releases/download/v1.91.3/fir-darwin-arm64",
         "args" : [
           "--mode",
           "acp"
         ],
         "cmd" : "./fir-darwin-arm64",
-        "sha256" : "dea6ac78a2a9fc8377dc5138b1f47b0075103fa4bc2948fdb1e922d0fd12c32c"
+        "sha256" : "bdee22eeb46b10bef3984346f86558e7232b21cf5311ddabc303ee43ab9882e7"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/kfet/fir/releases/download/v1.91.1/fir-darwin-amd64",
+        "archive" : "https://github.com/kfet/fir/releases/download/v1.91.3/fir-darwin-amd64",
         "args" : [
           "--mode",
           "acp"
         ],
         "cmd" : "./fir-darwin-amd64",
-        "sha256" : "558eb5e1ba1ead100c5a2b1b8dac628c7f45e649e4ef56a9b84526d23823e08e"
+        "sha256" : "619dbb307d6f7a895d16a0f47b91819c666720db2b13e5927fba970b82f29899"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/kfet/fir/releases/download/v1.91.1/fir-linux-arm64",
+        "archive" : "https://github.com/kfet/fir/releases/download/v1.91.3/fir-linux-arm64",
         "args" : [
           "--mode",
           "acp"
         ],
         "cmd" : "./fir-linux-arm64",
-        "sha256" : "2c3fbe9ab65ee45c8d39595eb4ccbfba3b8b0b3b2e67bfedbedc13b8d13d79f7"
+        "sha256" : "ec8d1af5b1b93207cde0c9ee2b0963e8405f926763682a133b1f970d63946e5b"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/kfet/fir/releases/download/v1.91.1/fir-linux-amd64",
+        "archive" : "https://github.com/kfet/fir/releases/download/v1.91.3/fir-linux-amd64",
         "args" : [
           "--mode",
           "acp"
         ],
         "cmd" : "./fir-linux-amd64",
-        "sha256" : "ae0a72d53c170e0b10faace152438b52f3ebe4f07e629fd0c3ce981c29b2d5bb"
+        "sha256" : "1b0312c08b298891bbf83326bed13a9ebc9aafec7e5d2709e04686da271bfe97"
       }
     }
   },
@@ -47,6 +47,6 @@
   "license" : "MIT",
   "name" : "fir",
   "repository" : "https://github.com/kfet/fir",
-  "version" : "1.91.1",
+  "version" : "1.91.3",
   "website" : "https://github.com/kfet/fir"
 }

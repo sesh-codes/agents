@@ -6,52 +6,52 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/justrach/codegraff/releases/download/v0.302.74.121/graff-aarch64-macos.tar.gz",
+        "archive" : "https://github.com/justrach/codegraff/releases/download/v0.302.74.123/graff-aarch64-macos.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./graff-aarch64-macos/graff",
-        "sha256" : "7736b393bfe3665b431288796aa70031da4d78a3e4b0e3b7047c1b97cb1696ad"
+        "sha256" : "333953ae0049318af0a5079b3f4479803d1cd622d078293870526d3955ab3a77"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/justrach/codegraff/releases/download/v0.302.74.121/graff-x86_64-macos.tar.gz",
+        "archive" : "https://github.com/justrach/codegraff/releases/download/v0.302.74.123/graff-x86_64-macos.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./graff-x86_64-macos/graff",
-        "sha256" : "96674895175038e9724aec613808f25f545c5c749559871f74b35a1e2199482c"
+        "sha256" : "b0c68312a1d226de2ea91e3e1a931c08e098768955799bc4f84d0ca2ad663f0b"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/justrach/codegraff/releases/download/v0.302.74.121/graff-aarch64-linux.tar.gz",
+        "archive" : "https://github.com/justrach/codegraff/releases/download/v0.302.74.123/graff-aarch64-linux.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./graff-aarch64-linux/graff",
-        "sha256" : "ea8d6f54f6abfd1a67820006b457a2a7d94e02235ccdd8aab34b1810e4bab023"
+        "sha256" : "89bf1bd816a29f7bc1c7ba965a1c709880b9baa9bd7d261d803531ab562ed1ba"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/justrach/codegraff/releases/download/v0.302.74.121/graff-x86_64-linux.tar.gz",
+        "archive" : "https://github.com/justrach/codegraff/releases/download/v0.302.74.123/graff-x86_64-linux.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./graff-x86_64-linux/graff",
-        "sha256" : "b401407144c6aaa9c3858254c9f9e182493d86e78243ece1fb1c97a239e230a9"
+        "sha256" : "7705a447778841c1086df46cd1b6ac0e5d578dd5d144715184fa70d6b9af8ee1"
       },
       "windows-aarch64" : {
-        "archive" : "https://github.com/justrach/codegraff/releases/download/v0.302.74.121/graff-aarch64-windows.tar.gz",
+        "archive" : "https://github.com/justrach/codegraff/releases/download/v0.302.74.123/graff-aarch64-windows.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./graff-aarch64-windows/graff.exe",
-        "sha256" : "03a71056b2c58cfff3d75642075c80653af52f4b453b9852016a15c884e7dfaf"
+        "sha256" : "07be1e504cf087138c551a606997f580abd2a04133209a3eb1a4f1b4ebf3714c"
       },
       "windows-x86_64" : {
-        "archive" : "https://github.com/justrach/codegraff/releases/download/v0.302.74.121/graff-x86_64-windows.tar.gz",
+        "archive" : "https://github.com/justrach/codegraff/releases/download/v0.302.74.123/graff-x86_64-windows.tar.gz",
         "args" : [
           "acp"
         ],
         "cmd" : "./graff-x86_64-windows/graff.exe",
-        "sha256" : "2dd06e21bfe19dfa8971fa739f7981b31a106dea9226612791832e9ccc6547a1"
+        "sha256" : "c1e874cd6c451d275de72bf8d3df9251396284416a8dc461f826621ad2cecb12"
       }
     }
   },
@@ -59,6 +59,6 @@
   "license" : "AGPL-3.0-only",
   "name" : "graff",
   "repository" : "https://github.com/justrach/codegraff",
-  "version" : "0.302.74.121",
+  "version" : "0.302.74.123",
   "website" : "https://codegraff.com"
 }
