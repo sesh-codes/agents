@@ -9,11 +9,11 @@
         "--profile",
         "acp"
       ],
-      "package" : "@deepseek-ai/dsh@0.4.0-rc.1"
+      "package" : "@deepseek-ai/dsh@0.4.0-rc.2"
     }
   },
   "id" : "deepseek-harness",
   "name" : "DeepSeek Harness",
   "repository" : "https://github.com/deepseek-ai/deepseek-harness",
-  "version" : "0.4.0-rc.1"
+  "version" : "0.4.0-rc.2"
 }
