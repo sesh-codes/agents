@@ -6,29 +6,29 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/zy1233/zycode/releases/download/v1.11.0/zycode-agent-darwin-aarch64-1.11.0.tar.gz",
+        "archive" : "https://github.com/zy1233/zycode/releases/download/v1.12.0/zycode-agent-darwin-aarch64-1.12.0.tar.gz",
         "cmd" : "./zycode-agent",
-        "sha256" : "6b774b8a914f12c61423848af82254103178c4b60417f3c159a3c0506cc62830"
+        "sha256" : "ee733a78ae41228403bf8e6d089778c2b59253d23ec81efc08205df9452fb48d"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/zy1233/zycode/releases/download/v1.11.0/zycode-agent-darwin-x86_64-1.11.0.tar.gz",
+        "archive" : "https://github.com/zy1233/zycode/releases/download/v1.12.0/zycode-agent-darwin-x86_64-1.12.0.tar.gz",
         "cmd" : "./zycode-agent",
-        "sha256" : "dd736ee843f33f34db758e34f0f1d60240d68aa8f2d17e6d0b4290f51b997fb5"
+        "sha256" : "bbdffb30277972629e26d82cde7b500af3da1a1410ac54c6abd90a261549adc8"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/zy1233/zycode/releases/download/v1.11.0/zycode-agent-linux-aarch64-1.11.0.tar.gz",
+        "archive" : "https://github.com/zy1233/zycode/releases/download/v1.12.0/zycode-agent-linux-aarch64-1.12.0.tar.gz",
         "cmd" : "./zycode-agent",
-        "sha256" : "10959f76696334342281200ffe5e0ff39ef0590d483575bd0a7b534d372d6636"
+        "sha256" : "e38337ea890283b4032d65f49b46e6499938b121e4238fceb87c60bf9da2f7a6"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/zy1233/zycode/releases/download/v1.11.0/zycode-agent-linux-x86_64-1.11.0.tar.gz",
+        "archive" : "https://github.com/zy1233/zycode/releases/download/v1.12.0/zycode-agent-linux-x86_64-1.12.0.tar.gz",
         "cmd" : "./zycode-agent",
-        "sha256" : "5f9266c4a1a6a2f79529af382913f637d09a0fc01d21737af9d4241dd80f0a0a"
+        "sha256" : "33969bef535bd1f6282e76c2b7771c7259be6c4b95c8af3e52837bb727e6159a"
       },
       "windows-x86_64" : {
-        "archive" : "https://github.com/zy1233/zycode/releases/download/v1.11.0/zycode-agent-windows-x86_64-1.11.0.zip",
+        "archive" : "https://github.com/zy1233/zycode/releases/download/v1.12.0/zycode-agent-windows-x86_64-1.12.0.zip",
         "cmd" : "./zycode-agent.exe",
-        "sha256" : "04af3742a10332d1fbd0c913c3129928acd179169216861499b233dfc11cb8fb"
+        "sha256" : "6bd92ed731b5ffb522bb665cad910c9e339755edbd156ff1dac76e8051975b6b"
       }
     }
   },
@@ -36,6 +36,6 @@
   "license" : "MIT",
   "name" : "zycode",
   "repository" : "https://github.com/zy1233/zycode",
-  "version" : "1.11.0",
+  "version" : "1.12.0",
   "website" : "https://zycode.dev"
 }
