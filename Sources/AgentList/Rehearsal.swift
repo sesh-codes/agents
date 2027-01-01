@@ -125,6 +125,11 @@ public struct Rehearsal: Sendable {
         guard let session = opened["sessionId"] else { throw Web.Failure(description: "session/new gave no sessionId") }
         func prompt(_ scene: String) throws { _ = try line.ask("session/prompt", ["sessionId": session, "prompt": [["type": "text", "text": .string("REHEARSE-\(scene)")]]], timeout: 120) }
         let models = opened["configOptions"]?.array?.first { $0["category"]?.string == "model" }?["options"]?.array?.compactMap { $0["value"] } ?? []
+        // Each model has settings of its own (Claude Code's Fast mode isn't on all of them), and which
+        // is the default changes: looked at on every one, then back.
+        if kind == "claude", let first = opened["configOptions"]?.array?.first(where: { $0["category"]?.string == "model" })?["currentValue"] {
+            for model in models + [first] { _ = try line.ask("session/set_config_option", ["sessionId": session, "configId": "model", "value": model]) }
+        }
         for scene in Self.scenes {
             // Codex asks before the first ones; the rest would need its sandbox, which a container has no room for.
             if kind == "codex", let mode = ["shell": "workspace-write", "write": "agent-full-access"][scene] {
