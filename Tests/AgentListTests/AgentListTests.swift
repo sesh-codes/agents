@@ -141,6 +141,21 @@ import Testing
         let adapter = Adapter(package: "@a/b", baseline: "1.0.0", version: "1.2.0", bundles: "2.0.0", seshd: "0.74.0")
         let (list, _) = try Published.merge(registry: Data(#"{"agents":[{"id":"a"}]}"#.utf8), ours: [], community: [:], withdrawn: [:], adapters: ["claude": adapter], icons: "", now: .now)
         #expect(JSON(list)?["adapters"] == ["claude": ["version": "1.2.0", "bundles": "2.0.0", "seshd": "0.74.0"]])
+        var built = adapter
+        built.checksums = ["linux-x64": "ab"]
+        let (with, _) = try Published.merge(registry: Data(#"{"agents":[{"id":"a"}]}"#.utf8), ours: [], community: [:], withdrawn: [:], adapters: ["claude": built], icons: "", now: .now)
+        #expect(JSON(with)?["adapters"]?["claude"]?["checksums"] == ["linux-x64": "ab"])
+    }
+
+    @Test func anAdapterNeedsEveryPlatformsBuild() throws {
+        let sum = String(repeating: "a", count: 64)
+        var assets = Adapter.platforms.map { Web.Release.Asset(name: "x-\($0).\($0.hasPrefix("linux") ? "tar.gz" : "zip")", digest: "sha256:\(sum)", browser_download_url: "") }
+        #expect(try Adapter.checksums(assets, of: "x") == Dictionary(uniqueKeysWithValues: Adapter.platforms.map { ($0, sum) }))
+        #expect(throws: Web.Failure.self) { try Adapter.checksums(assets, of: "y") }
+        assets[0].digest = nil
+        #expect(throws: Web.Failure.self) { try Adapter.checksums(assets, of: "x") }
+        // As 0.120.0 was.
+        #expect(throws: Web.Failure.self) { try Adapter.checksums(Array(assets.dropFirst()), of: "x") }
     }
 
     /// The stand-in for the model, over HTTP as an adapter calls it.

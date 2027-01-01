@@ -49,6 +49,8 @@ swift run agent-list rehearse codex 2.16.1 log.txt  # one of them, keeping what 
 
 `adapters/codex.js` is code Sesh changes in its own copy of codex-acp. A version without it waits too.
 
+Sesh runs Claude Code's adapter from the builds on its GitHub release, so that one's entry also has their SHA-256 (`checksums`), and a release that lacks one for any platform waits.
+
 ## Report one
 
 To report an agent that's malicious, broken or not what it says, [open an issue](https://github.com/sesh-codes/agents/issues). For something that shouldn't be public yet, use [a private report](https://github.com/sesh-codes/agents/security/advisories/new). An id in `withdrawn.json` leaves the list at the next publish, the registry's included.

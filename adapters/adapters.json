@@ -2,6 +2,16 @@
   "claude" : {
     "baseline" : "0.117.1",
     "bundles" : "2.1.353",
+    "checksums" : {
+      "darwin-arm64" : "97ae6a2fbe27f4e39fd4106af3e4d3d29284206e2c0b37e3a1c5a0097c0d6893",
+      "darwin-x64" : "adcf10d0b68ea42efaec369535d3505c38ed32e2b88b20cae1f16a9fcc77ccf2",
+      "linux-arm64" : "f8ae1c2e9a582ff3fcf21e2ebef7d9dcf6733df618bc377084e1b4700376e0a9",
+      "linux-arm64-musl" : "4236d55cd24d21b9a17c17e79781b7bf36b0f014816937d97254b3e553349aba",
+      "linux-x64" : "330c2b2b0b75cf4dccd384163106b82bba87c3b9ca5591e172b4a21bda90926d",
+      "linux-x64-musl" : "e222ff61fbef61e58167d1b9b2e783914e0e82cca1a703ee789101190022dd41",
+      "windows-arm64" : "90a2acb05bff7f1988848138531f693d5e3fac007d9e27dc15c65af7e1a4264b",
+      "windows-x64" : "3eb0a56ea4f37061b42763a9c012443ef91f8c3b28dc1110ec010c63bca75b99"
+    },
     "package" : "@agentclientprotocol/claude-agent-acp",
     "seshd" : "0.74.0",
     "version" : "0.119.0"

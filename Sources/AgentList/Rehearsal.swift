@@ -11,6 +11,27 @@ public struct Adapter: Codable, Sendable, Equatable {
     public var bundles: String?
     /// The oldest seshd that understands `version`.
     public var seshd: String
+    /// The SHA-256 of `version`'s own builds on GitHub, by platform (`linux-x64`): what Sesh runs, so
+    /// Claude Code needs no Node. Nil for one Sesh runs with npx.
+    public var checksums: [String: String]?
+
+    /// Every platform Sesh has builds for. A release without one of them waits for the next.
+    static let platforms = ["darwin-arm64", "darwin-x64", "linux-arm64", "linux-arm64-musl", "linux-x64", "linux-x64-musl", "windows-arm64", "windows-x64"]
+
+    /// What GitHub says the builds in `assets` are (`claude-agent-acp-linux-x64.tar.gz`).
+    static func checksums(_ assets: [Web.Release.Asset], of name: String) throws -> [String: String] {
+        var found: [String: String] = [:]
+        for platform in platforms {
+            let file = "\(name)-\(platform).\(platform.hasPrefix("linux") ? "tar.gz" : "zip")"
+            guard let digest = assets.first(where: { $0.name == file })?.digest, digest.hasPrefix("sha256:") else {
+                throw Web.Failure(description: "The release has no \(file), or GitHub has no checksum of it")
+            }
+            let sum = digest.dropFirst("sha256:".count).lowercased()
+            guard sum.count == 64, sum.allSatisfy(\.isHexDigit) else { throw Web.Failure(description: "\(file)'s checksum isn't one") }
+            found[platform] = sum
+        }
+        return found
+    }
 }
 
 /// Puts an adapter through a session in a throwaway container, with a stand-in for its model, and
@@ -52,6 +73,16 @@ public struct Rehearsal: Sendable {
         let check = needs == nil ? "" : """
             node -e 'process.exit(require("fs").readFileSync(process.argv[1],"utf8").includes(Buffer.from(process.argv[2],"base64").toString())?0:1)' "$s" \(Data(needs!.utf8).base64EncodedString()) || { echo "REHEARSAL: the code Sesh changes isn't in it" >&2; exit 3; }
             """
+        // Claude's is its own build, as Sesh runs it; GitHub's checksum is looked at when it's approved.
+        if kind == "claude" {
+            return """
+                set -e; mkdir -p /tmp/h /tmp/w /tmp/a; cd /tmp/w; git init -q
+                case "$(uname -m)" in aarch64|arm64) p=linux-arm64;; *) p=linux-x64;; esac
+                curl -fsSL --retry 3 "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v\(version)/claude-agent-acp-$p.tar.gz" | tar -xz -C /tmp/a
+                \(setUp)
+                exec /tmp/a/claude-agent-acp
+                """
+        }
         return """
             set -e; mkdir -p /tmp/h /tmp/w; cd /tmp/w; git init -q
             npm install --global --prefix /tmp/a --no-fund --no-audit --loglevel=error \(package)@\(version) >&2

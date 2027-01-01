@@ -48,9 +48,12 @@ public enum Published {
             agents.append(entry)
         }
         index["agents"] = agents
-        // Newer Claude and Codex adapters than seshd came with. It knows the packages; this names versions only.
+        // Newer Claude and Codex adapters than seshd came with. It knows the packages; this names versions, and what their own builds' checksums are.
         index["adapters"] = adapters.mapValues { adapter in
-            ["version": adapter.version, "seshd": adapter.seshd].merging(adapter.bundles.map { ["bundles": $0] } ?? [:]) { $1 }
+            var entry: [String: Any] = ["version": adapter.version, "seshd": adapter.seshd]
+            entry["bundles"] = adapter.bundles
+            entry["checksums"] = adapter.checksums
+            return entry
         }
         // seshd never goes back to an older list than it has.
         index["published"] = now.formatted(.iso8601)

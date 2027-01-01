@@ -23,13 +23,17 @@ public struct AdapterUpdates: Sendable {
         return next
     }
 
-    /// Checks what can be checked without running it, and fills in `bundles`.
+    /// Checks what can be checked without running it, and fills in `bundles` and `checksums`.
     public func verify(_ adapter: inout Adapter) async throws {
         guard Names.release(adapter.version) != nil else { throw Web.Failure(description: "\(adapter.version) isn't a plain release") }
         let published = try await web.npm(adapter.package).time[adapter.version].flatMap(Web.date)
         guard let published, now.timeIntervalSince(published) >= Checks.versionAge else { throw Web.Failure(description: "\(adapter.package) \(adapter.version) hasn't been out 2 days") }
         guard try await web.hasProvenance(adapter.package, version: adapter.version, owner: Self.owner) else {
             throw Web.Failure(description: "npm doesn't attest that \(adapter.package) \(adapter.version) was built in \(Self.owner)'s repo")
+        }
+        if adapter.checksums != nil {
+            let name = adapter.package.split(separator: "/").last.map(String.init) ?? adapter.package
+            adapter.checksums = try Adapter.checksums(try await web.release(Self.owner, name, tag: "v\(adapter.version)").assets, of: name)
         }
         guard adapter.bundles != nil else { return }
         struct Manifest: Decodable { var dependencies: [String: String]?; var claudeCodeVersion: String? }
