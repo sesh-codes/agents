@@ -9,13 +9,13 @@
         "serve",
         "--acp"
       ],
-      "package" : "codewhale@0.10.5"
+      "package" : "codewhale@0.10.6"
     }
   },
   "id" : "codewhale",
   "license" : "MIT",
   "name" : "Codewhale",
   "repository" : "https://github.com/codewhale-hq/Codewhale",
-  "version" : "0.10.5",
+  "version" : "0.10.6",
   "website" : "https://codewhale.net"
 }

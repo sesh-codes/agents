@@ -8,13 +8,13 @@
       "args" : [
         "acp"
       ],
-      "package" : "agent86@1.5.0"
+      "package" : "agent86@1.5.1"
     }
   },
   "id" : "agent86",
   "license" : "MIT",
   "name" : "agent86",
   "repository" : "https://github.com/Maetek-Technologies/agent86",
-  "version" : "1.5.0",
+  "version" : "1.5.1",
   "website" : "https://github.com/Maetek-Technologies/agent86/blob/main/docs/ACP.md"
 }
