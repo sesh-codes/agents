@@ -3,52 +3,52 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/can1357/oh-my-pi/releases/download/v19.9.0/omp-darwin-arm64",
+        "archive" : "https://github.com/can1357/oh-my-pi/releases/download/v19.9.1/omp-darwin-arm64",
         "args" : [
           "acp"
         ],
         "cmd" : "./omp-darwin-arm64",
-        "sha256" : "6e0f56d78081aedd269e9fe80fa2e21b8729c9a175b21eba3071db4ff8c451eb"
+        "sha256" : "a4653c878286426d75613f17f7892c5012c99b59ff10eed4fb3712443b6a0a7f"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/can1357/oh-my-pi/releases/download/v19.9.0/omp-darwin-x64",
+        "archive" : "https://github.com/can1357/oh-my-pi/releases/download/v19.9.1/omp-darwin-x64",
         "args" : [
           "acp"
         ],
         "cmd" : "./omp-darwin-x64",
-        "sha256" : "08ec2dd629020529fc50014edf8bd663bd8c37272c1a91986c1b8a5cec4bea01"
+        "sha256" : "bf664885052c0990e4ef745e8f2a754915c9f39a47ed46c7bff77cbc8f2b50b3"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/can1357/oh-my-pi/releases/download/v19.9.0/omp-linux-arm64",
+        "archive" : "https://github.com/can1357/oh-my-pi/releases/download/v19.9.1/omp-linux-arm64",
         "args" : [
           "acp"
         ],
         "cmd" : "./omp-linux-arm64",
-        "sha256" : "7fddf0afd244832e5320b4007c00464dd5648f1b217579058163006ec5548524"
+        "sha256" : "6ad67c90cc729bf432d5d9242c2d217c026f56b1929c85dedddc5e66221ebb86"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/can1357/oh-my-pi/releases/download/v19.9.0/omp-linux-x64",
+        "archive" : "https://github.com/can1357/oh-my-pi/releases/download/v19.9.1/omp-linux-x64",
         "args" : [
           "acp"
         ],
         "cmd" : "./omp-linux-x64",
-        "sha256" : "567e8faef49761125e8ac6e0e6c02b299c2ca38d9d696f151d130da4d577d142"
+        "sha256" : "5a6c34dd6c44b823592db6e1d01814e6faa1350ca3789dbe800abf4ff6ea6e46"
       },
       "windows-aarch64" : {
-        "archive" : "https://github.com/can1357/oh-my-pi/releases/download/v19.9.0/omp-windows-arm64.exe",
+        "archive" : "https://github.com/can1357/oh-my-pi/releases/download/v19.9.1/omp-windows-arm64.exe",
         "args" : [
           "acp"
         ],
         "cmd" : "./omp-windows-arm64.exe",
-        "sha256" : "4337230819e506088a989515291790dcc7a88a80d2283928dd33270d368c1937"
+        "sha256" : "8cb44213a74cafd9012ed82dcc9835709d1cf79b02d6d9ac64255f9b2d549b62"
       },
       "windows-x86_64" : {
-        "archive" : "https://github.com/can1357/oh-my-pi/releases/download/v19.9.0/omp-windows-x64.exe",
+        "archive" : "https://github.com/can1357/oh-my-pi/releases/download/v19.9.1/omp-windows-x64.exe",
         "args" : [
           "acp"
         ],
         "cmd" : "./omp-windows-x64.exe",
-        "sha256" : "94c2ae07e84bc6d4cfc21f91be87dd73ed8bf6339ac814c0197a2a5ab7ed1b9a"
+        "sha256" : "5321ed6bc0b3b83a5ee5bbc5fe780cfdbad949507b4f4561856731db1f6e8877"
       }
     }
   },
@@ -56,6 +56,6 @@
   "license" : "MIT",
   "name" : "Oh My Pi",
   "repository" : "https://github.com/can1357/oh-my-pi",
-  "version" : "19.9.0",
+  "version" : "19.9.1",
   "website" : "https://omp.sh"
 }

@@ -6,44 +6,44 @@
   "distribution" : {
     "binary" : {
       "darwin-aarch64" : {
-        "archive" : "https://github.com/SplitFireAI/splitfire-agent/releases/download/v1.6.0/splitfire-agent-darwin-arm64.tar.gz",
+        "archive" : "https://github.com/SplitFireAI/splitfire-agent/releases/download/v1.6.1/splitfire-agent-darwin-arm64.tar.gz",
         "args" : [
           "--acp"
         ],
         "cmd" : "./splitfire-agent",
-        "sha256" : "9fbc716f5e0419fc270f85b95f2455b3ab28a031e5e5bcf607cf4412005dfe0d"
+        "sha256" : "32c36516048f17bab4dc5f672b951b49d9f69ab0856e0f61cba220d80c55f4d7"
       },
       "darwin-x86_64" : {
-        "archive" : "https://github.com/SplitFireAI/splitfire-agent/releases/download/v1.6.0/splitfire-agent-darwin-x64.tar.gz",
+        "archive" : "https://github.com/SplitFireAI/splitfire-agent/releases/download/v1.6.1/splitfire-agent-darwin-x64.tar.gz",
         "args" : [
           "--acp"
         ],
         "cmd" : "./splitfire-agent",
-        "sha256" : "48e452a8755171b031304925a9f9fc493db0b79e3400815175fdee9d637ccb8a"
+        "sha256" : "aee18c042e2f68bf3af9f39c62214955a4ea273b346492f7900395041364f055"
       },
       "linux-aarch64" : {
-        "archive" : "https://github.com/SplitFireAI/splitfire-agent/releases/download/v1.6.0/splitfire-agent-linux-arm64.tar.gz",
+        "archive" : "https://github.com/SplitFireAI/splitfire-agent/releases/download/v1.6.1/splitfire-agent-linux-arm64.tar.gz",
         "args" : [
           "--acp"
         ],
         "cmd" : "./splitfire-agent",
-        "sha256" : "add6875d406a1fc9c1562807f27e0ae80bd2dd248fbfbebfed6e7a50399aff3f"
+        "sha256" : "b057cb93505128040d9a50bf73edbda70f2535f10bb744000c2bb71f4333a132"
       },
       "linux-x86_64" : {
-        "archive" : "https://github.com/SplitFireAI/splitfire-agent/releases/download/v1.6.0/splitfire-agent-linux-x64.tar.gz",
+        "archive" : "https://github.com/SplitFireAI/splitfire-agent/releases/download/v1.6.1/splitfire-agent-linux-x64.tar.gz",
         "args" : [
           "--acp"
         ],
         "cmd" : "./splitfire-agent",
-        "sha256" : "0c3252fc9c8d54abf273ece8219c7087280918fd4115d0714ea389fb3926afc6"
+        "sha256" : "cda83c9ccfc63e5f4d20e30621ebda0eb76fb0a90f8852514c79a82d9bd4d9f3"
       },
       "windows-x86_64" : {
-        "archive" : "https://github.com/SplitFireAI/splitfire-agent/releases/download/v1.6.0/splitfire-agent-windows-x64.zip",
+        "archive" : "https://github.com/SplitFireAI/splitfire-agent/releases/download/v1.6.1/splitfire-agent-windows-x64.zip",
         "args" : [
           "--acp"
         ],
         "cmd" : "splitfire-agent.exe",
-        "sha256" : "3719198a51cd403e81528eb15da989daf7d0287ca4b6ff40ed964ceebc3454af"
+        "sha256" : "9f20b60f6f7be6c4389ccf9e70f47c3abc23d010c05f666860c29583ee7fe32a"
       }
     }
   },
@@ -51,6 +51,6 @@
   "license" : "Apache-2.0",
   "name" : "SplitFire AI",
   "repository" : "https://github.com/SplitFireAI/splitfire-agent",
-  "version" : "1.6.0",
+  "version" : "1.6.1",
   "website" : "https://splitfire.ai"
 }

@@ -8,13 +8,13 @@
       "args" : [
         "acp"
       ],
-      "package" : "atlarix@16.0.1"
+      "package" : "atlarix@16.1.0"
     }
   },
   "id" : "atlarix",
   "license" : "proprietary",
   "name" : "Atlarix",
   "repository" : "https://github.com/AmariahAK/atlarix-releases",
-  "version" : "16.0.1",
+  "version" : "16.1.0",
   "website" : "https://www.atlarix.dev/cli"
 }
