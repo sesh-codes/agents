@@ -9,13 +9,13 @@
         "serve",
         "acp"
       ],
-      "package" : "superqode==2.53.2"
+      "package" : "superqode==2.53.3"
     }
   },
   "id" : "superqode",
   "license" : "Apache-2.0",
   "name" : "SuperQode",
   "repository" : "https://github.com/SuperagenticAI/superqode",
-  "version" : "2.53.2",
+  "version" : "2.53.3",
   "website" : "https://super-agentic.ai/superqode"
 }
