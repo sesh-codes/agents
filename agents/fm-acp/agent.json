@@ -1,0 +1,20 @@
+{
+  "authors" : [
+    "William Walker"
+  ],
+  "description" : "Apple's Foundation Model, on Private Cloud Compute or on-device, as a coding agent. Needs the ACP for Foundation Models app, available through TestFlight.",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/willswire/fm-acp/releases/download/v0.2.0/fm-acp-launcher-darwin-aarch64.zip",
+        "cmd" : "./fm-acp-launcher",
+        "sha256" : "3537bfd4a3fab0a76718efd150f4a636270e6222674ca7f7e50abba743d00d68"
+      }
+    }
+  },
+  "id" : "fm-acp",
+  "license" : "MIT",
+  "name" : "Foundation Models",
+  "repository" : "https://github.com/willswire/fm-acp",
+  "version" : "0.2.0"
+}

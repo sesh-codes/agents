@@ -1,0 +1,40 @@
+{
+  "authors" : [
+    "Fangyuan025"
+  ],
+  "description" : "Coding agent that runs on local models: GGUF through llama.cpp, and MLX on Apple silicon",
+  "distribution" : {
+    "binary" : {
+      "darwin-aarch64" : {
+        "archive" : "https://github.com/Fangyuan025/Chaty/releases/download/v2.5.0/chaty-agent-2.5.0-darwin-aarch64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./chaty-headless",
+        "sha256" : "0c40ceb4e18007d60e43d837489be3c435e8b2d8a40472fe9cf1c547fc11e7b6"
+      },
+      "linux-x86_64" : {
+        "archive" : "https://github.com/Fangyuan025/Chaty/releases/download/v2.5.0/chaty-agent-2.5.0-linux-x86_64.tar.gz",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./chaty-headless",
+        "sha256" : "c60a57aa12cac73a22f45b6ae88f9256788a43480ccaeb119747b3e46d99c35f"
+      },
+      "windows-x86_64" : {
+        "archive" : "https://github.com/Fangyuan025/Chaty/releases/download/v2.5.0/chaty-agent-2.5.0-windows-x86_64.zip",
+        "args" : [
+          "acp"
+        ],
+        "cmd" : "./chaty-headless.exe",
+        "sha256" : "b812cd0015fd4f0d6a4e6b10083826cfb9812d4866c5aa98dddde7fb37326571"
+      }
+    }
+  },
+  "id" : "chaty",
+  "license" : "MIT",
+  "name" : "Chaty",
+  "repository" : "https://github.com/Fangyuan025/Chaty",
+  "version" : "2.5.0",
+  "website" : "https://chaty.ca"
+}

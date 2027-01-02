@@ -1,0 +1,19 @@
+{
+  "authors" : [
+    "NeoTerren"
+  ],
+  "description" : "Run a swarm of coding agents in the cloud",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "acp"
+      ],
+      "package" : "neoterren@0.0.97"
+    }
+  },
+  "id" : "neoterren",
+  "license" : "proprietary",
+  "name" : "NeoTerren",
+  "version" : "0.0.97",
+  "website" : "https://docs.neoterren.com/cli"
+}

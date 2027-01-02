@@ -1,0 +1,20 @@
+{
+  "authors" : [
+    "Hyperwindmill"
+  ],
+  "description" : "Caretaker agents with their own role and instructions, on many providers: ACP agents, local models, APIs",
+  "distribution" : {
+    "npx" : {
+      "args" : [
+        "acp"
+      ],
+      "package" : "@hyperwindmill/caretaker-cli@0.59.1"
+    }
+  },
+  "id" : "caretaker",
+  "license" : "MIT",
+  "name" : "Caretaker",
+  "repository" : "https://github.com/Hyperwindmill/caretaker-cli",
+  "version" : "0.59.1",
+  "website" : "https://hyperwindmill.github.io/caretaker-cli/guide/integrations/zed"
+}
