@@ -8,13 +8,13 @@
       "args" : [
         "acp"
       ],
-      "package" : "@garuda-agent/garuda@0.23.0"
+      "package" : "@garuda-agent/garuda@0.23.1"
     }
   },
   "id" : "garuda",
   "license" : "Apache-2.0",
   "name" : "Garuda",
   "repository" : "https://github.com/madhu-sv/garuda",
-  "version" : "0.23.0",
+  "version" : "0.23.1",
   "website" : "https://madhu-sv.github.io/garuda/"
 }
